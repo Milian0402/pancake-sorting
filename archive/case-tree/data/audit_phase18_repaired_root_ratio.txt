@@ -1,0 +1,37 @@
+{
+  "exact_target_frontier_coefficient": "1079/660",
+  "exact_target_frontier_edges": 274,
+  "exact_target_frontier_maximum_ratio": "8",
+  "exact_target_frontier_minimum_stable_m": 60,
+  "exact_target_frontier_status": "exact facet cycle ratio computed",
+  "full_edges": 18280,
+  "full_graph_obstruction": {
+    "edges": [
+      18279
+    ],
+    "exposure": 11,
+    "published_surplus": 0,
+    "ratio": null,
+    "states": [
+      "case-9",
+      "case-9"
+    ]
+  },
+  "full_graph_status": "rejected: zero-surplus positive-exposure cycle",
+  "physical_leaves": 2295,
+  "proof_boundary": "the exact-target frontier is not a complete controller; every hidden target must be refined before its ratio is a bound",
+  "replacement_leaves": [
+    "3-3a-o",
+    "3-3h-j"
+  ],
+  "replacement_vector": {
+    "delta_blocks": -1,
+    "delta_singletons": 0,
+    "exposure": 5,
+    "flips": 2,
+    "published_surplus": 2
+  },
+  "states": 9,
+  "status": "exact visible P2 loops repaired; hidden-target quotient still open",
+  "unproved_target_edges": 18006
+}

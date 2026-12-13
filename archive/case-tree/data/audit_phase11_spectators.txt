@@ -1,0 +1,17 @@
+spectator-sensitive transitions: 4698
+endpoint-shape pairs: 35702
+concrete junction branches: 67136
+no-junction branches: 2495
+nonmerge branches: 33008
+accidental-merge branches: 31633
+forced named merges: 199
+optional hidden-endpoint merges: 31434
+merge shapes: BB=8874, BS=15953, SS=6806
+published 18/11 merge routes: immediate=16397, carry=15236, max-debt=32/11
+near-target merge routes: immediate=16326, carry=15307, max-debt=3197/1100
+near-target carry transitions: 3701
+near-target carry signatures: 6112
+spectator junction accounting complete: true
+spectator stability proved: false
+unresolved accounting obligations: 0
+VERDICT: CLEAN

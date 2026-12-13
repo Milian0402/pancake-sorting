@@ -1,0 +1,6 @@
+n	states	terminals	max_distance	max_gap2	max_nonterminal_gap2	frontier_states	setup_only_frontier	macro_depth1	macro_depth2	macro_depth3	macro_depth4
+2	2	2	0	-4	NA	0	0	0	0	0	0
+4	24	8	2	-4	-6	8	0	8	0	0	0
+6	720	12	5	-4	-6	54	24	30	24	0	0
+8	40320	16	8	-4	-6	216	144	72	136	8	0
+10	3628800	20	10	-4	-6	700	520	180	490	30	0

@@ -1,0 +1,310 @@
+selftest: ok=2295 bad=0
+3-1a-aa	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=14	p1-only	_ _ s3[1] _ B8F~9F _ s4[1] B7F~10F _
+3-1a-p	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s4[1] _ B10F~9F _ s3[1] _ _ B7F~8F _
+3-1a-q	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=14	p1-only	_ s3[1] _ B9F~10F _ s4[1] B7F~8F _ _
+3-1a-t	(-2, -1, 6)	blocks=2	P1=53	NEG=0	POS=42	p1-only	_ B9F~10F _ s4[1] B7F~8F _ s3[1] _ _
+3-1a-w	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=11	p1-only	_ s4[1] B7F~9F _ B10F~8F _ s3[1] _ _
+3-1a-y	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] B7F~8F _ s3[1] _ _
+3-1b-aa	(-2, -1, 6)	blocks=2	P1=34	NEG=0	POS=27	p1-only	_ _ B8F~9F _ s3[1] _ s4[1] B7F~10F _
+3-1b-ac-c	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s3[1] _ B8F~7F _ s4[1] _
+3-1b-p	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s4[1] _ s3[1] _ B10F~9F _ _ B7F~8F _
+3-1b-q	(-2, -1, 6)	blocks=2	P1=32	NEG=0	POS=25	p1-only	_ B9F~10F _ s3[1] _ s4[1] B7F~8F _ _
+3-1b-t	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=13	p1-only	_ s4[1] B7F~9F _ s3[1] _ B10F~8F _ _
+3-1b-u	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=11	p1-only	_ s3[1] _ B10F~8F _ B7F~9F _ s4[1] _
+3-1b-w	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=8	p1-only	_ s3[1] _ s4[1] B7F~9F _ B10F~8F _ _
+3-1b-y	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s3[1] _ s4[1] B7F~8F _ _
+3-1c-ab	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s3[1] _ B10F~9F _ _ B7F~8F _ s4[1] _
+3-1c-ac-n	(-2, -1, 6)	blocks=2	P1=53	NEG=0	POS=42	p1-only	_ B9F~10F _ s4[1] B7F~8F _ s3[1] _
+3-1c-ac-q	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=11	p1-only	_ s4[1] B7F~9F _ B10F~8F _ s3[1] _
+3-1c-ac-s	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] B7F~8F _ s3[1] _
+3-1c-ac-u	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=14	p1-only	_ s3[1] _ B8F~9F _ s4[1] B7F~10F _
+3-1c-ac-v	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s3[1] _ B10F~7F _ B8F~9F _ s4[1] _
+3-1c-ac-w-g	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s3[1] _ B8F~7F _ s4[1] _
+3-1c-j-i-c-b	(-2, -1, 6)	blocks=3	P1=16	NEG=0	POS=5	p1-only	_ s4[2] _ B13F~12F _ B8S~11F _ _ s5[1] _ B10S~14F _ s9[2] s3[1] _
+3-1c-j-i-c-e	(-2, -1, 6)	blocks=3	P1=11	NEG=0	POS=6	p1-only	_ s4[2] _ B13F~12F _ B11F~8S _ _ s5[1] _ B10S~14F _ s9[2] s3[1] _
+3-1c-j-i-c-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s4[2] _ B11F~8S _ _ s5[1] _ B10S~12F _ s9[2] s3[1] _
+3-1c-j-i-c-h	(-1, -6, 12)	blocks=3	P1=218	NEG=55	POS=366	neg-direct	_ _ _ B13F~7F _ B12F~11F _ _ _ B5F~3F _
+3-1c-j-i-c-j	(-2, -1, 6)	blocks=3	P1=110	NEG=2	POS=70	neg-direct	_ B13F~11F _ B8S~12F _ s4[2] _ _ s5[1] _ B10S~14F _ s9[2] s3[1] _
+3-1c-j-i-c-n	(-2, -1, 6)	blocks=3	P1=22	NEG=0	POS=38	p1-only	_ _ B13F~8S _ B11F~12F _ s4[2] _ s5[1] _ B10S~14F _ s9[2] s3[1] _
+3-1c-j-i-c-q	(-2, -1, 6)	blocks=3	P1=6	NEG=0	POS=14	p1-only	_ _ s5[1] _ B13F~8S _ B11F~12F _ s4[2] _ B10S~14F _ s9[2] s3[1] _
+3-1c-j-i-c-r	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=0	stuck	_ _ s5[1] _ B10S~8S _ B11F~12F _ s4[2] _ s9[2] s3[1] _
+3-1c-j-i-c-t	(-2, -1, 6)	blocks=3	P1=11	NEG=0	POS=22	p1-only	_ B13F~10S _ s5[1] _ _ s4[2] _ B12F~11F _ B8S~14F _ s9[2] s3[1] _
+3-1c-j-i-c-u	(-2, -1, 6)	blocks=3	P1=17	NEG=0	POS=7	p1-only	_ _ s5[1] _ B10S~13F _ B14F~8S _ B11F~12F _ s4[2] _ s9[2] s3[1] _
+3-1c-j-i-c-x	(-2, -1, 6)	blocks=3	P1=10	NEG=0	POS=4	p1-only	_ _ s5[1] _ B10S~13F _ s9[2] s3[1] _ B14F~8S _ B11F~12F _ s4[2] _
+3-1c-j-i-h-a	(-1, -6, 12)	blocks=2	P1=53	NEG=0	POS=48	p1-only	_ _ _ B7F~11F _ _ _ B5F~3F _
+3-1c-j-i-h-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=1	stuck	_ s4[2] _ B8S~11F _ _ s5[1] _ B10S~12F _ s9[2] s3[1] _
+3-1c-j-i-h-d	(-1, -6, 12)	blocks=2	P1=53	NEG=0	POS=48	p1-only	_ _ B7F~11F _ _ _ _ B5F~3F _
+3-1c-j-i-h-f	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ B8S~11F _ s4[2] _ _ s5[1] _ B10S~12F _ s9[2] s3[1] _
+3-1c-j-i-h-g	(-1, -6, 12)	blocks=2	P1=53	NEG=0	POS=48	p1-only	_ B7F~11F _ _ _ _ _ B5F~3F _
+3-1c-j-i-h-h	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=1	stuck	_ _ s4[2] _ B8S~11F _ s5[1] _ B10S~12F _ s9[2] s3[1] _
+3-1c-j-i-h-i	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=3	stuck	_ _ B11F~8S _ s4[2] _ s5[1] _ B10S~12F _ s9[2] s3[1] _
+3-1c-j-i-h-j	(-1, -6, 12)	blocks=2	P1=53	NEG=0	POS=48	p1-only	_ B7F~11F _ _ _ _ _ B5F~3F _
+3-1c-j-i-h-k	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=1	stuck	_ s5[1] _ _ s4[2] _ B8S~11F _ B10S~12F _ s9[2] s3[1] _
+3-1c-j-i-h-l	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ _ s5[1] _ B11F~8S _ s4[2] _ B10S~12F _ s9[2] s3[1] _
+3-1c-j-i-h-m	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=0	stuck	_ _ s5[1] _ B10S~8S _ s4[2] _ s9[2] s3[1] _
+3-1c-j-i-h-o	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=3	stuck	_ B11F~10S _ s5[1] _ _ s4[2] _ B8S~12F _ s9[2] s3[1] _
+3-1c-j-i-h-p	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ _ s5[1] _ B10S~11F _ B12F~8S _ s4[2] _ s9[2] s3[1] _
+3-1c-j-i-h-s	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ _ s5[1] _ B10S~11F _ s9[2] s3[1] _ B12F~8S _ s4[2] _
+3-1c-x-i-b	(-2, -1, 6)	blocks=3	P1=23	NEG=0	POS=12	p1-only	_ s5[1] _ B2B~12F _ s4[2] _ B1B~11F _ B10F~13F _ s3[1] _
+3-1c-x-i-d	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=1	stuck	_ s5[1] _ B2B~10F _ s4[2] _ B1B~11F _ s3[1] _
+3-1c-x-i-g	(-2, -1, 6)	blocks=3	P1=16	NEG=0	POS=7	p1-only	_ s5[1] _ B2B~12F _ _ B10F~1B s4[2] _ B11F~13F _ s3[1] _
+3-1c-x-i-k	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=5	stuck	_ B13F~9B _ s5[1] _ s4[2] _ B11F~10F _ _ B12F~8B s3[1] _
+3-1c-x-q-b	(-2, -1, 6)	blocks=3	P1=15	NEG=0	POS=16	p1-only	_ B2B~12F _ s4[2] _ B1B~11F _ B10F~13F _ s3[1] _ s5[1] _
+3-1c-x-q-d	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ B2B~10F _ s4[2] _ B1B~11F _ s3[1] _ s5[1] _
+3-1c-x-q-g	(-2, -1, 6)	blocks=3	P1=70	NEG=10	POS=63	neg-direct	_ B2B~12F _ _ B10F~1B s4[2] _ B11F~13F _ s3[1] _ s5[1] _
+3-1c-x-q-k	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=5	stuck	_ B13F~9B _ s4[2] _ B11F~10F _ _ B12F~8B s3[1] _ s5[1] _
+3-1c-x-q-l	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=0	stuck	_ s4[2] _ B11F~10F _ _ B9B~8B s3[1] _ s5[1] _
+3-1c-x-q-o	(-2, -1, 6)	blocks=3	P1=9	NEG=1	POS=12	neg-direct	_ s4[2] _ B11F~10F _ _ B9B~12F _ B13F~8B s3[1] _ s5[1] _
+3-3a-o	(-2, -1, 6)	blocks=3	P1=23	NEG=5	POS=65	neg-direct	s4[2] _ B11F~10F _ B9F~5S _ B8F~3S _ _ _
+3-3a-r-b	(-2, -1, 6)	blocks=4	P1=26	NEG=0	POS=15	p1-only	_ s4[2] _ B6B~10F _ B3S~11F _ B5S~12F _ _ B13F~7B _
+3-3a-r-n	(-2, -1, 6)	blocks=4	P1=25	NEG=11	POS=43	neg-direct	_ B6B~12F _ s4[2] _ B11F~5S _ B10F~3S _ _ B13F~7B _
+3-3a-r-q	(-2, -1, 6)	blocks=4	P1=0	NEG=0	POS=4	stuck	_ B11F~5S _ B10F~3S _ _ B12F~6B _ s4[2] _ B13F~7B _
+3-3a-r-u	(-2, -1, 6)	blocks=4	P1=0	NEG=0	POS=4	stuck	_ B11F~5S _ B10F~3S _ _ B12F~7B _ B13F~6B _ s4[2] _
+3-3h-j	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=17	p1-only	s4[2] _ B9F~5S _ B8F~3S _ _ _
+3-3h-m-b	(-2, -1, 6)	blocks=3	P1=31	NEG=1	POS=18	neg-direct	_ s4[2] _ B1B~5S _ B11F~3S _ B10F~2B _ _
+3-3h-m-j	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=3	stuck	_ _ B3S~10F _ B5S~1B s4[2] _ B11F~2B _ _
+3-3h-m-m	(-2, -1, 6)	blocks=3	P1=31	NEG=1	POS=18	neg-direct	_ s4[2] _ B6B~5S _ B10F~3S _ _ B11F~7B _
+3-3h-m-p	(-4, -2, 12)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ _ B11F~10F _ _ _ _
+3-8a	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=19	p1-only	_ s6[1] _ B7F~5S _ B9F~8F _ _
+3-8b	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B7F~5S _ B9F~8F _ _ s6[1] _
+3-8c	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B8F~5S _ B9F~7F _ s6[1] _ _
+3-8d	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ B8F~5S _ s6[1] _ B9F~7F _ _
+3-8e	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B8F~5S _ B9F~7F _ _ s6[1] _
+3-8h	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B7F~5S _ _ s6[1] _
+3-8i	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B7F~5S _ _ s6[1] _
+3-8j	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B7F~5S _ s6[1] _ _
+3-9a	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B7F~5S _ B9F~8F _ s6[1] _ _
+3-9c	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ B7F~5S _ s6[1] _ B9F~8F _ _
+3-9d	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=19	p1-only	_ s6[1] _ B8F~5S _ B9F~7F _ _
+3-9e	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=19	p1-only	_ s6[1] _ B8F~7F _ _ B9F~5S _
+3-9g	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B7F~5S _ s6[1] _ _
+3-9h	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B7F~5S _ s6[1] _ _
+3-9i	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s6[1] _ B7F~5S _ _
+3-9j	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s6[1] _ B7F~5S _ _
+8-1b-aa-c	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] _ B3F~8F _ s5[1] _
+8-1b-c-c	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ _ B11F~2S s5[1] _ s4[1] _ s3[1] _
+8-1b-c-f	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B9F~10F _ B11F~2S _ s5[1] _ s4[1] _ s3[1] _
+8-1b-c-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ _ B11F~2S s5[1] _ s4[1] _ s3[1] _
+8-1b-c-h	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B9F~2S _ s5[1] _ s4[1] _ s3[1] _
+8-1b-c-k	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=13	p1-only	_ B10F~2S s5[1] _ B11F~9F _ _ s4[1] _ s3[1] _
+8-1b-c-n	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=7	p1-only	_ B10F~2S s5[1] _ s4[1] _ B11F~9F _ _ s3[1] _
+8-1b-c-q	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=9	p1-only	_ B10F~2S s5[1] _ s4[1] _ s3[1] _ B11F~9F _ _
+8-1b-e-f-b	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=5	p1-only	_ s5[1] _ s6[1] B2S~12F _ B11F~13F _ s7[1] _ s4[1] _ s3[1] _
+8-1b-e-f-d	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=1	stuck	_ s5[1] _ s6[1] B2S~11F _ s7[1] _ s4[1] _ s3[1] _
+8-1b-g-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ B11F~9F _ B10F~2S _ s4[1] _ s3[1] _
+8-1b-g-c	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=13	p1-only	_ B10F~2S s5[1] _ B11F~9F _ _ s4[1] _ s3[1] _
+8-1b-g-d	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ B9F~2S _ s4[1] _ s3[1] _
+8-1b-g-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ B2S~9F _ _ s4[1] _ s3[1] _
+8-1b-g-j	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=13	p1-only	_ B2S~9F _ s5[1] _ B10F~11F _ s4[1] _ s3[1] _
+8-1b-g-k	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ B2S~9F _ _ s4[1] _ s3[1] _
+8-1b-g-m	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=10	p1-only	_ s4[1] _ B2S~9F _ s5[1] _ B10F~11F _ s3[1] _
+8-1b-g-n	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s4[1] _ B2S~9F _ _ s3[1] _
+8-1b-g-p	(-2, -1, 6)	blocks=2	P1=10	NEG=0	POS=9	p1-only	_ s3[1] _ s4[1] _ B2S~9F _ s5[1] _ B10F~11F _
+8-1b-g-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s3[1] _ s4[1] _ B2S~9F _ _
+8-1b-h-b-j	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=5	p1-only	_ s5[1] _ s6[1] B2S~12F _ B11F~13F _ s4[1] _ s7[1] _ s3[1] _
+8-1b-h-b-t	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s4[1] _ s7[1] _ s3[1] _ B13F~11F _ B12F~2S s6[1] _ s5[1] _ _
+8-1b-h-d-e	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=1	stuck	_ s5[1] _ s6[1] B2S~11F _ s4[1] _ s7[1] _ s3[1] _
+8-1b-h-d-o	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s4[1] _ s7[1] _ s3[1] _ B11F~2S s6[1] _ s5[1] _ _
+8-1b-h-f-b	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=5	p1-only	_ s5[1] _ s6[1] B2S~12F _ B11F~13F _ s4[1] _ s7[1] _ s3[1] _
+8-1b-h-f-d	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=1	stuck	_ s5[1] _ s6[1] B2S~11F _ s4[1] _ s7[1] _ s3[1] _
+8-1b-h-f-n-e-b	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	s7[1] _ _ s8[1] _ B11S~16F _ s4[1] s10[2] _ B15F~9S _ s6[1] _ s5[2] _ B14F~3F _
+8-1b-h-f-n-e-y	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=1	stuck	s5[2] _ s6[1] _ B9S~14F _ s10[2] s4[1] _ B15F~11S _ s8[1] _ _ s7[1] _ B3F~16F _
+8-1b-h-j-f-e-b	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	s7[1] _ _ s8[1] _ B9S~16F _ s4[1] s10[2] _ B15F~11S _ s6[1] _ s5[2] _ B14F~3F _
+8-1b-h-j-f-e-y	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=1	stuck	s5[2] _ s6[1] _ B11S~14F _ s10[2] s4[1] _ B15F~9S _ s8[1] _ _ s7[1] _ B3F~16F _
+8-1b-h-j-j-e-b	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	s7[1] _ _ s8[1] _ B9S~16F _ B11S~15F _ s4[1] s10[2] _ s6[1] _ s5[2] _ B14F~3F _
+8-1b-h-j-j-e-y	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=1	stuck	s5[2] _ s6[1] _ s10[2] s4[1] _ B14F~11S _ B15F~9S _ s8[1] _ _ s7[1] _ B3F~16F _
+8-1b-h-j-j-s-b	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	s7[1] _ _ s6[1] _ s8[1] _ B9S~16F _ B11S~15F _ s4[1] s10[2] _ s5[2] _ B14F~3F _
+8-1b-h-j-j-s-y	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=1	stuck	s5[2] _ s10[2] s4[1] _ B14F~11S _ B15F~9S _ s8[1] _ s6[1] _ _ s7[1] _ B3F~16F _
+8-1b-h-p-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s4[1] _ s7[1] _ s3[1] _ B13F~11F _ B12F~2S s6[1] _ s5[1] _ _
+8-1b-h-p-d	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s4[1] _ s7[1] _ s3[1] _ B11F~2S s6[1] _ s5[1] _ _
+8-1b-j-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ s4[1] _ B11F~9F _ B10F~2S _ s3[1] _
+8-1b-j-c	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=7	p1-only	_ B10F~2S s5[1] _ s4[1] _ B11F~9F _ _ s3[1] _
+8-1b-j-d	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ s4[1] _ B9F~2S _ s3[1] _
+8-1b-j-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s4[1] _ B2S~9F _ _ s3[1] _
+8-1b-j-j	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ B10F~11F _ B2S~9F _ _ s3[1] _
+8-1b-j-m	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=7	p1-only	_ B2S~9F _ s5[1] _ s4[1] _ B10F~11F _ s3[1] _
+8-1b-j-n	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ B10F~11F _ B2S~9F _ _ s3[1] _
+8-1b-j-p	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=4	p1-only	_ s3[1] _ B2S~9F _ s5[1] _ s4[1] _ B10F~11F _
+8-1b-j-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ B10F~11F _ s3[1] _ B2S~9F _ _
+8-1b-m-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ s4[1] _ s3[1] _ B11F~9F _ B10F~2S _
+8-1b-m-c	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=9	p1-only	_ B10F~2S s5[1] _ s4[1] _ s3[1] _ B11F~9F _ _
+8-1b-m-d	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ s4[1] _ s3[1] _ B9F~2S _
+8-1b-m-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s3[1] _ s4[1] _ B2S~9F _ _
+8-1b-m-j	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ B10F~11F _ s3[1] _ B2S~9F _ _
+8-1b-m-m	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ s3[1] _ B10F~11F _ B2S~9F _ _
+8-1b-m-p	(-2, -1, 6)	blocks=2	P1=2	NEG=0	POS=7	p1-only	_ B2S~9F _ s5[1] _ s4[1] _ s3[1] _ B10F~11F _
+8-1b-m-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ s3[1] _ B10F~11F _ B2S~9F _ _
+8-1b-o	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ B3F~10F _ B9F~8F _ _
+8-1b-p	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=10	p1-only	_ s4[1] _ s5[1] B8F~9F _ _ B10F~3F _
+8-1b-q	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ B3F~8F _ _
+8-1b-t	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=14	p1-only	_ s4[1] _ _ B8F~10F _ s5[1] B9F~3F _
+8-1b-z	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ _ B8F~10F _ B3F~9F _
+8-1c-aa-f	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B8F~3F _ s5[1] _ s4[1] _
+8-1c-c-c	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ _ B11F~2S s5[1] _ s3[1] _ s4[1] _
+8-1c-c-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ _ B11F~2S s5[1] _ s3[1] _ s4[1] _
+8-1c-c-k	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=13	p1-only	_ B10F~2S s5[1] _ B11F~9F _ _ s3[1] _ s4[1] _
+8-1c-c-n	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=14	p1-only	_ B10F~2S s5[1] _ s3[1] _ B11F~9F _ _ s4[1] _
+8-1c-c-q	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=14	p1-only	_ B10F~2S s5[1] _ s3[1] _ s4[1] _ B11F~9F _ _
+8-1c-g-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ B11F~9F _ B10F~2S _ s3[1] _ s4[1] _
+8-1c-g-c	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=13	p1-only	_ B10F~2S s5[1] _ B11F~9F _ _ s3[1] _ s4[1] _
+8-1c-g-d	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ B9F~2S _ s3[1] _ s4[1] _
+8-1c-g-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ B2S~9F _ _ s3[1] _ s4[1] _
+8-1c-g-j	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=15	p1-only	_ B2S~9F _ s5[1] _ B10F~11F _ s3[1] _ s4[1] _
+8-1c-g-k	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ B2S~9F _ _ s3[1] _ s4[1] _
+8-1c-g-m	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=10	p1-only	_ s3[1] _ B2S~9F _ s5[1] _ B10F~11F _ s4[1] _
+8-1c-g-n	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s3[1] _ B2S~9F _ _ s4[1] _
+8-1c-g-p	(-2, -1, 6)	blocks=2	P1=10	NEG=0	POS=6	p1-only	_ s4[1] _ s3[1] _ B2S~9F _ s5[1] _ B10F~11F _
+8-1c-g-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s4[1] _ s3[1] _ B2S~9F _ _
+8-1c-j-c	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=14	p1-only	_ B10F~2S s5[1] _ s3[1] _ B11F~9F _ _ s4[1] _
+8-1c-j-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s3[1] _ B2S~9F _ _ s4[1] _
+8-1c-j-j	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s3[1] _ B10F~11F _ B2S~9F _ _ s4[1] _
+8-1c-j-n	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s3[1] _ B10F~11F _ B2S~9F _ _ s4[1] _
+8-1c-j-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s3[1] _ B10F~11F _ s4[1] _ B2S~9F _ _
+8-1c-m-c	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=14	p1-only	_ B10F~2S s5[1] _ s3[1] _ s4[1] _ B11F~9F _ _
+8-1c-m-g	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B10F~11F _ s4[1] _ s3[1] _ B2S~9F _ _
+8-1c-m-j	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s3[1] _ B10F~11F _ s4[1] _ B2S~9F _ _
+8-1c-m-m	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s3[1] _ s4[1] _ B10F~11F _ B2S~9F _ _
+8-1c-m-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s3[1] _ s4[1] _ B10F~11F _ B2S~9F _ _
+8-1c-o	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B3F~10F _ B9F~8F _ _ s4[1] _
+8-1c-q	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s5[1] _ B3F~8F _ _ s4[1] _
+8-1c-w	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ _ B8F~10F _ B3F~9F _ s4[1] _
+8-1c-z	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ _ B8F~10F _ s4[1] _ B3F~9F _
+8-3c	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ _ B9F~7F _ B8F~2S _ s3[1] _
+8-3d	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B7F~2S _ B9F~8F _ _ s3[1] _
+8-3e	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ B7F~2S _ s3[1] _ B9F~8F _ _
+8-3g	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ _ B7F~2S _ s3[1] _
+8-8c-a	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s7[1] _ B9F~2S _ _ B10F~6S _ s3[1] _
+8-8c-b	(-2, -1, 6)	blocks=3	P1=98	NEG=6	POS=84	neg-direct	_ _ B4B~11F _ B6S~5B _ s7[1] _ B10F~3F _
+8-8c-d	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=4	stuck	_ B9F~2S _ s7[1] _ _ B10F~6S _ s3[1] _
+8-8c-e	(-2, -1, 6)	blocks=3	P1=9	NEG=0	POS=8	p1-only	_ s7[1] _ _ B4B~11F _ B6S~5B _ B10F~3F _
+8-8c-k	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=9	p1-only	_ B6S~10F _ _ s7[1] _ B2S~9F _ s3[1] _
+8-8c-n	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=5	p1-only	_ s3[1] _ B6S~10F _ _ s7[1] _ B2S~9F _
+8-8c-p	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=5	stuck	_ _ B10F~4B _ s3[1] _ B11F~2S _ B7F~5B _
+8-8d	(-2, -1, 6)	blocks=2	P1=52	NEG=0	POS=36	p1-only	_ B7F~9F _ _ B2S~8F _ s3[1] _
+8-8e	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=12	p1-only	_ s3[1] _ B7F~9F _ _ B2S~8F _
+8-9c	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ _ B7F~8F _ B9F~2S _ s3[1] _
+8-9d	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B8F~2S _ B9F~7F _ _ s3[1] _
+8-9e	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ B8F~2S _ s3[1] _ B9F~7F _ _
+8-9j	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ _ B7F~2S _ s3[1] _
+9-1a-b-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B9F~10F _ s5[1] _ s3[1] s4[1] _ B11F~2S _ _
+9-1a-b-f	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B9F~10F _ s5[1] _ s3[1] s4[1] _ B11F~2S _ _
+9-1a-b-i	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B9F~10F _ s3[1] s4[1] _ B11F~2S _ _ _
+9-1a-b-j	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ s5[1] _ s3[1] s4[1] _ B11F~2S _ _
+9-1a-b-l	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B9F~10F _ B11F~2S _ _ s3[1] s4[1] _ _
+9-1a-b-m	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ s3[1] s4[1] _ B10F~9F _ s5[1] _ B11F~2S _ _
+9-1a-b-n	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s5[1] _ B9F~2S _ _ s3[1] s4[1] _ _
+9-1a-b-p	(-2, -1, 6)	blocks=2	P1=5	NEG=0	POS=9	p1-only	_ _ B2S~10F _ s4[1] s3[1] _ s5[1] _ B9F~11F _
+9-1a-b-q	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=10	p1-only	_ s3[1] s4[1] _ B10F~2S _ _ B11F~9F _ s5[1] _
+9-1a-f-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ s5[1] _ s3[1] s4[1] _ B11F~2S _ _
+9-1a-f-c	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ s3[1] s4[1] _ B11F~2S _ B9F~10F _ _
+9-1a-f-f	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ _ s3[1] s4[1] _ B11F~2S _ s5[1] _
+9-1a-f-j	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ _ s3[1] s4[1] _ B11F~2S _ s5[1] _
+9-1a-f-l	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B9F~10F _ B11F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-f-m	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=10	p1-only	_ s3[1] s4[1] _ B10F~9F _ _ B11F~2S _ s5[1] _
+9-1a-f-n	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B9F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-f-q	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ s3[1] s4[1] _ B10F~2S _ s5[1] _ B11F~9F _ _
+9-1a-h-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ B9F~10F _ B11F~2S _ _ s3[1] s4[1] _ _
+9-1a-h-e	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s4[1] s3[1] _ B9F~10F _ B11F~2S _ s5[1] _ _
+9-1a-h-f	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B9F~10F _ B11F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-h-h	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B9F~10F _ B11F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-h-l	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B9F~10F _ B11F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-h-n	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B9F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-h-p	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=5	p1-only	_ _ s4[1] s3[1] _ s5[1] _ B2S~10F _ B9F~11F _
+9-1a-h-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s4[1] s3[1] _ _ B11F~9F _ B10F~2S _ s5[1] _
+9-1a-j-b	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s5[1] _ B9F~2S _ _ s3[1] s4[1] _ _
+9-1a-j-e	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] s3[1] _ B9F~2S _ s5[1] _ _
+9-1a-j-f	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B9F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-j-h	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B9F~2S _ s5[1] _ s3[1] s4[1] _ _
+9-1a-j-k	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=1	stuck	_ _ s4[1] s3[1] _ s5[1] _ B2S~9F _
+9-1a-j-l	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] s3[1] _ _ B9F~2S _ s5[1] _
+9-1a-m-b	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=10	p1-only	_ s3[1] s4[1] _ B10F~2S _ _ B11F~9F _ s5[1] _
+9-1a-m-e	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ _ B11F~9F _ s3[1] s4[1] _ B10F~2S _ s5[1] _
+9-1a-m-f	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ s3[1] s4[1] _ B10F~2S _ s5[1] _ B11F~9F _ _
+9-1a-m-h	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s4[1] s3[1] _ _ B11F~9F _ B10F~2S _ s5[1] _
+9-1a-m-j	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] s3[1] _ _ B9F~2S _ s5[1] _
+9-1a-m-m	(-2, -1, 6)	blocks=2	P1=46	NEG=0	POS=30	p1-only	_ B10F~11F _ s5[1] _ B2S~9F _ s4[1] s3[1] _ _
+9-1a-m-p	(-2, -1, 6)	blocks=2	P1=12	NEG=0	POS=4	p1-only	_ s5[1] _ B2S~9F _ s4[1] s3[1] _ _ B10F~11F _
+9-1a-m-q	(-2, -1, 6)	blocks=2	P1=46	NEG=0	POS=30	p1-only	_ B10F~11F _ s5[1] _ B2S~9F _ s4[1] s3[1] _ _
+9-1a-s-a	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=10	p1-only	_ s3[1] s4[1] _ B11F~2S _ B9F~10F _ s5[1] _ _
+9-1a-s-d	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B10F~9F _ _ s3[1] s4[1] _ B11F~2S _ s5[1] _
+9-1a-s-h	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ s3[1] s4[1] _ B11F~2S _ s5[1] _ B10F~9F _ _
+9-1a-s-i	(-2, -1, 6)	blocks=3	P1=64	NEG=1	POS=55	neg-direct	_ _ B11F~10F _ s5[1] _ B1B~3F s4[1] _ B12F~0B _
+9-1a-s-o	(-2, -1, 6)	blocks=2	P1=46	NEG=0	POS=30	p1-only	_ B9F~10F _ s5[1] _ B2S~11F _ s4[1] s3[1] _ _
+9-1a-u	(-2, -1, 6)	blocks=2	P1=11	NEG=0	POS=11	p1-only	_ s5[1] _ B8F~9F _ B10F~3F s4[1] _ _
+9-1a-w	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s5[1] _ B8F~3F s4[1] _ _
+9-1b-f-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s4[1] _ B10F~2S _ B11F~9F _ s5[1] s3[1] _ _
+9-1b-m-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ _ B11F~9F _ s3[1] s5[1] _ s4[1] _ B10F~2S _
+9-1b-m-e	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s5[1] s3[1] _ _ B11F~9F _ s4[1] _ B10F~2S _
+9-1b-m-f	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s4[1] _ B10F~2S _ B11F~9F _ s5[1] s3[1] _ _
+9-1b-m-h	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s4[1] _ s5[1] s3[1] _ _ B11F~9F _ B10F~2S _
+9-1b-m-j	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] _ s5[1] s3[1] _ _ B9F~2S _
+9-1b-m-m	(-2, -1, 6)	blocks=2	P1=46	NEG=0	POS=30	p1-only	_ B10F~11F _ B2S~9F _ s4[1] _ s5[1] s3[1] _ _
+9-1b-m-p	(-2, -1, 6)	blocks=2	P1=4	NEG=0	POS=7	p1-only	_ B2S~9F _ s4[1] _ s5[1] s3[1] _ _ B10F~11F _
+9-1b-m-q	(-2, -1, 6)	blocks=2	P1=46	NEG=0	POS=30	p1-only	_ B10F~11F _ B2S~9F _ s4[1] _ s5[1] s3[1] _ _
+9-1b-o	(-2, -1, 6)	blocks=2	P1=32	NEG=0	POS=25	p1-only	_ B8F~9F _ s5[1] _ s4[1] _ B10F~3F _
+9-1b-p	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s5[1] _ s4[1] _ B10F~3F _ _ B9F~8F _
+9-1b-r	(-2, -1, 6)	blocks=2	P1=50	NEG=0	POS=41	p1-only	_ B8F~9F _ s4[1] _ B10F~3F s5[1] _ _
+9-1b-u	(-2, -1, 6)	blocks=2	P1=49	NEG=0	POS=48	p1-only	_ B8F~9F _ B10F~3F s5[1] _ s4[1] _ _
+9-1b-v	(-2, -1, 6)	blocks=2	P1=34	NEG=0	POS=27	p1-only	_ _ B10F~3F s5[1] _ s4[1] _ B9F~8F _
+9-1b-w	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B8F~3F s5[1] _ s4[1] _ _
+9-1b-y	(-2, -1, 6)	blocks=2	P1=32	NEG=0	POS=25	p1-only	_ B3F~9F _ s4[1] _ s5[1] _ B8F~10F _
+9-1c-ac-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s4[1] _ B11F~9F _ s3[1] s5[1] _ B10F~2S _ _ _
+9-1c-ac-c	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=10	p1-only	_ s3[1] s5[1] _ B10F~2S _ B9F~11F _ s4[1] _ _
+9-1c-ac-e	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s4[1] _ B11F~9F _ B10F~2S _ s3[1] s5[1] _ _ _
+9-1c-ac-g	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s4[1] _ B9F~2S _ s3[1] s5[1] _ _ _
+9-1c-i-a-c	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=1	stuck	s5[2] _ B12F~3F _ s6[1] _ _ B8B~11F _ _ B13F~7B s4[1] _
+9-1c-i-a-e	(-2, -1, 6)	blocks=3	P1=13	NEG=0	POS=8	p1-only	_ s6[1] _ _ B8B~11F _ B3F~12F _ s5[2] _ B13F~7B s4[1] _
+9-1c-i-a-p	(-2, -1, 6)	blocks=3	P1=82	NEG=8	POS=73	neg-direct	_ B0B~11F _ s5[2] B3F~1B _ s6[1] _ _ B13F~12F _ s4[1] _
+9-1c-i-a-t	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	s4[1] _ B13F~12F _ _ B0B~11F _ s5[2] B3F~1B _ s6[1] _ _
+9-1c-i-h-a	(-2, -1, 6)	blocks=2	P1=10	NEG=0	POS=4	p1-only	_ s6[1] _ _ B2S~11F _ s5[2] s3[1] _ B7F~12F _ s4[1] _
+9-1c-i-h-b	(-2, -1, 6)	blocks=3	P1=19	NEG=0	POS=7	p1-only	_ s6[1] _ B0B~12F _ s5[2] B3F~1B _ _ B11F~13F _ s4[1] _
+9-1c-i-h-d	(-2, -1, 6)	blocks=2	P1=6	NEG=0	POS=5	p1-only	_ s6[1] _ _ s5[2] s3[1] _ B2S~11F _ B7F~12F _ s4[1] _
+9-1c-i-h-f	(-2, -1, 6)	blocks=3	P1=13	NEG=0	POS=11	p1-only	_ s6[1] _ B0B~12F _ _ B1B~3F s5[2] _ B11F~13F _ s4[1] _
+9-1c-i-h-j	(-2, -1, 6)	blocks=3	P1=11	NEG=0	POS=5	p1-only	_ s6[1] _ _ B1B~3F s5[2] _ B11F~0B _ B12F~13F _ s4[1] _
+9-1c-i-h-m	(-2, -1, 6)	blocks=3	P1=72	NEG=7	POS=62	neg-direct	_ _ B1B~3F s5[2] _ B11F~0B _ s6[1] _ B12F~13F _ s4[1] _
+9-1c-i-p-a	(-2, -1, 6)	blocks=2	P1=9	NEG=0	POS=7	p1-only	_ _ B2S~11F _ s5[2] s3[1] _ B7F~12F _ s4[1] _ s6[1] _
+9-1c-i-p-b	(-2, -1, 6)	blocks=3	P1=70	NEG=9	POS=56	neg-direct	_ B0B~12F _ s5[2] B3F~1B _ _ B11F~13F _ s4[1] _ s6[1] _
+9-1c-i-p-f	(-2, -1, 6)	blocks=3	P1=17	NEG=0	POS=20	p1-only	_ B0B~12F _ _ B1B~3F s5[2] _ B11F~13F _ s4[1] _ s6[1] _
+9-1c-i-p-j	(-2, -1, 6)	blocks=3	P1=50	NEG=9	POS=48	neg-direct	_ _ B1B~3F s5[2] _ B11F~0B _ B12F~13F _ s4[1] _ s6[1] _
+9-1c-i-p-k	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=0	stuck	_ s5[2] _ B11F~3F _ _ B10B~9B s4[1] _ s6[1] _
+9-1c-i-p-n	(-2, -1, 6)	blocks=3	P1=9	NEG=1	POS=12	neg-direct	_ s5[2] _ B11F~3F _ _ B10B~12F _ B13F~9B s4[1] _ s6[1] _
+9-1c-n	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B8F~7F _ s6[1] _ s5[1] _
+9-1c-s-m-b	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	s6[1] _ B12F~10F _ B11F~9S _ _ _ B7S~13F _ s8[2] s5[1] _
+9-1c-s-m-c	(-2, -1, 6)	blocks=3	P1=37	NEG=0	POS=33	p1-only	_ B11F~9S _ s6[1] _ B12F~10F _ _ B7S~13F _ s8[2] s5[1] _
+9-1c-s-m-d	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s6[1] _ B10F~9S _ _ _ B7S~11F _ s8[2] s5[1] _
+9-1c-s-m-f	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	s6[1] _ B12F~11F _ _ B10F~9S _ _ B7S~13F _ s8[2] s5[1] _
+9-1c-s-m-g	(-2, -1, 6)	blocks=3	P1=28	NEG=1	POS=16	neg-direct	_ s6[1] _ B12F~11F _ B9S~10F _ _ B7S~13F _ s8[2] s5[1] _
+9-1c-s-m-j	(-2, -1, 6)	blocks=3	P1=45	NEG=0	POS=63	p1-only	_ B10F~9S _ _ B12F~11F _ s6[1] _ B7S~13F _ s8[2] s5[1] _
+9-1c-s-m-n	(-2, -1, 6)	blocks=3	P1=45	NEG=0	POS=55	p1-only	_ B12F~11F _ s6[1] _ B10F~9S _ _ B7S~13F _ s8[2] s5[1] _
+9-1c-s-m-o	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=3	stuck	_ B7S~11F _ s6[1] _ B10F~9S _ _ s8[2] s5[1] _
+9-1c-s-m-r	(-2, -1, 6)	blocks=3	P1=29	NEG=0	POS=16	p1-only	_ B7S~12F _ B13F~11F _ s6[1] _ B10F~9S _ _ s8[2] s5[1] _
+9-1c-s-m-t	(-2, -1, 6)	blocks=3	P1=0	NEG=0	POS=2	stuck	_ s5[1] s8[2] _ B12F~7S _ _ B10F~9S _ s6[1] _ B11F~13F _
+9-1c-s-m-u	(-2, -1, 6)	blocks=3	P1=3	NEG=0	POS=9	p1-only	_ B7S~12F _ s8[2] s5[1] _ B13F~11F _ s6[1] _ B10F~9S _ _
+9-1c-s-q	(-2, -1, 6)	blocks=2	P1=15	NEG=0	POS=10	p1-only	_ s3[1] s5[1] _ B10F~2S _ B9F~11F _ s4[1] _ _
+9-1c-u-b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	_ s5[1] s3[1] _ B9F~10F _ B11F~2S _ _ s4[1] _
+9-1c-u-m	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=5	p1-only	_ _ s5[1] s3[1] _ B2S~10F _ B9F~11F _ s4[1] _
+9-1c-u-q	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s4[1] _ B11F~9F _ B10F~2S _ s3[1] s5[1] _ _ _
+9-1c-w-b	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s5[1] s3[1] _ B9F~2S _ _ s4[1] _
+9-1c-w-h	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=1	stuck	_ _ s5[1] s3[1] _ B2S~9F _ s4[1] _
+9-1c-w-l	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	s4[1] _ B9F~2S _ s3[1] s5[1] _ _ _
+9-1c-y-b	(-2, -1, 6)	blocks=2	P1=13	NEG=0	POS=10	p1-only	_ _ B2S~10F _ s5[1] s3[1] _ B9F~11F _ s4[1] _
+9-1c-y-e	(-2, -1, 6)	blocks=2	P1=8	NEG=0	POS=5	p1-only	_ _ s5[1] s3[1] _ B2S~10F _ B9F~11F _ s4[1] _
+9-1c-y-g	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=1	stuck	_ _ s5[1] s3[1] _ B2S~9F _ s4[1] _
+9-3a	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B7F~8F _ s3[1] _ B9F~2S _ _
+9-3b	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B8F~2S _ _ B9F~7F _ s3[1] _
+9-3c	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=5	stuck	_ B8F~7F _ s3[1] _ B9F~2S _ _
+9-8a	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=19	p1-only	_ s7[1] _ _ B8F~6S _ B9F~3F _
+9-8b	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ _ B8F~6S _ B9F~3F _ s7[1] _
+9-8c	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B9F~2S _ B7F~8F _ s3[1] _ _
+9-8d	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ B8F~6S _ s7[1] _ B9F~3F _ _
+9-8e	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=19	p1-only	_ B8F~6S _ B9F~3F _ _ s7[1] _
+9-8h	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ _ B7F~3S _ s4[1] _
+9-8i	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B7F~3S _ _ s4[1] _
+9-9a	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=19	p1-only	_ _ s7[1] _ B8F~6S _ B9F~3F _
+9-9b	(-2, -1, 6)	blocks=2	P1=0	NEG=0	POS=2	stuck	s3[1] _ _ B9F~7F _ B2S~8F _ _
+9-9c	(-2, -1, 6)	blocks=2	P1=17	NEG=0	POS=14	p1-only	_ _ B8F~6S _ s7[1] _ B9F~3F _
+9-9d	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=19	p1-only	_ s7[1] _ B8F~6S _ B9F~3F _ _
+9-9e	(-2, -1, 6)	blocks=2	P1=19	NEG=0	POS=19	p1-only	_ s7[1] _ B8F~3F _ _ B9F~6S _
+9-9h	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=3	stuck	_ B7F~3S _ s4[1] _ _
+9-9i	(-2, -1, 6)	blocks=1	P1=0	NEG=0	POS=2	stuck	_ s4[1] _ B7F~3S _ _
+SUMMARY {'p1-only': 123, 'stuck': 169, 'neg-direct': 16}

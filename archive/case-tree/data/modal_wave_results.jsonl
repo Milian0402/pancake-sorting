@@ -1,0 +1,19 @@
+{"config": {"block": 12, "budget": 500000, "cap": 3, "flip_cost": 5, "singleton": 9}, "returncode": 0, "summary": {"block": 12, "explored_states": 9374, "ratio": "9/5", "root_high": [1346, 1286], "root_low": [1345, 1281], "token_cap": 3, "verdict": "feasible"}}
+{"config": {"block": 4, "budget": 500000, "cap": 3, "flip_cost": 1, "singleton": 3}, "returncode": 0, "summary": {"block": 4, "explored_states": 9103, "ratio": "3/1", "root_high": [193, 257], "root_low": [193, 257], "token_cap": 3, "verdict": "feasible"}}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BDHSYRVBY8VDRVG7VZK:1786047147441-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNBTQN1R0CB35Y27Q87:1786047147691-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNCXEK01FN9Z1BFAAP2:1786047147693-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNDB16KGDKTDW50MDC2:1786061132925-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNEVWCJXJKEX73P5A8X:1786047147695-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNGE2N1Y7E7E7PE24BF:1786060593507-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNGE2N1Y7E7EAVEX7XJ:1786047147698-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNKWPHJX22NBXHPBHXD:1786048624800-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNKWPHJX22NBYT2027H:1786047162670-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNMFPPYA23NXFMX3J9Q:1786059622015-0 hit its timeout of 14400s\")"}
+{"error": "FunctionTimeoutError(\"Task's current input in-01KZCB9BNP3QP7CFHTGZSMN3AE:1786047147702-0 hit its timeout of 14400s\")"}
+{"config": {"block": 12, "budget": 2000000, "cap": 3, "clean": true, "flip_cost": 5, "singleton": 9}, "returncode": 0, "summary": {"block": 12, "clean": true, "explored_states": 13806, "ratio": "9/5", "root_high": [2240, 1856], "root_low": [1600, 1280], "token_cap": 3, "verdict": "feasible"}}
+{"error": "RemoteError('')"}
+{"error": "RemoteError('')"}
+{"error": "RemoteError('')"}
+{"error": "RemoteError('')"}
+{"error": "RemoteError('')"}

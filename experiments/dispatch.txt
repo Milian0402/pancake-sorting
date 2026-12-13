@@ -1,0 +1,1 @@
+Physical exception lookups {('strong', 10, 2): 239, ('strong', 14, 3): 1741, ('fifth', 10, 4): 413, ('fifth', 14, 5): 1569} 3962

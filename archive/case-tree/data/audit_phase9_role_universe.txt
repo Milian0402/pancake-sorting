@@ -1,0 +1,14 @@
+constructed observation nodes: 128
+fresh role templates: 171
+target-adjacency components: 155
+anchored components: 128
+free-endpoint components: 27
+maximum roles at one node: 6
+selector schedules well-founded: true
+endpoint cell vocabulary complete: true
+support powersets complete: true
+fresh bond matchings complete: true
+historical generator recovered: false
+constructed role universe validated: true
+unresolved obligations: 0
+VERDICT: CLEAN

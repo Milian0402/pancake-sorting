@@ -1,0 +1,18 @@
+{
+ "P a single free value": 189,
+ "P not a single free value": 2811,
+ "diverged-physically": 25,
+ "general P: some branch undecided": 1168,
+ "general P: up bad, down bad": 290,
+ "general P: up bad, down good": 575,
+ "general P: up good, down bad": 345,
+ "general P: up good, down good": 433,
+ "half-free-like positions": 3000,
+ "identity differs only by an incidental merge": 68,
+ "other two-move attaches": 0,
+ "partner-arrives: good = down": 22,
+ "partner-arrives: good = up": 29,
+ "partner-arrives: good = up+down": 7,
+ "stuck": 64,
+ "surfaces: good = down": 42
+}

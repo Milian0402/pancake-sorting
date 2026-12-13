@@ -1,0 +1,11 @@
+{
+ "counts": {
+  "bonding-cut positions checked": 4883,
+  "lifted blocks": 359,
+  "lifted free values": 5322,
+  "positions": 34183,
+  "stuck tops": 54
+ },
+ "description": "Replay of the bonding-cut lemma and the lift-and-land lemma of notebook/stuck-top-lookahead.md on the attach3 and look plays of 300 random stacks and every stored grown stack. Regenerate with python3 src/check_stuck_lookahead.py --write.",
+ "stacks": 314
+}

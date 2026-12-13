@@ -1,0 +1,233 @@
+{
+  "all_block": {
+    "algebra_checks": 5150970,
+    "dichotomy_checks": 343398,
+    "historical_extraction_thresholds": {
+      "5": 8,
+      "6": 16,
+      "7": 56
+    },
+    "maximal_lambda": 15,
+    "refuted_extraction_targets": {
+      "5": {
+        "exact_spectator_worst": 9,
+        "proposed": 7
+      },
+      "6": {
+        "exact_spectator_worst": 11,
+        "proposed": 9
+      },
+      "7": {
+        "exact_spectator_worst": 13,
+        "proposed": 11
+      }
+    },
+    "seven_domino_threshold": 56,
+    "ticket_guard": {
+      "conclusion": "all-block dichotomy needs Q=0 or ticket discharge",
+      "ordinary_endpoint_drop": 32,
+      "phi_max_endpoint_drop": -144,
+      "state": [
+        16,
+        1,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2
+      ],
+      "ticket_count": 1
+    }
+  },
+  "amano": [
+    {
+      "blocks": 4,
+      "exact_fifo_ticket_peak": 0,
+      "final_ticket_packing": 0,
+      "generic_cells": 0,
+      "max_ticket_packing": 0,
+      "pancakes": 28,
+      "sorted": true
+    },
+    {
+      "blocks": 6,
+      "exact_fifo_ticket_peak": 1,
+      "final_ticket_packing": 0,
+      "generic_cells": 1,
+      "max_ticket_packing": 1,
+      "pancakes": 42,
+      "sorted": true
+    },
+    {
+      "blocks": 8,
+      "exact_fifo_ticket_peak": 2,
+      "final_ticket_packing": 0,
+      "generic_cells": 2,
+      "max_ticket_packing": 2,
+      "pancakes": 56,
+      "sorted": true
+    },
+    {
+      "blocks": 10,
+      "exact_fifo_ticket_peak": 3,
+      "final_ticket_packing": 0,
+      "generic_cells": 3,
+      "max_ticket_packing": 3,
+      "pancakes": 70,
+      "sorted": true
+    },
+    {
+      "blocks": 12,
+      "exact_fifo_ticket_peak": 4,
+      "final_ticket_packing": 0,
+      "generic_cells": 4,
+      "max_ticket_packing": 4,
+      "pancakes": 84,
+      "sorted": true
+    },
+    {
+      "blocks": 14,
+      "exact_fifo_ticket_peak": 5,
+      "final_ticket_packing": 0,
+      "generic_cells": 5,
+      "max_ticket_packing": 5,
+      "pancakes": 98,
+      "sorted": true
+    },
+    {
+      "blocks": 16,
+      "exact_fifo_ticket_peak": 6,
+      "final_ticket_packing": 0,
+      "generic_cells": 6,
+      "max_ticket_packing": 6,
+      "pancakes": 112,
+      "sorted": true
+    },
+    {
+      "blocks": 18,
+      "exact_fifo_ticket_peak": 7,
+      "final_ticket_packing": 0,
+      "generic_cells": 7,
+      "max_ticket_packing": 7,
+      "pancakes": 126,
+      "sorted": true
+    },
+    {
+      "blocks": 20,
+      "exact_fifo_ticket_peak": 8,
+      "final_ticket_packing": 0,
+      "generic_cells": 8,
+      "max_ticket_packing": 8,
+      "pancakes": 140,
+      "sorted": true
+    }
+  ],
+  "combined_family": "Phi = P_a + lambda X - w Q_pack",
+  "constraints": {
+    "a": "11..15 in retained map; a<=15 forced by the 15/14 lower bound",
+    "balanced_weight": "w = 10lambda + (5a-23)/2",
+    "lambda": "0 <= lambda <= a",
+    "ticket_weight": "3a-19+10lambda <= w <= 2a-4+10lambda"
+  },
+  "distributed_excess": "X = sum_{blocks}(length-2) - max_{blocks}(length-2)",
+  "envelope_audit": {
+    "permutations": 46224,
+    "potential_checks": 693360
+  },
+  "fastest_candidate_version": {
+    "a": 15,
+    "coefficient": "15/14",
+    "lambda": 15,
+    "potential": "Phi_max = P_15 + 15X - 176Q_pack",
+    "ticket_weight": 176
+  },
+  "potential_family": "P_a = aS+2aB+2-H-3BB-(a+2)T+5E+(2a+1)U",
+  "status": "version map verified; universal dispatch remains open",
+  "ticket_packing_scope": "fixed-origin anchored packing on the retained Amano family; not target-rotation invariant",
+  "versions": [
+    {
+      "a": 15,
+      "balanced_half_cell_slack": 0.0,
+      "balanced_ticket_weight_at_lambda_0": 26.0,
+      "boundary_surplus": 7,
+      "build_ticket_min_at_lambda_0": 26,
+      "coefficient": 1.0714285714285714,
+      "coefficient_denominator": 14,
+      "coefficient_numerator": 15,
+      "discharge_ticket_max_at_lambda_0": 26,
+      "native_cell_flips": 15,
+      "native_cell_progress": 14,
+      "normalized_repair_density": 0.0,
+      "optimal_cell_slack": 0
+    },
+    {
+      "a": 14,
+      "balanced_half_cell_slack": 0.5,
+      "balanced_ticket_weight_at_lambda_0": 23.5,
+      "boundary_surplus": 9,
+      "build_ticket_min_at_lambda_0": 23,
+      "coefficient": 1.0769230769230769,
+      "coefficient_denominator": 13,
+      "coefficient_numerator": 14,
+      "discharge_ticket_max_at_lambda_0": 24,
+      "native_cell_flips": 14,
+      "native_cell_progress": 13,
+      "normalized_repair_density": 0.07692307692307693,
+      "optimal_cell_slack": 1
+    },
+    {
+      "a": 13,
+      "balanced_half_cell_slack": 1.0,
+      "balanced_ticket_weight_at_lambda_0": 21.0,
+      "boundary_surplus": 11,
+      "build_ticket_min_at_lambda_0": 20,
+      "coefficient": 1.0833333333333333,
+      "coefficient_denominator": 12,
+      "coefficient_numerator": 13,
+      "discharge_ticket_max_at_lambda_0": 22,
+      "native_cell_flips": 13,
+      "native_cell_progress": 12,
+      "normalized_repair_density": 0.16666666666666666,
+      "optimal_cell_slack": 2
+    },
+    {
+      "a": 12,
+      "balanced_half_cell_slack": 1.5,
+      "balanced_ticket_weight_at_lambda_0": 18.5,
+      "boundary_surplus": 13,
+      "build_ticket_min_at_lambda_0": 17,
+      "coefficient": 1.0909090909090908,
+      "coefficient_denominator": 11,
+      "coefficient_numerator": 12,
+      "discharge_ticket_max_at_lambda_0": 20,
+      "native_cell_flips": 12,
+      "native_cell_progress": 11,
+      "normalized_repair_density": 0.2727272727272727,
+      "optimal_cell_slack": 3
+    },
+    {
+      "a": 11,
+      "balanced_half_cell_slack": 2.0,
+      "balanced_ticket_weight_at_lambda_0": 16.0,
+      "boundary_surplus": 15,
+      "build_ticket_min_at_lambda_0": 14,
+      "coefficient": 1.1,
+      "coefficient_denominator": 10,
+      "coefficient_numerator": 11,
+      "discharge_ticket_max_at_lambda_0": 18,
+      "native_cell_flips": 11,
+      "native_cell_progress": 10,
+      "normalized_repair_density": 0.4,
+      "optimal_cell_slack": 4
+    }
+  ]
+}

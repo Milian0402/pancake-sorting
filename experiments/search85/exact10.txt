@@ -1,0 +1,4 @@
+10002 pancakes, 10000 runs, original open key 0. Combined graph has girth at least 10.
+Ten-flip witness [2192, 2147, 6300, 7066, 9451, 6329, 8241, 1737, 33, 1747] counts (9998, 2) to (9982, 9) slack 1
+12 eligible cycle vertex sets, 0 possible active sets with two setup flips.
+No paying episode with one setup flip through nine flips.

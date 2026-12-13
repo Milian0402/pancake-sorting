@@ -1,0 +1,276 @@
+{
+  "candidate_bound": "f(n) <= 1799*n/1100 + O(1)",
+  "candidate_improvement": "1/1100",
+  "claimed_bound": null,
+  "hard_recurrence_audit": {
+    "exact_successor_obligation": "materialize the full post-close physical stack and stable target history for every close outcome; classify its ordinary root/tree successor; add exact episode gains; prove every directed cycle has nonnegative total gain",
+    "physical_nonrecurrence_proved": false,
+    "physical_same_hard_successor_constructed": false,
+    "reason": "each conservative same-root edge has gain -401, and bounded mode credit cancels on a self-cycle",
+    "record_theorem_use_permitted": false,
+    "schema": "hard-recurrence-obstruction-v1",
+    "status": "blocked",
+    "universal_root_reweighting_feasible": false,
+    "witnesses": [
+      {
+        "close_state": "s1538",
+        "close_tokens": "0,1;g;2,2;g;3,3;g",
+        "conservative_same_root_cycle_gain": -401,
+        "continuation_after_potential": 4194,
+        "continuation_before_potential": 5993,
+        "continuation_cuts": [
+          1,
+          2
+        ],
+        "continuation_flip_cost": 2200,
+        "continuation_gain": -401,
+        "leaf": "8-8c-a",
+        "root_to_close_gain": 0,
+        "root_to_close_path": [
+          "s1",
+          "s2",
+          "s8",
+          "s13",
+          "s17",
+          "s20",
+          "s100",
+          "s142",
+          "s1519",
+          "s1538"
+        ]
+      },
+      {
+        "close_state": "s553",
+        "close_tokens": "0,1;g;2,2;g;3,3;g",
+        "conservative_same_root_cycle_gain": -401,
+        "continuation_after_potential": 4194,
+        "continuation_before_potential": 5993,
+        "continuation_cuts": [
+          1,
+          2
+        ],
+        "continuation_flip_cost": 2200,
+        "continuation_gain": -401,
+        "leaf": "8-8c-n",
+        "root_to_close_gain": 0,
+        "root_to_close_path": [
+          "s1",
+          "s2",
+          "s8",
+          "s13",
+          "s16",
+          "s22",
+          "s87",
+          "s143",
+          "s370",
+          "s553"
+        ]
+      }
+    ]
+  },
+  "open_obligations": [
+    {
+      "kind": "persistent-9-9i-completion-state",
+      "physical_slack": -2910,
+      "required": "prove the counterexample completion unreachable after two exact returns, or carry cyclic component order, orientation, occupied completion junctions, and their entry debit in the successor state",
+      "symbolic_slack": 92,
+      "witness": "exact-double-0"
+    },
+    {
+      "kind": "hard-episode-recurrence",
+      "leaves": [
+        "8-8c-a",
+        "8-8c-n"
+      ],
+      "required": "materialize the full post-close physical stack and stable target history for every close outcome; classify its ordinary root/tree successor; add exact episode gains; prove every directed cycle has nonnegative total gain"
+    }
+  ],
+  "published_bound": "f(n) <= 18*n/11 + O(1)",
+  "record_theorem_proved": false,
+  "schema": "pancake-proof-status-v1",
+  "smallest_precise_frontier": "construct a completion-aware, reachable successor state for every hidden P2 exit, then prove the resulting episode graph has no negative cycle and a strict global rank",
+  "status": "INCOMPLETE",
+  "two_return_artifact": {
+    "physical_certificate_sound": false,
+    "physical_completion_counterexample": {
+      "actual_batch_margin_micro": -187648,
+      "actual_slack": -2910,
+      "completion_edges": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          10,
+          12
+        ]
+      ],
+      "final_actual_potential": 11379,
+      "final_hidden_bonds": [],
+      "final_partition_potential": 11379,
+      "final_runs": [
+        [
+          8,
+          9,
+          2
+        ],
+        [
+          1,
+          0,
+          6,
+          5,
+          13,
+          12
+        ],
+        [
+          11,
+          10
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "final_stack": [
+        8,
+        9,
+        2,
+        1,
+        0,
+        6,
+        5,
+        13,
+        12,
+        11,
+        10,
+        3,
+        4,
+        7
+      ],
+      "hidden_final_debit": 0,
+      "hidden_initial_debit": 3002,
+      "hidden_sb_credit": 1799,
+      "hidden_ss_credit": 1203,
+      "initial_actual_potential": 16169,
+      "initial_hidden_bonds": [
+        [
+          2,
+          3
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "initial_partition_potential": 19171,
+      "initial_runs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "initial_stack": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "mode_id": "exact-double-0",
+      "object_cuts": [
+        12,
+        9,
+        11,
+        6,
+        14,
+        8,
+        11
+      ],
+      "physical_cuts": [
+        10,
+        7,
+        10,
+        6,
+        14,
+        6,
+        13
+      ],
+      "status": "counterexample",
+      "symbolic_batch_margin_micro": 4480,
+      "symbolic_slack": 92,
+      "target_cycle": [
+        12,
+        13,
+        5,
+        6,
+        0,
+        1,
+        4,
+        7,
+        8,
+        9,
+        2,
+        3,
+        11,
+        10
+      ],
+      "two_return_debt_micro": 1408
+    },
+    "record_theorem_use_permitted": false,
+    "schema": "persistent-9-9i-certificate-status-v2",
+    "smallest_open_lemma": "prove the counterexample completion unreachable after two exact returns, or carry cyclic component order, orientation, occupied completion junctions, and their entry debit in the successor state",
+    "status": "refuted-physical-interface",
+    "symbolic_certificate": {
+      "arbitrary_target_completion_checked": false,
+      "fixed_minimum_slack": 92,
+      "fixed_modes": 279,
+      "modes": 286,
+      "observed_children": 191,
+      "observed_minimum_slack": 92,
+      "observed_modes": 7,
+      "physical_certificate_sound": false,
+      "record_theorem_use_permitted": false,
+      "status": "verified-symbolic-only"
+    }
+  }
+}

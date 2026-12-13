@@ -1,0 +1,136 @@
+{
+  "endpoint_weight_112": {
+    "backward_level_sizes": [
+      1,
+      18,
+      324,
+      5948,
+      100953,
+      1634519
+    ],
+    "exact_distance": 11,
+    "features": {
+      "bb": 6,
+      "block": 7,
+      "ends": 2,
+      "hard": 0,
+      "no_block": 0,
+      "singleton": 0,
+      "two_end_blocks": 1
+    },
+    "forward_level_sizes": [
+      1,
+      19,
+      349,
+      6469,
+      113837,
+      1890740
+    ],
+    "n": 21,
+    "no_path_at_or_below": 10,
+    "original_issue20_budget_flips": null,
+    "potential": 167,
+    "potential_budget_flips": 10,
+    "quotient_backward_states": 1741763,
+    "quotient_forward_states": 2011415,
+    "start": [
+      2,
+      1,
+      0,
+      5,
+      4,
+      3,
+      8,
+      7,
+      6,
+      11,
+      10,
+      9,
+      14,
+      13,
+      12,
+      17,
+      16,
+      15,
+      20,
+      19,
+      18
+    ],
+    "terminal_potential": -113,
+    "upper_path": [
+      3,
+      18,
+      3,
+      12,
+      15,
+      12,
+      21,
+      12,
+      6,
+      18,
+      3
+    ]
+  },
+  "n14": {
+    "backward_level_sizes": [
+      1,
+      11,
+      121,
+      1363,
+      13222
+    ],
+    "exact_distance": 9,
+    "features": {
+      "bb": 5,
+      "block": 6,
+      "ends": 2,
+      "hard": 0,
+      "no_block": 0,
+      "singleton": 0,
+      "two_end_blocks": 1
+    },
+    "forward_level_sizes": [
+      1,
+      13,
+      155,
+      1856,
+      20388
+    ],
+    "n": 14,
+    "no_path_at_or_below": 8,
+    "original_issue20_budget_flips": 10,
+    "potential": 111,
+    "potential_budget_flips": 8,
+    "quotient_backward_states": 14718,
+    "quotient_forward_states": 22413,
+    "start": [
+      0,
+      1,
+      11,
+      12,
+      13,
+      8,
+      9,
+      10,
+      6,
+      7,
+      3,
+      2,
+      4,
+      5
+    ],
+    "terminal_potential": -113,
+    "upper_path": [
+      2,
+      8,
+      14,
+      4,
+      2,
+      6,
+      2,
+      11,
+      3
+    ]
+  },
+  "status": "queue-free state potential refuted"
+}

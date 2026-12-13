@@ -1,0 +1,3 @@
+S-P1 leaves considered: 20
+mint-L AND attached within 6 flips: 0 of 20
+names: []

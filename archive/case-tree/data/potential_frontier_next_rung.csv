@@ -1,0 +1,2 @@
+n,max_depth,singleton,block,hard,top_block,bottom_block,two_end_blocks,no_block,ss,sb,bb,flip,orbits,covered_permutations,closing_depth,failures,worst
+11,30,12,20,3,-4,-4,1,2,0,2,1,11,1814400,39916800,0,19,1

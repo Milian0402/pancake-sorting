@@ -1,0 +1,11 @@
+progress rounds=64 explored=2523459
+progress rounds=128 explored=4081423
+progress rounds=192 explored=5563709
+progress rounds=256 explored=6751782
+progress rounds=320 explored=7535407
+progress rounds=384 explored=8385126
+progress rounds=448 explored=9366521
+progress rounds=512 explored=10288420
+progress rounds=576 explored=11011791
+progress rounds=640 explored=11573342
+{"verdict": "budget", "clean": true, "ratio": "13/8", "block": 18, "token_cap": 5, "explored_states": 12007227, "root_high": [32769, 32769], "root_low": [2560, 2048]}

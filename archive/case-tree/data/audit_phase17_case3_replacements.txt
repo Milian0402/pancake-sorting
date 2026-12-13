@@ -1,0 +1,9 @@
+exact case-3 obstruction leaves: 2
+3-3a-o: cuts=10,11; vector=(-1,0,2); L=2; R=5; target_gain=195; spectator_stable=true
+3-3h-j: cuts=8,9; vector=(-1,0,2); L=2; R=5; target_gain=195; spectator_stable=true
+minimum published surplus: 2
+minimum near-record gain: 195
+maximum exposure/surplus ratio: 5/2
+arbitrary spectators proved: true
+unresolved replacement obligations: 0
+VERDICT: CLEAN

@@ -1,0 +1,3 @@
+preset,n,singleton_weight,block_weight,top_discount,bottom_discount,flip_cost,coefficient_numerator,coefficient_denominator,depth_limit,complete_depth,complete,orbits,permutations,first_closed_depth,failures,worst_deficit,witness
+plain-five-fourths,11,5,8,0,0,4,5,4,11,11,1,1814400,39916800,-1,1,1,0 2 1 3 8 9 10 5 6 7 4
+plain-five-fourths,12,5,8,0,0,4,5,4,13,13,1,19958400,479001600,-1,3,1,0 2 1 3 8 9 10 11 5 6 7 4

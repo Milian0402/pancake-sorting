@@ -1,0 +1,5 @@
+n	states	terminals	max_distance	max_deficit2	max_nonterminal_deficit2	frontier_states
+2	2	2	0	0	NA	0
+4	24	8	2	0	-2	8
+6	720	12	5	0	-2	54
+8	40320	16	8	0	-2	232

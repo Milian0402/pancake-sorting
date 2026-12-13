@@ -1,0 +1,14 @@
+Nonempty middle gap by case {'3-1': 3, '3-3': 9, '3-6': 18, '3-7': 18, '3-8': 8, '3-9': 7, '8-1': 3, '8-3': 9, '8-6': 18, '8-7': 18, '8-8': 8, '8-9': 7, '9-1': 3, '9-3': 6, '9-6': 15, '9-7': 15, '9-8': 6, '9-9': 6}
+Total roots including three empty cases 180
+Excluded {'proper cycle': 9, 'cycle forces adjacency': 2, 'adjacent': 13}
+Nodes {'observe': 179, 'terminal_3run_n5': 1, 'leaf': 3453, 'impossible_adjacent': 51, 'gap_peek': 19}
+Minimum slack, minimum contractions 0 1
+Maximum cuts, maximum observations 16 6
+Tight leaves by (singletons lost, blocks lost, cuts) {(1, 3, 8): 143, (3, 1, 7): 782, (5, -1, 6): 386, (2, 6, 16): 2}
+Baseline 99270 word occurrences, 11679 distinct deficits, 3218 original open inputs.
+Original budget. New repairs 658 total repaired 9119 remaining 2560 [(5, 150), (6, 322), (7, 612), (8, 636), (9, 702), (10, 120), (11, 18)]
+New plans {'words': 41005, 'longest': 29, 'deepest': 7, 'physical': 41005, 'excluded': 48} obstruction {'top singleton': 60, 'top block, interval': 207, 'top block, matching': 51}
+Alternative on original 3218 only. 2266 old words, 95 new repairs, 857 open. {'words': 949, 'longest': 19, 'deepest': 2, 'physical': 949, 'excluded': 12}
+Restart at 3453 ordinary leaves. 1313 deficits, 1253 verified repairs, 60 remaining.
+Remaining by family [('3-1', 19), ('8-1', 22), ('8-8', 2), ('9-1', 17)]
+Alternative plans {'words': 33405, 'longest': 40, 'deepest': 14, 'physical': 33405, 'excluded': 397}

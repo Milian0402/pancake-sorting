@@ -1,0 +1,205 @@
+{
+  "status": "passed",
+  "symbolic_word_traces": {
+    "first_old": [
+      "a b c J d e f g h R",
+      "~J c b a d e f g h R",
+      "J c b a d e f g h R",
+      "b c ~J a d e f g h R",
+      "c b ~J a d e f g h R",
+      "e d a J b c f g h R",
+      "f c b ~J a d e g h R",
+      "J b c f a d e g h R",
+      "d a f c b ~J e g h R",
+      "a d f c b ~J e g h R",
+      "h g e J b c f d a R"
+    ],
+    "first_new": [
+      "a b c J d e f g h R",
+      "~J c b a d e f g h R",
+      "J c b a d e f g h R",
+      "d a b c ~J e f g h R",
+      "e J c b a d f g h R",
+      "f d a b c ~J e g h R",
+      "b a d f c ~J e g h R",
+      "c f d a b ~J e g h R",
+      "a d f c b ~J e g h R",
+      "h g e J b c f d a R"
+    ],
+    "second_old": [
+      "a A B b c d C R",
+      "b ~B ~A a c d C R",
+      "B b ~A a c d C R",
+      "~B b ~A a c d C R",
+      "~C d c a A b B R",
+      "~A a c d C b B R",
+      "d c a A C b B R",
+      "a c d A C b B R",
+      "c a d A C b B R",
+      "~B b ~C ~A d a c R",
+      "A C b B d a c R"
+    ],
+    "second_new": [
+      "a A B b c d C R",
+      "~A a B b c d C R",
+      "d c b ~B a A C R",
+      "c d b ~B a A C R",
+      "~C ~A a B b d c R",
+      "~B a A C b d c R",
+      "b ~C ~A a B d c R",
+      "a A C b B d c R",
+      "d ~B b ~C ~A a c R",
+      "A C b B d a c R"
+    ]
+  },
+  "substitutions": {
+    "first_signed_gap_substitutions": 120,
+    "second_signed_gap_substitutions": 1024,
+    "rejected_out_of_domain_guards": 3
+  },
+  "inverse_loop_tails": 153,
+  "ordinary_runs_and_cost": {
+    "permutations": 5914,
+    "physical_sorting_tapes": 11824,
+    "flip_delta_counts": {
+      "-1": 7148,
+      "0": 42763,
+      "1": 55804
+    }
+  },
+  "protected_witness": {
+    "canonical_input": [
+      8,
+      3,
+      7,
+      6,
+      5,
+      4,
+      9,
+      2,
+      13,
+      10,
+      11,
+      12,
+      1,
+      14,
+      0,
+      17,
+      16,
+      15
+    ],
+    "canonical_minimum": 6,
+    "canonical_exclusion_nodes": 39,
+    "canonical_six_flip_word": [
+      6,
+      5,
+      7,
+      13,
+      5,
+      13
+    ],
+    "arrangements": 48,
+    "at_most_five": 40,
+    "no_word_at_most_five": [
+      [
+        1,
+        2,
+        8,
+        3,
+        4,
+        5,
+        9,
+        6,
+        7,
+        10
+      ],
+      [
+        1,
+        2,
+        8,
+        3,
+        4,
+        5,
+        9,
+        7,
+        6,
+        10
+      ],
+      [
+        3,
+        4,
+        5,
+        8,
+        1,
+        2,
+        9,
+        7,
+        6,
+        10
+      ],
+      [
+        5,
+        4,
+        3,
+        8,
+        1,
+        2,
+        9,
+        7,
+        6,
+        10
+      ],
+      [
+        3,
+        4,
+        5,
+        8,
+        7,
+        6,
+        9,
+        1,
+        2,
+        10
+      ],
+      [
+        5,
+        4,
+        3,
+        8,
+        7,
+        6,
+        9,
+        1,
+        2,
+        10
+      ],
+      [
+        7,
+        6,
+        8,
+        5,
+        4,
+        3,
+        9,
+        1,
+        2,
+        10
+      ],
+      [
+        7,
+        6,
+        8,
+        5,
+        4,
+        3,
+        9,
+        2,
+        1,
+        10
+      ]
+    ],
+    "total_arrangement_search_nodes": 1110,
+    "scope": "original three gap cores remain intact; no unrestricted sorting lower bound"
+  },
+  "record_bound": "not proved by these checks"
+}

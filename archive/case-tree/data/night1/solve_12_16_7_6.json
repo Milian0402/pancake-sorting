@@ -1,0 +1,3 @@
+progress rounds=64 explored=7937072
+progress rounds=128 explored=16597612
+{"verdict": "feasible", "clean": true, "ratio": "12/7", "block": 16, "token_cap": 6, "explored_states": 20089542, "root_high": [2688, 2496], "root_low": [2240, 1792]}

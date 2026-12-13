@@ -1,0 +1,18 @@
+case	8-8c-a@8@5
+mode	full
+initial_potential	16776
+component_floor	4790
+structural_ceiling	10
+depth	unique_frontier	actions	survivors	best_slack
+0	1	0	1	NA
+1	27	27	27	-504
+2	557	572	557	-401
+3	9922	10472	9922	-905
+4	155069	174529	155069	-206
+5	2114941	2606431	2114941	-710
+6	NA	34345322	828403	-11
+7	NA	15558804	159511	-1111
+8	NA	2702105	18721	-412
+9	NA	275024	0	-1512
+10	NA	0	0	NA
+status	hold_through_structural_ceiling

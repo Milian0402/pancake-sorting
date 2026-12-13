@@ -1,0 +1,72 @@
+{
+  "amano": {
+    "generic_cells": 21,
+    "max_blocks": 16,
+    "surplus": 123
+  },
+  "direct": [
+    {
+      "all_block": {
+        "equality": 0,
+        "max_distance": 1,
+        "min_slack": 3,
+        "states": 8
+      },
+      "closing_depth": 1,
+      "n": 4,
+      "permutations": 24
+    },
+    {
+      "all_block": {
+        "equality": 0,
+        "max_distance": 1,
+        "min_slack": 3,
+        "states": 20
+      },
+      "closing_depth": 3,
+      "n": 5,
+      "permutations": 120
+    },
+    {
+      "all_block": {
+        "equality": 0,
+        "max_distance": 3,
+        "min_slack": 2,
+        "states": 96
+      },
+      "closing_depth": 3,
+      "n": 6,
+      "permutations": 720
+    },
+    {
+      "all_block": {
+        "equality": 0,
+        "max_distance": 3,
+        "min_slack": 2,
+        "states": 266
+      },
+      "closing_depth": 5,
+      "n": 7,
+      "permutations": 5040
+    },
+    {
+      "all_block": {
+        "equality": 0,
+        "max_distance": 5,
+        "min_slack": 2,
+        "states": 1024
+      },
+      "closing_depth": 6,
+      "n": 8,
+      "permutations": 40320
+    }
+  ],
+  "envelope": "Psi <= 30n+66",
+  "envelope_words": 32766,
+  "flip_cost": 28,
+  "opening_states": 4452,
+  "potential": "30S+47B+28H-19BB-82T+84E+62U+4",
+  "relation_checks": 46224,
+  "status": "finite audit only; arbitrary-n coverage open",
+  "terminal": -113
+}

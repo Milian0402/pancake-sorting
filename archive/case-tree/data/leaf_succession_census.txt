@@ -1,0 +1,22 @@
+leaves: 2296; zero-slack: 558
+
+== dispatch information census ==
+final-state top kind: {'_': 1975, 'S': 293, 'B': 28}
+final-state gapless head length: {0: 1975, 1: 321}
+initial-state top kind: {'S': 956, 'B': 1340}
+initial head length: {1: 1375, 2: 886, 3: 35}
+zero-slack finals top kind: {'_': 491, 'S': 67}
+
+== succession graph (complete over-approximation) ==
+distinct final heads: 3; distinct initial heads: 8
+ordered pairs: 5271616; edges admitted: 4852228; excluded by visible structure: 419388 (7.96%)
+
+== zero-slack subgraph ==
+nodes: 558; edges: 285435; self-loops: 498
+nontrivial SCCs: 1; sizes: {558: 1}
+largest tight SCC: 558 of 558 zero-slack leaves
+vectors in largest SCC: {(-2, -1, 6): 302, (1, -5, 6): 250, (-4, -2, 12): 1, (-1, -6, 12): 5}
+
+== consequence for weight perturbation ==
+tight vectors with a self-succeeding leaf: [(-4, -2, 12), (-2, -1, 6), (-1, -6, 12), (1, -5, 6)]
+each such vector is a standalone cycle constraint: a*(-s) + b*(-b) >= c*f must hold for it alone

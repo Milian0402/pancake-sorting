@@ -1,0 +1,8 @@
+mode census over 302 P2 leaves (orientations of first two stock blocks, attachment of first):
+  ('LL', 'att'): 21 leaves, 6 ready
+  ('LL', 'gap'): 101 leaves, 0 ready
+  ('LR', 'att'): 17 leaves, 0 ready
+  ('LR', 'gap'): 69 leaves, 0 ready
+  ('RL', 'gap'): 32 leaves, 0 ready
+  ('RR', 'gap'): 61 leaves, 0 ready
+  ('other', '-'): 1 leaves, 0 ready

@@ -1,0 +1,18 @@
+n 1 all 1 exact 1 max flips 0 largest excess 0 cumulative fallback 0
+n 2 all 2 exact 2 max flips 1 largest excess 0 cumulative fallback 0
+n 3 all 6 exact 6 max flips 3 largest excess 0 cumulative fallback 0
+n 4 all 24 exact 23 max flips 4 largest excess 1 cumulative fallback 0
+n 5 all 120 exact 112 max flips 6 largest excess 1 cumulative fallback 0
+n 6 all 720 exact 662 max flips 7 largest excess 2 cumulative fallback 0
+n 7 all 5040 exact 4594 max flips 9 largest excess 3 cumulative fallback 0
+n 8 all 40320 exact 36656 max flips 11 largest excess 3 cumulative fallback 0
+n 9 all 362880 exact 328960 max flips 13 largest excess 4 cumulative fallback 0
+Opening and fallback n 10 cases 35
+Opening and fallback n 11 cases 35
+Opening and fallback n 22 cases 35
+Opening and fallback n 35 cases 35
+Opening and fallback n 48 cases 35
+Opening and fallback n 100 cases 35
+Opening and fallback n 230 cases 8
+Opening and fallback n 500 cases 8
+Input checks passed.

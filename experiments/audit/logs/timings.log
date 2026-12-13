@@ -1,0 +1,4 @@
+arm64 3.14.10
+20 180 PR, reviewed ms/stack, ratio 0.3273 0.5514 1.685
+100 60 PR, reviewed ms/stack, ratio 6.4832 10.5132 1.622
+300 14 PR, reviewed ms/stack, ratio 55.3664 93.7281 1.693

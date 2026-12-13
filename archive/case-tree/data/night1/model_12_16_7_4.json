@@ -1,0 +1,6 @@
+{"n": 4, "permutations": null, "worst_flips": 6, "asymptotic_slope": "12/7", "slope_times_n": 6.86}
+{"n": 5, "permutations": null, "worst_flips": 7, "asymptotic_slope": "12/7", "slope_times_n": 8.57}
+{"n": 6, "permutations": null, "worst_flips": 10, "asymptotic_slope": "12/7", "slope_times_n": 10.29}
+{"n": 7, "permutations": null, "worst_flips": 12, "asymptotic_slope": "12/7", "slope_times_n": 12.0}
+{"n": 8, "permutations": null, "worst_flips": 14, "asymptotic_slope": "12/7", "slope_times_n": 13.71}
+{"status": "ok", "worst": {"4": 6, "5": 7, "6": 10, "7": 12, "8": 14}}

@@ -1,0 +1,13 @@
+phase-1 coverage obligations: 4386
+direct elastic edges: 4284
+direct witness edges: 81
+surplus redispatch edges: 32
+typed executable edges: 4397
+joint-class obligations: 11
+joint unique targets: 11
+joint ambiguous targets: 0
+joint missing targets: 0
+induction targets: 0
+target kinds: dispatch_node=94, macro_leaf=4271, root_case=32
+unresolved executable coverage edges: 0
+VERDICT: CLEAN

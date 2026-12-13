@@ -1,0 +1,34 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+case_search_13_8
+.lake/
+/experiments/beam.so
+/experiments/openproof
+/experiments/audit/open_all
+/experiments/base/signed.dylib
+/experiments/search85/search/compiled/
+/proof21/crosscheck
+
+/.build/
+
+# External 2009 source and locally regenerated historical inputs
+Completed Solution 9-5-07.txt
+Completed Solution 9-5-07.txt.gz
+published_18_11_certificate.txt
+published_18_11_certificate.txt.gz
+cases.inc
+/archive/case-tree/data/.cases-2009-*
+/archive/case-tree/data/assault_seeds.tsv
+/archive/case-tree/data/champion_seeds.tsv
+/archive/case-tree/data/champion_tight_seeds.tsv
+/archive/case-tree/data/easy_validation_cases.tsv
+/archive/case-tree/data/failing_252.tsv
+/archive/case-tree/data/final_wave_d14.tsv
+/archive/case-tree/data/final_wave_d15.tsv
+/archive/case-tree/data/final_wave_d16.tsv
+/archive/case-tree/data/motif_a_cases.tsv
+/archive/case-tree/data/record_source_roots.tsv
+/archive/case-tree/data/survivors_192.tsv
+/archive/case-tree/data/near_record_p2_probe.tsv
+/archive/case-tree/data/night1/ready_signature.txt

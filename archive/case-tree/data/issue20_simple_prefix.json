@@ -1,0 +1,14 @@
+{
+  "distance": "ceil(3k/2)",
+  "first_paying_even_size": 6,
+  "first_paying_odd_size": 7,
+  "hard_link_loss_bound": "H_before-H_after <= k",
+  "potential_drop": "at least 26k-27",
+  "sample_margins": {
+    "5": -9,
+    "6": 3,
+    "7": 1,
+    "8": 13
+  },
+  "status": "simple top-prefix dispatch proved for every k>=6"
+}

@@ -1,0 +1,8 @@
+Nonempty middle gap by case {'3-1': 3, '3-3': 9, '3-6': 18, '3-7': 18, '3-8': 8, '3-9': 7, '8-1': 3, '8-3': 9, '8-6': 18, '8-7': 18, '8-8': 8, '8-9': 7, '9-1': 3, '9-3': 6, '9-6': 15, '9-7': 15, '9-8': 6, '9-9': 6}
+Total roots including three empty cases 180
+Excluded {'proper cycle': 9, 'cycle forces adjacency': 2, 'adjacent': 13}
+Nodes {'observe': 179, 'terminal_3run_n5': 1, 'leaf': 3453, 'impossible_adjacent': 51, 'gap_peek': 19}
+Minimum slack, minimum contractions 0 1
+Maximum cuts, maximum observations 16 6
+Tight leaves by (singletons lost, blocks lost, cuts) {(1, 3, 8): 143, (3, 1, 7): 782, (5, -1, 6): 386, (2, 6, 16): 2}
+Matched all overlaps using slot assignments {73: 14, 70: 264, 6: 40}

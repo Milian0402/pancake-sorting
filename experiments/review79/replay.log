@@ -1,0 +1,14 @@
+Nonempty middle gap by case {'3-1': 3, '3-3': 9, '3-6': 18, '3-7': 18, '3-8': 8, '3-9': 7, '8-1': 3, '8-3': 9, '8-6': 18, '8-7': 18, '8-8': 8, '8-9': 7, '9-1': 3, '9-3': 6, '9-6': 15, '9-7': 15, '9-8': 6, '9-9': 6}
+Total roots including three empty cases 180
+Excluded {'proper cycle': 9, 'cycle forces adjacency': 2, 'adjacent': 13}
+Nodes {'observe': 179, 'leaf': 3453, 'terminal_3run_n5': 1, 'impossible_adjacent': 51, 'gap_peek': 19}
+Minimum slack, minimum contractions 0 1
+Maximum cuts, maximum observations 16 6
+Tight leaves by (singletons lost, blocks lost, cuts) {(1, 3, 8): 143, (3, 1, 7): 782, (5, -1, 6): 386, (2, 6, 16): 2}
+Hit Counter({'total': 3379, 'symbolically tight': 1285, 'depth 16': 2}) concretely tight Counter({(3, 1, 7): 733, (5, -1, 6): 363, (1, 3, 8): 127, (2, 6, 16): 2}) trivial flips Counter({1: 5})
+Unreached 74 Counter({('3-1', 'orientation'): 31, ('8-1', 'orientation'): 22, ('9-1', 'orientation'): 14, ('9', 'adjacent'): 4, ('3', 'adjacent'): 3})
+Unexplained []
+Witness (1, 3, 8) ([3, 22, 23, 12, 13, 6, 7, 14, 15, 10, 11, 1, 2, 5, 4, 8, 9, 16, 17, 24, 0, 21, 20, 18, 19], [15, 14, 15, 3, 21, 16, 21, 15], 'emptyY:3')
+Witness (3, 1, 7) ([2, 3, 9, 11, 10, 0, 1, 7, 5, 6, 12, 8, 13, 14, 4], [5, 2, 7, 2, 15, 11, 7], 'sec1:8-1')
+Witness (5, -1, 6) ([9, 10, 4, 11, 2, 5, 6, 1, 3, 7, 8, 0, 12], [7, 11, 4, 8, 2, 6], 'sec1:9-1')
+Witness (2, 6, 16) ([26, 32, 31, 33, 34, 4, 5, 17, 16, 22, 23, 2, 3, 14, 15, 44, 43, 0, 1, 38, 37, 8, 9, 52, 53, 41, 42, 21, 20, 50, 51, 29, 30, 36, 35, 48, 47, 13, 12, 6, 7, 24, 25, 49, 11, 10, 19, 18, 28, 27, 46, 45, 40, 39], [29, 50, 21, 14, 15, 7, 22, 7, 18, 44, 46, 40, 42, 36, 38, 32], 'sec389:3-3')

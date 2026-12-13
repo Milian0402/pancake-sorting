@@ -1,0 +1,108 @@
+{
+  "exact_double_0": {
+    "displayed_counterexample": {
+      "cycle": [
+        12,
+        13,
+        5,
+        6,
+        0,
+        1,
+        4,
+        7,
+        8,
+        9,
+        2,
+        3,
+        11,
+        10
+      ],
+      "discrepancy": 3002,
+      "final_potential": 11379,
+      "initial_marked_potential": 19171,
+      "initial_maximal_potential": 16169,
+      "marked_gain": 92,
+      "maximal_run_gain": -2910
+    },
+    "marked_gain_max": 92,
+    "marked_gain_min": 92,
+    "maximal_run_blockers": 3,
+    "maximal_run_gain_max": 92,
+    "maximal_run_gain_min": -2910,
+    "physical_cuts": [
+      10,
+      7,
+      10,
+      6,
+      14,
+      6,
+      13
+    ],
+    "target_completions": 8,
+    "target_forest_components": [
+      [
+        7,
+        4,
+        1,
+        0,
+        6,
+        5,
+        13,
+        12
+      ],
+      [
+        2,
+        9,
+        8
+      ],
+      [
+        3,
+        11,
+        10
+      ]
+    ]
+  },
+  "gap_transport": {
+    "conditionally_trivial_steps": 0,
+    "empty_nonempty_patterns": 256,
+    "materializations": 304,
+    "multi_run_patterns": 48,
+    "replayed_steps": 2128
+  },
+  "linear_upper_bound": {
+    "condition": "2395 <= 2*1799",
+    "potential_at_most": "1799*n",
+    "satisfied": true
+  },
+  "merge_credits": {
+    "block_block": 2395,
+    "singleton_block": 1799,
+    "singleton_singleton": 1203
+  },
+  "scope": "This proves the completion-independent lifting of the certified branch to a committed-bond potential. It is not a complete 1799/1100 controller or a new general upper bound.",
+  "small_state_transport": {
+    "legal_boundary_flips": 20296,
+    "marked_states": 4626,
+    "maximum_latent_credit": 8399,
+    "maximum_n": 6,
+    "optional_merges": 30660
+  },
+  "status": "committed-bond lifting witness verified",
+  "trivial_cut_transport": {
+    "checked_prefixes": 77,
+    "free_commitments": 21,
+    "object_states": 77
+  },
+  "two_return_batch": {
+    "escape_slack": 92,
+    "net_margin": "559/8",
+    "net_margin_micro": 4472,
+    "observation_charge": "1/8",
+    "return_debt": 22
+  },
+  "weights": {
+    "block": 2395,
+    "flip": 1100,
+    "singleton": 1799
+  }
+}

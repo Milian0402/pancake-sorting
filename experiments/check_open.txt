@@ -1,0 +1,2 @@
+Post-first view ((1,), None, (0, 2), None) partial failures 0 without a small cycle 0 {4: 1}
+Post-first view ((3,), None, (1,), None, (0, 2), None) partial failures 368 without a small cycle 0 {4: 1, 3: 6996, 2: 74907, 1: 2290637}

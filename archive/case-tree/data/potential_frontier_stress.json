@@ -1,0 +1,12 @@
+{
+  "potential": "11S+18B+3H+2SB+BB-4T+2U+J",
+  "flip_cost": 10,
+  "patterns": 1115,
+  "failures": 0,
+  "maximum_blocks": 10,
+  "maximum_pancakes": 48,
+  "maximum_states": 3628800,
+  "selection_state_cap": 2000000,
+  "depth": 32,
+  "failure_details": []
+}

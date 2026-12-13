@@ -1,0 +1,8 @@
+section 3 cell B _ ~H _ ~A I _ ~C _
+  post-flip: I _ ~CBA~ _ H~ _
+  successor cases certain: ['2']; surplus discharge: YES via case 2
+section 8 cell B~C _ ~H _ ~A I _ D _
+  post-flip: I _ D~A~ _ H~ _
+  successor cases certain: ['2']; surplus discharge: YES via case 2
+
+Rule: -2/11 deficiency + Table 1 excess (>= +1/11 for cases 1,2,4,5,6,7) > 0, per the paper's Section 3 arithmetic.

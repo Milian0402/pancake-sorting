@@ -1,0 +1,14 @@
+near-target carried merge branches: 15307
+archive-suffix boundary-safe branches: 14231
+archive-suffix paying branches: 14231
+archive-suffix failing branches: 0
+later-cut split obstructions: 1076
+split initiating transitions: 607
+split signatures: 913
+split shapes: BB=144, BS=566, SS=366
+split distance after merge: 1=9, 2=341, 3=309, 4=108, 5=187, 6=49, 7=49, 8=13, 10=11
+single-merge replay census complete: true
+nested accidental merges proved: false
+spectator stability proved: false
+unresolved replay accounting failures: 0
+VERDICT: CLEAN

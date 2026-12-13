@@ -1,0 +1,20 @@
+Nonempty middle gap by case {'3-1': 3, '3-3': 9, '3-6': 18, '3-7': 18, '3-8': 8, '3-9': 7, '8-1': 3, '8-3': 9, '8-6': 18, '8-7': 18, '8-8': 8, '8-9': 7, '9-1': 3, '9-3': 6, '9-6': 15, '9-7': 15, '9-8': 6, '9-9': 6}
+Total roots including three empty cases 180
+Excluded {'proper cycle': 9, 'cycle forces adjacency': 2, 'adjacent': 13}
+Nodes {'observe': 179, 'leaf': 3453, 'terminal_3run_n5': 1, 'impossible_adjacent': 51, 'gap_peek': 19}
+Minimum slack, minimum contractions 0 1
+Maximum cuts, maximum observations 16 6
+Tight leaves by (singletons lost, blocks lost, cuts) {(1, 3, 8): 143, (3, 1, 7): 782, (5, -1, 6): 386, (2, 6, 16): 2}
+Checked finishes {'input leaves': 26, 'orientation and cut choices': 494, 'concrete replays': 1482} unique signed plans 494
+Partial 21/13 search. Deficient leaves 386 repaired by observations used {0: 262, 1: 15, 2: 4}
+Still open 105 Counter({'8-1': 38, '3-1': 34, '9-1': 33})
+1 1 0 0 0
+2 2 1 1 0
+3 6 3 3 0
+4 24 6 5 4
+5 120 8 8 22
+6 720 10 10 122
+7 5040 12 12 737
+8 40320 13 13 5131
+9 362880 16 15 43114
+600 additional stacks passed

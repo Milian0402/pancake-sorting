@@ -1,0 +1,11 @@
+Chosen 67 71 82
+Uniform 10 {'count': 1000, 'equal': 685, 'ours': 10207, 'PR': 10777, 'ours shorter': 310, 'PR shorter': 5}
+Uniform 20 {'count': 600, 'equal': 433, 'ours': 13794, 'PR': 14066, 'ours shorter': 163, 'PR shorter': 4}
+Uniform 50 {'count': 400, 'equal': 304, 'ours': 24196, 'PR': 24359, 'ours shorter': 95, 'PR shorter': 1}
+Uniform 100 {'count': 200, 'equal': 148, 'ours': 24471, 'PR': 24566, 'ours shorter': 52}
+Uniform 250 {'count': 75, 'equal': 53, 'ours': 23019, 'PR': 23075, 'ours shorter': 22}
+Uniform 500 {'count': 30, 'ours shorter': 12, 'ours': 18582, 'PR': 18665, 'equal': 18}
+Uniform 1000 {'count': 10, 'equal': 10, 'ours': 12294, 'PR': 12294}
+Strides and repeated gadgets {'count': 1204, 'equal': 946, 'ours': 106254, 'PR': 106629, 'ours shorter': 258}
+Long blocks with rotated target {'count': 1000, 'equal': 782, 'ours': 19253, 'PR': 19540, 'ours shorter': 209, 'PR shorter': 9}
+ours shorter example 128 152 162

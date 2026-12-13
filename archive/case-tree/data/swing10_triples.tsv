@@ -1,0 +1,75 @@
+3-1a-a+N0m4WW	B S V _ T _ W _ H _ ~A I _ ~C _
+3-1a-a+N0m6WW	B S V _ T _ H _ W _ ~A I _ ~C _
+3-1a-a+N0m4W~	B S V _ T _ W~ _ H _ ~A I _ ~C _
+3-1a-a+N0m6W~	B S V _ T _ H _ W~ _ ~A I _ ~C _
+3-1a-a+N0m4~W	B S V _ T _ ~W _ H _ ~A I _ ~C _
+3-1a-a+N0m6~W	B S V _ T _ H _ ~W _ ~A I _ ~C _
+3-1a-a+N1m6WW	B S _ T V _ H _ W _ ~A I _ ~C _
+3-1a-a+N1m9WW	B S _ T V _ H _ ~A I _ W _ ~C _
+3-1a-a+N1m6W~	B S _ T V _ H _ W~ _ ~A I _ ~C _
+3-1a-a+N1m9W~	B S _ T V _ H _ ~A I _ W~ _ ~C _
+3-1a-a+N1m6~W	B S _ T V _ H _ ~W _ ~A I _ ~C _
+3-1a-a+N1m9~W	B S _ T V _ H _ ~A I _ ~W _ ~C _
+3-1a-a+N2m9WW	B S _ T _ H V _ ~A I _ W _ ~C _
+3-1a-a+N2m11WW	B S _ T _ H V _ ~A I _ ~C _ W _
+3-1a-a+N2m9W~	B S _ T _ H V _ ~A I _ W~ _ ~C _
+3-1a-a+N2m11W~	B S _ T _ H V _ ~A I _ ~C _ W~ _
+3-1a-a+N2m9~W	B S _ T _ H V _ ~A I _ ~W _ ~C _
+3-1a-a+N2m11~W	B S _ T _ H V _ ~A I _ ~C _ ~W _
+3-1a-a+N3m11WW	B S _ T _ H _ ~A I V _ ~C _ W _
+3-1a-a+N3m11W~	B S _ T _ H _ ~A I V _ ~C _ W~ _
+3-1a-a+N3m11~W	B S _ T _ H _ ~A I V _ ~C _ ~W _
+3-1a-c-a+N0m4WW	B S V _ R _ W _ ~T _ H _ ~A I _ ~C _
+3-1a-c-a+N0m6WW	B S V _ R _ ~T _ W _ H _ ~A I _ ~C _
+3-1a-c-a+N0m4W~	B S V _ R _ W~ _ ~T _ H _ ~A I _ ~C _
+3-1a-c-a+N0m6W~	B S V _ R _ ~T _ W~ _ H _ ~A I _ ~C _
+3-1a-c-a+N0m4~W	B S V _ R _ ~W _ ~T _ H _ ~A I _ ~C _
+3-1a-c-a+N0m6~W	B S V _ R _ ~T _ ~W _ H _ ~A I _ ~C _
+3-1a-c-a+N1m6WW	B S _ R V _ ~T _ W _ H _ ~A I _ ~C _
+3-1a-c-a+N1m8WW	B S _ R V _ ~T _ H _ W _ ~A I _ ~C _
+3-1a-c-a+N1m6W~	B S _ R V _ ~T _ W~ _ H _ ~A I _ ~C _
+3-1a-c-a+N1m8W~	B S _ R V _ ~T _ H _ W~ _ ~A I _ ~C _
+3-1a-c-a+N1m6~W	B S _ R V _ ~T _ ~W _ H _ ~A I _ ~C _
+3-1a-c-a+N1m8~W	B S _ R V _ ~T _ H _ ~W _ ~A I _ ~C _
+3-1a-c-a+N2m8WW	B S _ R _ ~T V _ H _ W _ ~A I _ ~C _
+3-1a-c-a+N2m11WW	B S _ R _ ~T V _ H _ ~A I _ W _ ~C _
+3-1a-c-a+N2m8W~	B S _ R _ ~T V _ H _ W~ _ ~A I _ ~C _
+3-1a-c-a+N2m11W~	B S _ R _ ~T V _ H _ ~A I _ W~ _ ~C _
+3-1a-c-a+N2m8~W	B S _ R _ ~T V _ H _ ~W _ ~A I _ ~C _
+3-1a-c-a+N2m11~W	B S _ R _ ~T V _ H _ ~A I _ ~W _ ~C _
+3-1a-c-a+N3m11WW	B S _ R _ ~T _ H V _ ~A I _ W _ ~C _
+3-1a-c-a+N3m13WW	B S _ R _ ~T _ H V _ ~A I _ ~C _ W _
+3-1a-c-a+N3m11W~	B S _ R _ ~T _ H V _ ~A I _ W~ _ ~C _
+3-1a-c-a+N3m13W~	B S _ R _ ~T _ H V _ ~A I _ ~C _ W~ _
+3-1a-c-a+N3m11~W	B S _ R _ ~T _ H V _ ~A I _ ~W _ ~C _
+3-1a-c-a+N3m13~W	B S _ R _ ~T _ H V _ ~A I _ ~C _ ~W _
+3-1a-c-a+N4m13WW	B S _ R _ ~T _ H _ ~A I V _ ~C _ W _
+3-1a-c-a+N4m13W~	B S _ R _ ~T _ H _ ~A I V _ ~C _ W~ _
+3-1a-c-a+N4m13~W	B S _ R _ ~T _ H _ ~A I V _ ~C _ ~W _
+3-1a-c-h+N0m4WW	B S V _ ~T _ W _ H _ R _ ~A I _ ~C _
+3-1a-c-h+N0m6WW	B S V _ ~T _ H _ W _ R _ ~A I _ ~C _
+3-1a-c-h+N0m4W~	B S V _ ~T _ W~ _ H _ R _ ~A I _ ~C _
+3-1a-c-h+N0m6W~	B S V _ ~T _ H _ W~ _ R _ ~A I _ ~C _
+3-1a-c-h+N0m4~W	B S V _ ~T _ ~W _ H _ R _ ~A I _ ~C _
+3-1a-c-h+N0m6~W	B S V _ ~T _ H _ ~W _ R _ ~A I _ ~C _
+3-1a-c-h+N1m6WW	B S _ ~T V _ H _ W _ R _ ~A I _ ~C _
+3-1a-c-h+N1m8WW	B S _ ~T V _ H _ R _ W _ ~A I _ ~C _
+3-1a-c-h+N1m6W~	B S _ ~T V _ H _ W~ _ R _ ~A I _ ~C _
+3-1a-c-h+N1m8W~	B S _ ~T V _ H _ R _ W~ _ ~A I _ ~C _
+3-1a-c-h+N1m6~W	B S _ ~T V _ H _ ~W _ R _ ~A I _ ~C _
+3-1a-c-h+N1m8~W	B S _ ~T V _ H _ R _ ~W _ ~A I _ ~C _
+3-1a-c-h+N2m8WW	B S _ ~T _ H V _ R _ W _ ~A I _ ~C _
+3-1a-c-h+N2m11WW	B S _ ~T _ H V _ R _ ~A I _ W _ ~C _
+3-1a-c-h+N2m8W~	B S _ ~T _ H V _ R _ W~ _ ~A I _ ~C _
+3-1a-c-h+N2m11W~	B S _ ~T _ H V _ R _ ~A I _ W~ _ ~C _
+3-1a-c-h+N2m8~W	B S _ ~T _ H V _ R _ ~W _ ~A I _ ~C _
+3-1a-c-h+N2m11~W	B S _ ~T _ H V _ R _ ~A I _ ~W _ ~C _
+3-1a-c-h+N3m11WW	B S _ ~T _ H _ R V _ ~A I _ W _ ~C _
+3-1a-c-h+N3m13WW	B S _ ~T _ H _ R V _ ~A I _ ~C _ W _
+3-1a-c-h+N3m11W~	B S _ ~T _ H _ R V _ ~A I _ W~ _ ~C _
+3-1a-c-h+N3m13W~	B S _ ~T _ H _ R V _ ~A I _ ~C _ W~ _
+3-1a-c-h+N3m11~W	B S _ ~T _ H _ R V _ ~A I _ ~W _ ~C _
+3-1a-c-h+N3m13~W	B S _ ~T _ H _ R V _ ~A I _ ~C _ ~W _
+3-1a-c-h+N4m13WW	B S _ ~T _ H _ R _ ~A I V _ ~C _ W _
+3-1a-c-h+N4m13W~	B S _ ~T _ H _ R _ ~A I V _ ~C _ W~ _
+3-1a-c-h+N4m13~W	B S _ ~T _ H _ R _ ~A I V _ ~C _ ~W _

@@ -1,0 +1,14 @@
+# family n batches samples rounds methods phases
+uniform 8 15 384 8 0123 c
+uniform 12 15 342 8 0123 c
+uniform 16 15 256 8 0123 c
+uniform 32 15 128 8 0123 c
+uniform 100 15 41 8 0123 c
+uniform 256 15 16 8 0123 c
+uniform 512 15 8 8 0123 c
+uniform 1000 15 5 8 0123 c
+uniform 2304 15 2 8 0123 c
+uniform 4096 15 1 8 0123 c
+uniform 8192 15 1 8 0123 c
+uniform 16384 15 1 8 0123 c
+uniform 100000 15 1 8 0123 c

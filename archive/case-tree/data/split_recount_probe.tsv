@@ -1,0 +1,185 @@
+witness	r	pair_end	spect	block_size	printed	no_split_dist	split_dist	nu_drop	verdict
+A0+ p A1+ s q	1	bottom	1	2	yes	6	6	5.0	AT_2R+4_COVERED
+A0+ A1+ s p s q	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ A1+ s q s p	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ p A1+ s q s	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ p A1+ s s q	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ p s A1+ s q	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ s A1- p s q	1	bottom	2	2	yes	6	6	5.0	AT_2R+4_COVERED
+A0+ s p A1+ s q	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ s p s q A1+	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ s q A1+ s p	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ s q s p A1+	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- A1+ s p s q	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- s p A1+ s q	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- s p s q A1+	1	bottom	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ A1+ p s q	1	top	1	2	yes	6	5	5.0	RECOVERS_2R+3
+A0+ A1+ q s p	1	top	1	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ q A1+ s p	1	top	1	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ q s A1+ p	1	top	1	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ A1+ p s q	1	top	1	3	yes	6	6	5.0	AT_2R+4_COVERED
+A0+ A1+ p s q s	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ A1+ p s s q	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ A1+ q s p s	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ A1+ q s s p	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ A1+ s p s q	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ A1+ s q s p	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ p s A1+ s q	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ p s q s A1+	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ q A1+ s p s	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ q A1+ s s p	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ q s A1+ p s	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ q s A1+ s p	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ q s p s A1+	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ q s s A1+ p	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ s A1+ p s q	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ s A1+ q s p	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0+ s q A1+ s p	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0+ s q s A1+ p	1	top	2	2	no	6	5	5.0	RECOVERS_2R+3
+A0- p s A1- s q	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- q s p s A1-	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- s A1+ q s p	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- s p A1- s q	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- s p s A1+ q	1	top	2	2	no	6	6	5.0	AT_2R+4_COVERED
+A0- s q s A1+ p	1	top	2	2	yes	6	6	5.0	AT_2R+4_COVERED
+A0+ p A1+ A2+ s q	2	bottom	1	2	yes	8	8	7.0	AT_2R+4_COVERED
+A0- p s q A1+ A2+	2	bottom	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2+ s p s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ A2+ s q s p	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ s A2- p s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ s p A2+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ s p s q A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ s q s p A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A2+ s q A1+ s p	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p A1+ A2+ s q s	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p A1+ A2+ s s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p A1+ s A2+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p A2+ s A1+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p A2+ s q s A1+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p s A1+ A2+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p s q s A1+ A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s A1+ p A2+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s A2- p A1+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s A2- p s A1+ q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s A2- q A1+ s p	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s p A1+ A2+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s p A1+ s q A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s p A2+ s q A1+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s p s q A1+ A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s q A1+ A2+ s p	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s q A1+ s A2- p	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s q A1+ s p A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s q s A1+ p A2+	2	bottom	2	2	yes	8	8	7.0	AT_2R+4_COVERED
+A0+ s q s A2- p A1+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s q s p A1+ A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- A1+ s p A2+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- p A2+ s q s A1+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- p s q A1+ A2+ s	2	bottom	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- p s q A1+ s A2+	2	bottom	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- p s q s A1+ A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- p s s q A1+ A2+	2	bottom	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- q s A1+ s A2- p	2	bottom	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- q s p s A1+ A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s A2- p A1- s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s A2- p s A1- q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s p A1+ A2+ s q	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s p A1+ s q A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s p s A2- A1- q	2	bottom	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- s p s q A1+ A2+	2	bottom	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s q s A2- A1- p	2	bottom	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ s A1+ s A2- p s q	2	bottom	3	2	no	9	8	7.0	AT_2R+4_COVERED
+A0+ s p s A1+ A2+ s q	2	bottom	3	2	yes	9	9	7.0	AT_2R+5_UNCOVERED
+A0+ s p s A1+ A2+ s q	2	bottom	3	3	yes	9	9	7.0	AT_2R+5_UNCOVERED
+A0+ A1+ A2+ p s q	2	top	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2+ q s p	2	top	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ q A2+ s p	2	top	1	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ q A2- s p	2	top	1	2	yes	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ q s A2+ p	2	top	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ q A1+ A2+ s p	2	top	1	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ p s A2+	2	top	1	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- A1+ A2+ p s q	2	top	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ A2+ q s p	2	top	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q A2+ s p	2	top	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q s A2+ p	2	top	1	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2+ p s q s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2+ p s s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2+ q s p s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2+ q s s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2+ s p s q	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ A2+ s q s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ A2- s p s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ A2- s q s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ p s A2- s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ p s q s A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ q A2+ s p s	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ q A2+ s s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ q A2- s p s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ q A2- s s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ q s A2+ p s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ q s A2+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ q s A2- s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ q s p s A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ q s s A2+ p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ s A2+ p s q	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ s A2+ q s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ s q A2+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ A1+ s q A2- s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ A1+ s q s A2+ p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p s A1+ A2+ s q	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p s A1+ s A2+ q	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p s A1+ s q A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ p s q s A1+ A2-	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ q A1+ A2+ s p s	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ A2+ s s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ p s A2+ s	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ p s s A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ s A2+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ s A2- s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ s p s A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A1+ s p s A2-	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A2+ s A1+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A2+ s p s A1+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q A2- s A1+ s p	2	top	2	2	yes	8	8	7.0	AT_2R+4_COVERED
+A0+ q A2- s p s A1+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q s A1+ A2+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q s A1+ p s A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q s A1+ p s A2-	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ q s A2- s A1+ p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q s p s A1+ A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ q s p s A1+ A2-	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ s A1+ A2+ p s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ s A1+ A2+ q s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ s A1+ q A2+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s A1+ q A2- s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ s A1+ q s A2+ p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0+ s q A1+ A2+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0+ s q A1+ p s A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- A1+ A2+ p s q s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ A2+ p s s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ A2+ q s p s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ A2+ q s s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ A2+ s p s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ A2+ s q s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q A2+ s p s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q A2+ s s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q s A2+ p s	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q s A2+ s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q s p s A2+	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ q s s A2+ p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ s A2+ p s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ s A2+ q s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ s q A2+ s p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- A1+ s q s A2+ p	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- p s A2- s A1+ q	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- q A2+ s p s A1-	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s A1+ A2+ p s q	2	top	2	2	no	8	7	7.0	RECOVERS_2R+3
+A0- s A1+ A2+ q s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s A1+ q A2+ s p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s A1+ q s A2+ p	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s A2+ p s A1+ q	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s p A1+ s A2+ q	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s p s A1+ q A2+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s p s A1+ q A2-	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s p s A2- q A1+	2	top	2	2	no	8	8	7.0	AT_2R+4_COVERED
+A0- s A1+ A2+ s q s p	2	top	3	2	yes	9	9	7.0	AT_2R+5_UNCOVERED
+A0- s A1+ A2+ s q s p	2	top	3	3	yes	9	9	7.0	AT_2R+5_UNCOVERED

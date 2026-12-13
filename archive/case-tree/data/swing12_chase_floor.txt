@@ -1,0 +1,6 @@
+n=7, block 3, 200 worst-case starts: m=1: 1 flips (1.00/merge), m=2: 2 flips (1.00/merge), m=3: 4 flips (1.33/merge), m=4: 5 flips (1.25/merge)
+n=8, block 3, 200 worst-case starts: m=1: 1 flips (1.00/merge), m=2: 2 flips (1.00/merge), m=3: 3 flips (1.00/merge), m=4: 5 flips (1.25/merge), m=5: 6 flips (1.20/merge)
+n=9, block 3, 200 worst-case starts: m=1: 1 flips (1.00/merge), m=2: 2 flips (1.00/merge), m=3: 3 flips (1.00/merge), m=4: 5 flips (1.25/merge), m=5: 6 flips (1.20/merge), m=6: 7 flips (1.17/merge)
+
+worst-start min flips per merge, never-break play, exhaustive BFS.
+Conjecture under test: chases are pinned at >= 1.5 flips/merge.

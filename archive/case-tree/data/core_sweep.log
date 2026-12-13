@@ -1,0 +1,45 @@
+=== core 7/4 B=9 cap4 budget=12M seed=lazy_9_12_5_cap4.tsv 20:32 ===
+{"verdict": "infeasible", "ratio": "7/4", "block": 9, "token_cap": 4, "explored_states": 543641, "root_high": [16385, 16385], "root_low": [5278, 5278]}
+=== core 7/4 B=10 cap4 budget=12M seed=lazy_9_12_5_cap4.tsv 21:46 ===
+=== core 7/4 B=10 cap4 budget=12M 21:47 ===
+=== core 7/4 B=9 cap5 budget=12M 21:47 ===
+{"verdict": "infeasible", "ratio": "7/4", "block": 10, "token_cap": 4, "explored_states": 543641, "root_high": [16385, 16385], "root_low": [8007, 7941]}
+=== core 12/7 B=16 cap4 budget=12M 23:13 ===
+{"verdict": "infeasible", "ratio": "12/7", "block": 16, "token_cap": 4, "explored_states": 543641, "root_high": [28673, 28673], "root_low": [6900, 6901]}
+=== core 18/11 B=24 cap4 budget=12M 01:28 ===
+{"verdict": "infeasible", "ratio": "18/11", "block": 24, "token_cap": 4, "explored_states": 543641, "root_high": [45057, 45057], "root_low": [9962, 9749]}
+=== core 13/8 B=18 cap4 budget=12M 03:52 ===
+{"verdict": "infeasible", "ratio": "13/8", "block": 18, "token_cap": 4, "explored_states": 543641, "root_high": [32769, 32769], "root_low": [9170, 9024]}
+LANE cap4 DONE 05:41
+=== core 7/4 B=10 cap5 budget=12M 05:41 ===
+=== core 12/7 B=16 cap5 budget=12M 05:42 ===
+=== fast 12/7 B=16 cap5 12M 11:47 ===
+=== fast 5/3 B=6 cap5 12M 11:47 ===
+=== fast 5/3 B=7 cap5 12M 11:47 ===
+=== fast 18/11 B=24 cap5 12M 11:47 ===
+=== fast 13/8 B=18 cap5 12M 11:47 ===
+=== decide 12/7 B=16 cap5 budget=12000000 20:35 ===
+=== decide 5/3 B=7 cap5 budget=12000000 20:35 ===
+=== decide 18/11 B=24 cap5 budget=12000000 20:35 ===
+=== decide 13/8 B=18 cap5 budget=12000000 20:35 ===
+=== decide 5/3 B=6 cap5 budget=30000000 20:35 ===
+=== warm 12/7 B=16 cap5 budget=12000000 13:39 ===
+=== warm 18/11 B=24 cap5 budget=12000000 13:39 ===
+=== warm 13/8 B=18 cap5 budget=12000000 13:39 ===
+=== warm 5/3 B=6 cap5 budget=30000000 13:39 ===
+=== serial 12/7 B=16 cap5 budget=12000000 22:30 ===
+{"verdict": "budget", "ratio": "12/7", "block": 16, "token_cap": 5, "explored_states": 12009950, "root_high": [28673, 28673], "root_low": [1928, 1800]}
+=== serial 13/8 B=18 cap5 budget=12000000 23:15 ===
+{"verdict": "budget", "ratio": "13/8", "block": 18, "token_cap": 5, "explored_states": 12016002, "root_high": [32769, 32769], "root_low": [2248, 2056]}
+=== serial 18/11 B=24 cap5 budget=12000000 23:50 ===
+{"verdict": "budget", "ratio": "18/11", "block": 24, "token_cap": 5, "explored_states": 12009777, "root_high": [45057, 45057], "root_low": [3080, 2824]}
+=== serial 5/3 B=6 cap5 budget=30000000 00:37 ===
+{"verdict": "infeasible", "ratio": "5/3", "block": 6, "token_cap": 5, "explored_states": 25092629, "root_high": [12289, 12289], "root_low": [5888, 12289]}
+=== serial 5/3 B=7 cap5 budget=30000000 03:25 ===
+{"verdict": "infeasible", "ratio": "5/3", "block": 7, "token_cap": 5, "explored_states": 25074688, "root_high": [12289, 12289], "root_low": [12289, 12289]}
+SERIAL CHAIN DONE 06:05
+=== STRIKE 13/8 B=18 cap12 champion-seeded 12M 17:57 ===
+{"verdict": "budget", "ratio": "13/8", "block": 18, "token_cap": 12, "explored_states": 12042104, "root_high": [32769, 32769], "root_low": [2248, 2056]}
+=== STRIKE2 13/8 cap12 30M 18:00 ===
+=== ASSAULT 13/8 cap12 40M champion+level4 seeds 18:03 ===
+{"verdict": "budget", "ratio": "13/8", "block": 18, "token_cap": 12, "explored_states": 40280705, "root_high": [32769, 32769], "root_low": [2248, 2056]}

@@ -1,0 +1,14 @@
+P1 leaves: 250
+progress 25/250: {frozenset(): 21, frozenset({'L'}): 4}
+progress 50/250: {frozenset(): 46, frozenset({'L'}): 4}
+progress 75/250: {frozenset(): 69, frozenset({'L'}): 5, frozenset({'L', 'R'}): 1}
+progress 100/250: {frozenset(): 91, frozenset({'L'}): 8, frozenset({'L', 'R'}): 1}
+progress 125/250: {frozenset(): 115, frozenset({'L'}): 8, frozenset({'L', 'R'}): 2}
+progress 150/250: {frozenset(): 137, frozenset({'L'}): 11, frozenset({'L', 'R'}): 2}
+progress 175/250: {frozenset(): 158, frozenset({'L'}): 13, frozenset({'L', 'R'}): 4}
+progress 200/250: {frozenset(): 181, frozenset({'L'}): 13, frozenset({'L', 'R'}): 6}
+progress 225/250: {frozenset(): 202, frozenset({'L'}): 17, frozenset({'L', 'R'}): 6}
+progress 250/250: {frozenset(): 227, frozenset({'L'}): 17, frozenset({'L', 'R'}): 6}
+FINAL: {frozenset(): 227, frozenset({'L'}): 17, frozenset({'L', 'R'}): 6}
+both-orientations-achievable: 6 of 250
+names: ['3-1c-h-h', '8-1b-e-ag', '8-1c-c-l', '8-1c-h', '8-1c-j-h', '8-1c-m-h']

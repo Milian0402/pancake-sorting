@@ -1,0 +1,17 @@
+3-1a-p: cuts [8, 7, 2, 9, 3] verified=True
+   initial: {3-1a-p}
+3-1b-p: cuts [6, 5, 2, 9, 5] verified=True
+   initial: {3-1b-p}
+8-1b-q: cuts [9, 8, 2, 7, 5] verified=True
+   initial: {8-1b-q}
+8-1c-q: cuts [7, 6, 2, 5, 3] verified=True
+   initial: {8-1c-q}
+9-1b-o: cuts [6, 5, 2, 9, 5] verified=True
+   initial: {9-1b-o}
+9-1b-r: cuts [6, 11, 5, 5, 6] verified=True
+   initial: {9-1b-r}
+
+--- non-ready P2 comparators (same families, sibling cells) ---
+3-1a-q: {3-1a-q}
+8-1b-p: {8-1b-p}
+9-1b-p: {9-1b-p}

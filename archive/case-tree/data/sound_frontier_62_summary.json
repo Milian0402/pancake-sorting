@@ -1,0 +1,22 @@
+{
+  "cases": 62,
+  "graph_families": 5,
+  "case_variants": 62,
+  "family_counts": {
+    "F1": 4,
+    "F2": 12,
+    "F3": 8,
+    "F4": 26,
+    "F5": 12
+  },
+  "token_patterns": {
+    "SBSSB": 2,
+    "SBSSS": 14,
+    "SSBSB": 1,
+    "SSBSS": 12,
+    "SSSBB": 1,
+    "SSSBS": 10,
+    "SSSSB": 10,
+    "SSSSS": 12
+  }
+}

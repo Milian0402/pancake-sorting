@@ -1,0 +1,18 @@
+# Byte offsets in this single-line ASCII certificate must remain stable.
+proof21/tree.txt -text -diff
+*.csv text eol=lf
+
+# Keep byte-sensitive inputs intact and exclude historical copies from language totals.
+archive/** linguist-vendored=true
+archive/**/*.tsv -text
+archive/**/*.gz binary
+experiments/**/*.gz binary
+experiments/endings.zip binary
+data/*.csv linguist-generated=true
+proof/PancakeProof/Cert/*.lean linguist-generated=true
+
+*.pdf binary
+data/*.gz binary
+proof85/**/*.zip binary
+# A final tab denotes an empty field in this historical data table.
+archive/case-tree/data/paper_l5.tsv whitespace=-blank-at-eol

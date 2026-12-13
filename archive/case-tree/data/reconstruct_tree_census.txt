@@ -1,0 +1,23 @@
+leaves: 2296; internal nodes: 131; leaf depths: {1: 6, 3: 82, 4: 228, 5: 728, 6: 632, 7: 488, 8: 132}
+
+nodes reduced cleanly: 121 of 131 (92.4%)
+letters observed per node: {1: 99, 2: 15, 3: 6, 5: 1}
+coincidence (gap-collapsing) children: 5
+skipped outcome cells per node (pruned impossible outcomes): {0: 113, 1: 8}
+
+section-root skeletons (pre-observation state of each family):
+  section 3: UNREDUCED
+  section 8: UNREDUCED
+  section 9: UNREDUCED
+
+failures: 10
+  3-8: irreducible after stripping ['H', 'K']: B _ M _ L~A I~C _ vs B _ ~A I~J _ ~C _
+  3-9: irreducible after stripping ['H', 'K']: B _ M _ L~A I~C _ vs B _ ~A I~J _ ~C _
+  8-8: irreducible after stripping ['H', 'K', 'S']: B~C _ E~ _ J~A D _ vs B~C _ ~A I~J _ D _
+  8-9: irreducible after stripping ['H', 'K']: B~C _ E~ _ J~A D _ vs B~C _ ~A I~J _ D _
+  9-1: irreducible after stripping ['A']: B~C _ H _ D G _ vs B~C _ D I _ H _
+  9-8: irreducible after stripping ['A', 'H', 'K']: B~C _ E _ D I~ _ vs B~C _ D I~J _
+  9-9: irreducible after stripping ['A', 'H', 'K']: B~C _ E _ D I~ _ vs B~C _ D I~J _
+  3: unreduced child subtree
+  8: unreduced child subtree
+  9: unreduced child subtree

@@ -1,0 +1,44 @@
+loaded 2295 physical leaves
+selftest: ok=2295 bad=0
+allowed leaves: 558; targets: 302
+start state: s4[2] _ B11F~10F _ B9F~5S _ B8F~3S _ _ _
+depth 1: frontier 1 -> new states 19; embeddings by slack {0: 45, -11: 7}; pumps 0
+depth 2: frontier 19 -> new states 1988; embeddings by slack {0: 5433, -11: 1357}; pumps 0
+depth 3: frontier 1988 -> new states 332465; embeddings by slack {0: 1203234, -11: 286017, -22: 10}; pumps 207
+pumpable negative cycles: 207
+  [ exact ] path 3-3a-o -> 3-1a-c-h -> 8-1c-e -> 3-1c-j-i-h-j net slack -11
+    ancestor _ B0F~1F _ B2F~3B _ B4F~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3B _ B4F~5F _ B6F~7B _
+  [ exact ] path 3-3a-o -> 3-1a-c-p -> 3-1a-a -> 3-1c-j-i-h-d net slack -11
+    ancestor _ B0B~1F _ B2F~3F _ B4B~5F _ B6F~7F _
+    current  _ B0B~1F _ B2F~3F _ B4B~5F _ B6F~7F _
+  [ exact ] path 3-3a-o -> 3-1a-c-p -> 3-1a-a -> 3-1c-j-i-h-d net slack -11
+    ancestor _ B0B~1F _ B2F~3F _ B4B~5F _ B6F~7F _
+    current  _ B0B~1F _ B2F~3F _ B4B~5F _ B6F~7F _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 3-1a-a -> 3-1c-j-i-h-a net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 3-1a-a -> 3-1c-j-i-h-d net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 3-1a-a -> 3-1c-j-i-h-d net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 3-1a-a -> 3-1c-j-i-h-g net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 3-1a-a -> 3-1c-j-i-h-j net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+  [ dominance ] path 3-3a-o -> 3-1a-c-a -> 8-1b-e-a -> 3-1c-j-i-h-j net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ s2[1] _ B3F~4F _ s5[1] _ B6B~7F _ B8F~9B _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 8-1b-e-h -> 3-1c-j-i-h-a net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 8-1b-e-h -> 3-1c-j-i-h-d net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+  [ exact ] path 3-3a-o -> 3-1a-c-a -> 8-1b-e-h -> 3-1c-j-i-h-d net slack -11
+    ancestor _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _
+    current  _ B0F~1F _ B2F~3F _ B4B~5F _ B6F~7B _

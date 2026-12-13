@@ -1,0 +1,9 @@
+size 1 count 1 core max 0 signed max 0
+size 2 count 2 core max 1 signed max 1
+size 3 count 6 core max 3 signed max 3
+size 4 count 24 core max 5 signed max 4
+size 5 count 120 core max 8 signed max 5
+size 6 count 720 core max 10 signed max 7
+size 7 count 5040 core max 12 signed max 8
+size 8 count 40320 core max 13 signed max 9
+size 9 count 362880 core max 16 signed max 14

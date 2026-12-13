@@ -1,0 +1,9 @@
+n= 4  f(n)= 4  M(n)=max(2d-3S-4B)= -1  (d <= nu + -0.5)  witness: 0 3 2 1  d=3
+n= 5  f(n)= 5  M(n)=max(2d-3S-4B)=  0  (d <= nu + 0.0)  witness: 1 0 4 3 2  d=4
+n= 6  f(n)= 7  M(n)=max(2d-3S-4B)=  0  (d <= nu + 0.0)  witness: 1 0 5 4 3 2  d=4
+n= 7  f(n)= 8  M(n)=max(2d-3S-4B)=  1  (d <= nu + 0.5)  witness: 0 3 2 1 6 5 4  d=6
+n= 8  f(n)= 9  M(n)=max(2d-3S-4B)=  1  (d <= nu + 0.5)  witness: 0 3 2 1 7 6 5 4  d=6
+n= 9  f(n)=10  M(n)=max(2d-3S-4B)=  1  (d <= nu + 0.5)  witness: 0 2 1 5 4 3 8 7 6  d=8
+n=10  f(n)=11  M(n)=max(2d-3S-4B)=  1  (d <= nu + 0.5)  witness: 0 2 1 5 4 3 9 8 7 6  d=8
+n=11  f(n)=13  M(n)=max(2d-3S-4B)=  1  (d <= nu + 0.5)  witness: 0 2 1 4 3 7 6 5 10 9 8  d=10
+n=12  f(n)=14  M(n)=max(2d-3S-4B)=  1  (d <= nu + 0.5)  witness: 0 2 1 4 3 7 6 5 11 10 9 8  d=10

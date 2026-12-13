@@ -1,0 +1,74 @@
+{
+  "certificate_branches": 470,
+  "completion_replays": 3026,
+  "controller_sound": false,
+  "first_blocker": {
+    "batch_margin_micro": -187648,
+    "branch": "exact-double-0",
+    "escape_gain": -2910,
+    "executed_flips": 7,
+    "final_potential": 11379,
+    "final_runs": [
+      [8, 9, 2],
+      [1, 0, 6, 5, 13, 12],
+      [11, 10],
+      [3],
+      [4, 7]
+    ],
+    "final_stack": [8, 9, 2, 1, 0, 6, 5, 13, 12, 11, 10, 3, 4, 7],
+    "initial_potential": 16169,
+    "initial_runs": [
+      [0, 1],
+      [2, 3],
+      [4],
+      [5, 6],
+      [7, 8, 9],
+      [10, 11],
+      [12, 13]
+    ],
+    "initial_stack": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+    "object_cuts": [12, 9, 11, 6, 14, 8, 11],
+    "observed": false,
+    "physical_cuts": [10, 7, 10, 6, 14, 6, 13],
+    "target_cycle": [12, 13, 5, 6, 0, 1, 4, 7, 8, 9, 2, 3, 11, 10]
+  },
+  "fixed_blocked": 190,
+  "fixed_conditionally_trivial": 120,
+  "fixed_good": 89,
+  "modes": 286,
+  "observed_blocked": 22,
+  "observed_conditionally_trivial": 13,
+  "observed_good": 169,
+  "required_refinement": "retain or prove the cyclic order, orientation, and positive-arc constraints of the target-forest components",
+  "scope": "gap-empty direct completions of the emitted target forest",
+  "total_blocked": 212,
+  "total_good": 258,
+  "worst_blocker": {
+    "batch_margin_micro": -225792,
+    "branch": "exact-double-144",
+    "escape_gain": -3506,
+    "executed_flips": 7,
+    "final_potential": 9580,
+    "final_runs": [
+      [9, 13, 12],
+      [11, 10],
+      [4, 3, 8, 7, 6],
+      [5, 2, 1, 0]
+    ],
+    "final_stack": [9, 13, 12, 11, 10, 4, 3, 8, 7, 6, 5, 2, 1, 0],
+    "initial_potential": 13774,
+    "initial_runs": [
+      [0, 1, 2],
+      [3, 4],
+      [5],
+      [6, 7, 8],
+      [9, 10, 11],
+      [12, 13]
+    ],
+    "initial_stack": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+    "object_cuts": [1, 2, 15, 4, 10, 12, 7],
+    "observed": false,
+    "physical_cuts": [2, 2, 14, 4, 9, 11, 7],
+    "target_cycle": [5, 2, 1, 0, 4, 3, 8, 7, 6, 11, 10, 9, 13, 12]
+  }
+}

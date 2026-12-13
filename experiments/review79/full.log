@@ -1,0 +1,71 @@
+python3 src/audit_13_8_certificate.py --require-lean
+=== [1/3] Checking Lean 4 formal proof (StandaloneRecordProof13_8.lean) ===
+  [PASS] Lean (version 4.30.0-rc2, arm64-apple-darwin24.6.0, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)
+  [PASS] All 21 theorems typechecked with ZERO errors, ZERO warnings, ZERO sorryAx, ZERO custom axioms (sha256=ba71f175c515441c...)
+
+=== [2/3] Independently auditing EVERY node & leaf of standalone_13_8_certificate.json ===
+  [PASS] Certificate sha256:    27863ede028ab09a...
+  [PASS] Prestates audited:     3 empty-Y + 102 sec67 + 66 sec389 + 9 sec1 = 180/180 realizable (+ 24 impossible verified: 13 adj + 9 subcycle + 2 spancyc-adj)
+  [PASS] Node counts:           {'node:gap_peek': 19, 'node:impossible_adjacent': 51, 'node:leaf': 3453, 'node:observe': 179, 'node:terminal_3run_n5': 1}
+  [PASS] Minimum leaf slack:    +0 (ALL >= 0)
+  [PASS] Maximum flip depth:    16
+  [PASS] Minimum contractions:  1 (ALL >= 1)
+  [PASS] Max observation depth: 6
+
+=== [3/3] SYMBOLIC AUDIT VERDICT: 100% VERIFIED — ZERO GAPS, ZERO DEFICITS! ===
+python3 src/pancake_13_8_sorter.py --verify
+Loaded standalone 13/8 certificate in 0.01s.
+
+[EXHAUSTIVE n=1]      1/     1 sorted! max_flips= 0 <= bound= 0
+[EXHAUSTIVE n=2]      2/     2 sorted! max_flips= 1 <= bound= 5
+[EXHAUSTIVE n=3]      6/     6 sorted! max_flips= 3 <= bound= 6
+[EXHAUSTIVE n=4]     24/    24 sorted! max_flips= 6 <= bound= 8
+[EXHAUSTIVE n=5]    120/   120 sorted! max_flips= 8 <= bound=10
+[EXHAUSTIVE n=6]    720/   720 sorted! max_flips=10 <= bound=11
+[EXHAUSTIVE n=7]   5040/  5040 sorted! max_flips=12 <= bound=13
+[EXHAUSTIVE n=8]  40320/ 40320 sorted! max_flips=13 <= bound=14
+Exhaustive n=1..8 (46233 perms) ALL PASSED in 1.8s!
+
+[RANDOM n=  9 x 1000] ALL PASSED! max_flips= 16 <= bound= 16 (max/n=1.7778)
+[RANDOM n= 10 x 1000] ALL PASSED! max_flips= 16 <= bound= 18 (max/n=1.6000)
+[RANDOM n= 12 x 1000] ALL PASSED! max_flips= 19 <= bound= 21 (max/n=1.5833)
+[RANDOM n= 16 x  500] ALL PASSED! max_flips= 24 <= bound= 27 (max/n=1.5000)
+[RANDOM n= 25 x  500] ALL PASSED! max_flips= 36 <= bound= 42 (max/n=1.4400)
+[RANDOM n= 50 x  400] ALL PASSED! max_flips= 69 <= bound= 83 (max/n=1.3800)
+[RANDOM n=100 x  300] ALL PASSED! max_flips=133 <= bound=164 (max/n=1.3300)
+[RANDOM n=200 x  200] ALL PASSED! max_flips=263 <= bound=326 (max/n=1.3150)
+[RANDOM n=500 x   50] ALL PASSED! max_flips=639 <= bound=814 (max/n=1.2780)
+Random n=9..500 (4950 perms) ALL PASSED in 14.1s!
+
+[ADVERSARIAL SUITE] 228/228 sorted end-to-end (max flips/n = 1.4167)!
+
+[180/180 EXACT-DISPATCH PRESTATE + UPGRADED-LEAF + 3RUN CONCRETE SUITE] ALL 180/180 root prestates + 376 concrete instances (blk_len 2..30) PASSED!
+
+ALL 51787 CONCRETE PERMUTATIONS SORTED WITH ZERO VIOLATIONS!
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+test_lean4_formal_proof (test_certificate_audit.TestCertificateAudit.test_lean4_formal_proof) ... === [1/3] Checking Lean 4 formal proof (StandaloneRecordProof13_8.lean) ===
+ok
+test_zero_trust_symbolic_certificate_audit (test_certificate_audit.TestCertificateAudit.test_zero_trust_symbolic_certificate_audit) ...   [PASS] Lean (version 4.30.0-rc2, arm64-apple-darwin24.6.0, commit 3dc1a088b6d2d8eafe25a7cd7ec7b58d731bd7cc, Release)
+  [PASS] All 21 theorems typechecked with ZERO errors, ZERO warnings, ZERO sorryAx, ZERO custom axioms (sha256=ba71f175c515441c...)
+
+=== [2/3] Independently auditing EVERY node & leaf of standalone_13_8_certificate.json ===
+ok
+test_adversarial_long_blocks_and_gadgets (test_sorter_13_8.TestStandaloneSorter13_8.test_adversarial_long_blocks_and_gadgets) ... ok
+test_all_180_root_prestates_exact_dispatch (test_sorter_13_8.TestStandaloneSorter13_8.test_all_180_root_prestates_exact_dispatch) ...   [PASS] Certificate sha256:    27863ede028ab09a...
+  [PASS] Prestates audited:     3 empty-Y + 102 sec67 + 66 sec389 + 9 sec1 = 180/180 realizable (+ 24 impossible verified: 13 adj + 9 subcycle + 2 spancyc-adj)
+  [PASS] Node counts:           {'node:gap_peek': 19, 'node:impossible_adjacent': 51, 'node:leaf': 3453, 'node:observe': 179, 'node:terminal_3run_n5': 1}
+  [PASS] Minimum leaf slack:    +0 (ALL >= 0)
+  [PASS] Maximum flip depth:    16
+  [PASS] Minimum contractions:  1 (ALL >= 1)
+  [PASS] Max observation depth: 6
+
+=== [3/3] SYMBOLIC AUDIT VERDICT: 100% VERIFIED — ZERO GAPS, ZERO DEFICITS! ===
+[180/180 EXACT-DISPATCH PRESTATE + UPGRADED-LEAF + 3RUN CONCRETE SUITE] ALL 180/180 root prestates + 376 concrete instances (blk_len 2..30) PASSED!
+ok
+test_exhaustive_small_n_1_through_8 (test_sorter_13_8.TestStandaloneSorter13_8.test_exhaustive_small_n_1_through_8) ... ok
+test_random_n_9_through_500 (test_sorter_13_8.TestStandaloneSorter13_8.test_random_n_9_through_500) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 10.088s
+
+OK

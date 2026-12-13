@@ -1,0 +1,2 @@
+S-P1 with a visible attached pair (singleton above L-minted) at exit: 0 of 20
+names: []

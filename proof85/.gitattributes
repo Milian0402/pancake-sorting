@@ -1,0 +1,13 @@
+# The byte positions in the printable instruction streams are addresses.
+lean/*.txt -text -diff linguist-generated=true
+lean/**/*.lean text eol=lf
+lean/*.lean text eol=lf
+lean/Direct/Cells.lean linguist-generated=true
+lean/Direct/Hub*.lean linguist-generated=true
+lean/Direct/Panel*.lean linguist-generated=true
+lean/Direct/Pack[0-9]*.lean linguist-generated=true
+lean/Direct/Twelve.lean linguist-generated=true
+*.csv text eol=lf
+*.jsonl text eol=lf linguist-generated=true
+*.sha256 text eol=lf
+benchmarks/classical/results/measurements.zip binary linguist-generated=true

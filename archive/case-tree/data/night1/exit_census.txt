@@ -1,0 +1,15 @@
+P2 exit census (top kind, visible named-block orientations):
+  ('gap', ('R',)): 101
+  ('gap', ('L',)): 35
+  ('S', ('L',)): 31
+  ('gap', ('L', 'L')): 24
+  ('gap', ()): 17
+  ('gap', ('L', 'R')): 17
+  ('gap', ('R', 'R')): 15
+  ('S', ('R',)): 15
+  ('gap', ('R', 'L')): 14
+  ('S', ()): 5
+  ('gap', ('L', 'L', 'R')): 4
+  ('S', ('R', 'L')): 4
+
+mean visible named blocks per exit: 1.33

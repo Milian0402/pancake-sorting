@@ -1,0 +1,25 @@
+{
+  "weights": {
+    "singleton": 1799,
+    "block": 2395,
+    "flip": 1100
+  },
+  "scale": 64,
+  "two_return_debt_micro": 1408,
+  "observation_cost_micro": 8,
+  "modes": 286,
+  "fixed_modes": 279,
+  "observed_modes": 7,
+  "observed_children": 191,
+  "maximum_fixed_depth": 8,
+  "maximum_observed_depth": 8,
+  "observation_policy": {
+    "exact-double-18": 12,
+    "exact-double-19": 12,
+    "exact-double-89": 12,
+    "exact-double-102": 9,
+    "exact-double-116": 12,
+    "exact-double-122": 11,
+    "exact-double-267": 12
+  }
+}

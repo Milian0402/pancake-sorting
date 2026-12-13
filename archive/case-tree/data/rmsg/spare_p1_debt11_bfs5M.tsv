@@ -1,0 +1,142 @@
+3-1a-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1a-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1a-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1a-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1a-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1a-h	constrained-only	{"status": "resource_limit", "depth": 7, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+3-1a-h	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1a-h	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1a-l	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1b-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1b-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1b-e	spare-only	{"status": "pass", "depth": 5, "ceiling": 9, "generated": 177174, "slack": 482, "path": [4, 3, 16, 13, 8]}
+3-1b-e	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1b-e	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1c-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1c-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1c-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1c-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1c-ac-a	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1c-l	constrained-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+8-1c-a	spare-only	{"status": "pass", "depth": 3, "ceiling": 9, "generated": 3994, "slack": 287, "path": [15, 14, 8]}
+8-1c-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+8-1c-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+8-1c-e	spare-only	{"status": "pass", "depth": 3, "ceiling": 9, "generated": 3991, "slack": 287, "path": [15, 14, 6]}
+8-1c-e	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+8-1c-h	spare-only	{"status": "pass", "depth": 3, "ceiling": 9, "generated": 3489, "slack": 287, "path": [13, 12, 6]}
+8-1c-h	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+8-1c-k	spare-only	{"status": "pass", "depth": 3, "ceiling": 9, "generated": 3489, "slack": 287, "path": [13, 12, 6]}
+8-1c-k	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-a	spare-only	{"status": "resource_limit", "depth": 7, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-a	spare-only	{"status": "resource_limit", "depth": 7, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-g	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-j-d	spare-only	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 832394, "slack": 482, "path": [16, 17, 1, 3, 10]}
+9-1a-j-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-j-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-j-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-j-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-j-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-j-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-k	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-k	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-k	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1b-a	spare-only	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 1676, "slack": 287, "path": [8, 7, 11]}
+9-1b-a	spare-only	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 1676, "slack": 287, "path": [8, 7, 11]}
+9-1b-a	spare-only	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 1676, "slack": 287, "path": [8, 7, 11]}
+9-1b-a	spare-only	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 1676, "slack": 287, "path": [8, 7, 11]}
+9-1b-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1b-d	spare-only	{"status": "pass", "depth": 3, "ceiling": 9, "generated": 1104, "slack": 287, "path": [4, 3, 11]}
+9-1b-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1b-d	spare-only	{"status": "pass", "depth": 5, "ceiling": 9, "generated": 235252, "slack": 482, "path": [4, 3, 16, 13, 8]}
+9-1b-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1b-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1b-g	spare-only	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 1281, "slack": 287, "path": [6, 5, 9]}
+9-1b-g	spare-only	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 1281, "slack": 287, "path": [6, 5, 9]}
+9-1b-g	spare-only	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 1281, "slack": 287, "path": [6, 5, 9]}
+9-1b-g	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-aa	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-q	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-q	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-q	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-q	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-q	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-q	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-t	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-a	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-d	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-w-j	spare-only	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+3-1a-a	mixed	{"status": "pass", "depth": 5, "ceiling": 9, "generated": 375740, "slack": 482, "path": [8, 7, 10, 3, 12]}
+3-1a-c-p	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+3-1a-l	mixed	{"status": "pass", "depth": 5, "ceiling": 9, "generated": 276783, "slack": 482, "path": [6, 5, 8, 3, 12]}
+3-1a-n-l	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 276783, "slack": 482, "path": [6, 5, 8, 3, 12]}
+3-1b-e	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+3-1b-n-a	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 277490, "slack": 482, "path": [6, 5, 10, 5, 12]}
+3-1c-a	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 129689, "slack": 482, "path": [5, 4, 7, 3, 10]}
+3-1c-c-i-e	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+3-1c-c-i-i	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+3-1c-c-i-p	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+3-1c-c-p-i	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+3-1c-i	mixed	{"status": "pass", "depth": 5, "ceiling": 9, "generated": 119903, "slack": 482, "path": [3, 2, 5, 3, 12]}
+3-1c-n-a	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 221778, "slack": 482, "path": [5, 4, 7, 3, 9]}
+3-1c-n-l	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 119814, "slack": 482, "path": [3, 2, 5, 3, 12]}
+8-1b-e-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1b-e-ad	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 2859, "slack": 287, "path": [12, 11, 7]}
+8-1b-e-e	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 6674, "slack": 287, "path": [18, 17, 7]}
+8-1b-e-h	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 4206, "slack": 287, "path": [14, 13, 14]}
+8-1b-e-i-o	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 5407, "slack": 287, "path": [18, 17, 5]}
+8-1b-e-k	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1b-e-p	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 3331, "slack": 287, "path": [14, 13, 7]}
+8-1b-e-u	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 3305, "slack": 287, "path": [14, 13, 9]}
+8-1b-h-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1b-h-e	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1b-h-j-e	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 4808, "slack": 287, "path": [16, 15, 10]}
+8-1b-h-j-h	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1b-h-k	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 4206, "slack": 287, "path": [14, 13, 14]}
+8-1b-h-m-e	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1b-h-n	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 3634, "slack": 287, "path": [12, 11, 14]}
+8-1b-h-q	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 3304, "slack": 287, "path": [14, 13, 7]}
+8-1b-m-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1c-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+8-1c-e	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 2701, "slack": 287, "path": [13, 12, 7]}
+8-1c-e	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+8-1c-g-l	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1c-j-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1c-j-o	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1c-m-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+8-1c-m-k	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-b-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-d	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-f-d	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-g	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-k	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1a-m-d	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1a-m-g	mixed	{"status": "pass", "depth": 6, "ceiling": 10, "generated": 1104304, "slack": 585, "path": [1, 5, 14, 12, 3, 10]}
+9-1a-m-k	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1b-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1b-d	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1b-f-h	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 137854, "slack": 482, "path": [4, 3, 14, 11, 8]}
+9-1b-k	mixed	{"status": "pass", "depth": 3, "ceiling": 10, "generated": 860, "slack": 287, "path": [4, 3, 11]}
+9-1b-m-g	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 233830, "slack": 482, "path": [4, 3, 10, 7, 12]}
+9-1c-aa	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 9, "generated": 5000000, "slack": 0, "path": []}
+9-1c-ac-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-ac-h	mixed	{"status": "resource_limit", "depth": 7, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-ac-k	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-q	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 165320, "slack": 482, "path": [5, 4, 7, 3, 10]}
+9-1c-s-a	mixed	{"status": "resource_limit", "depth": 6, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-t	mixed	{"status": "resource_limit", "depth": 7, "ceiling": 10, "generated": 5000000, "slack": 0, "path": []}
+9-1c-y-h	mixed	{"status": "pass", "depth": 5, "ceiling": 10, "generated": 178693, "slack": 482, "path": [3, 2, 5, 3, 7]}
+DONE

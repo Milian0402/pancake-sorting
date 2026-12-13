@@ -1,0 +1,5 @@
+children rebuilt exactly: 2380
+children rebuilt by empty-gap specialization: 18
+star induction child rebuilt from physical guard: 1
+coincidence-class children: 19
+failed: 0 of 2418

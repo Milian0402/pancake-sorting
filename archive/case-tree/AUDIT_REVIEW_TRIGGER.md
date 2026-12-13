@@ -1,0 +1,1 @@
+Review trigger for the arbitrary-size semantic invariants named in `AUDIT_1799_1100_SEMANTICS.md`. No theorem status should change on this branch unless those invariants are independently proved or a concrete counterexample is found.

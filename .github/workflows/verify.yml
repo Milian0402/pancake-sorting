@@ -1,0 +1,44 @@
+name: Check the 13/8 proof
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python-audit-and-sorter:
+    name: Certificate audit, sorter and C++ search
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: make verify-audit
+      - run: make test
+      - run: PYTHONPATH=src python3 -O -m unittest discover -s tests -v
+      - run: python3 -O src/pancake_13_8_sorter.py --perm 0,3,7,5,2,6,8,4,1
+      - run: c++ -std=c++20 -O3 -DNDEBUG src/search/case_search_13_8.cpp -o /tmp/case_search_13_8 && rm -f /tmp/case_search_13_8
+
+  lean4-formal-proof:
+    name: Lean proof and axiom check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install elan & pinned Lean 4 toolchain
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+      - run: make verify-lean

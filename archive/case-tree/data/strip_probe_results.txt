@@ -1,0 +1,136 @@
+================================================================================
+strip_probe batch — 2026-08-19
+================================================================================
+Instrument: src/strip_probe.c (built with cc -O2), exhaustive backward
+multi-source BFS over the signed-strip model of
+src/check_three_halves_batching.py part 2, reproduced exactly:
+  state = top-first arrangement of tokens {signed blocks A0..Ar, optional
+          unsigned distinct pair singles p,q, s identical unsigned
+          spectators}, all arrangements x all 2^(r+1) block orientations;
+  move  = reverse the first k tokens (any k in 1..n) and flip the sign of
+          every A token in the reversed prefix (each move is an involution,
+          so forward BFS from the goal set = backward BFS);
+  goal  = the goal window occurs contiguously ANYWHERE, in both forms:
+          chain: [Ar+..A0+], [A0-..Ar-]
+          pair end=top:    [q p Ar+..A0+], [A0-..Ar- p q]
+          pair end=bottom: [Ar+..A0+ q p], [p q A0-..Ar-]
+Encoding: 4 bits/token packed into u64 (n <= 14). Distance table: dense
+perfect ranking (multiset-permutation rank x 2^(r+1) sign bits), exactly
+1 byte/state, capacity = state count, load 1.000, no keys stored (smaller
+than any open-addressing table; this is what lets r=6 s=7 fit in 2.06 GiB).
+Memory discipline: state count computed and printed BEFORE allocation;
+in-program cap 6.0 GiB (exit 3 = refused, never allocated); memory_pressure
+-Q checked before each >0.5 GiB run (observed 47% and 46% free, gate 20%).
+Every run passes a built-in selftest first (rank/unrank roundtrip,
+move involution, A0-top rank criterion).
+
+--------------------------------------------------------------------------------
+VALIDATION: C prober vs original Python checker, 13 configs, exact match on
+all four quantities (state count, worst A0-top, worst any-top, unreachable).
+Stated targets all reproduced:
+  chain r=2 s=3 worstA0top=5   | chain r=3 s=4 =7 | chain r=4 s=5 =9
+  pair  r=1 s=2 worstA0top=6   | pair  r=2 s=3 =9   (both pair-end conventions)
+Python cross-run (PYTHONHASHSEED=0) on the same machine:
+  PY chain r=1 s=0: states=8      worstA0top=3 worstany=3  unreach=0
+  PY chain r=1 s=1: states=24     worstA0top=3 worstany=3  unreach=0
+  PY chain r=1 s=2: states=48     worstA0top=3 worstany=3  unreach=0
+  PY chain r=2 s=2: states=480    worstA0top=5 worstany=6  unreach=0
+  PY chain r=2 s=3: states=960    worstA0top=5 worstany=6  unreach=0
+  PY chain r=3 s=4: states=26880  worstA0top=7 worstany=8  unreach=0
+  PY chain r=4 s=5: states=967680 worstA0top=9 worstany=10 unreach=0
+  PY pair_top    r=1 s=1: states=480    worstA0top=6 worstany=6 unreach=0
+  PY pair_bottom r=1 s=1: states=480    worstA0top=6 worstany=6 unreach=0
+  PY pair_top    r=1 s=2: states=1440   worstA0top=6 worstany=7 unreach=0
+  PY pair_bottom r=1 s=2: states=1440   worstA0top=6 worstany=7 unreach=0
+  PY pair_top    r=2 s=3: states=53760  worstA0top=9 worstany=9 unreach=0
+  PY pair_bottom r=2 s=3: states=53760  worstA0top=9 worstany=9 unreach=0
+C prober, identical configs (RESULT lines; pos/neg = worst A0-top by A0 sign):
+  RESULT mode=chain r=1 s=0 states=8 goals=2 load=1.000 worstA0top=3 pos=3 neg=2 worstany=3 unreach=0 secs=0.0
+  RESULT mode=chain r=1 s=1 states=24 goals=4 load=1.000 worstA0top=3 pos=3 neg=2 worstany=3 unreach=0 secs=0.0
+  RESULT mode=chain r=1 s=2 states=48 goals=6 load=1.000 worstA0top=3 pos=3 neg=2 worstany=3 unreach=0 secs=0.0
+  RESULT mode=chain r=2 s=2 states=480 goals=6 load=1.000 worstA0top=5 pos=5 neg=5 worstany=6 unreach=0 secs=0.0
+  RESULT mode=chain r=2 s=3 states=960 goals=8 load=1.000 worstA0top=5 pos=5 neg=5 worstany=6 unreach=0 secs=0.0
+  RESULT mode=chain r=3 s=4 states=26880 goals=10 load=1.000 worstA0top=7 pos=7 neg=7 worstany=8 unreach=0 secs=0.0
+  RESULT mode=chain r=4 s=5 states=967680 goals=12 load=1.000 worstA0top=9 pos=9 neg=9 worstany=10 unreach=0 secs=0.0
+  RESULT mode=pair_top r=1 s=1 states=480 goals=4 load=1.000 worstA0top=6 pos=6 neg=5 worstany=6 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=1 s=1 states=480 goals=4 load=1.000 worstA0top=6 pos=6 neg=5 worstany=6 unreach=0 secs=0.0
+  RESULT mode=pair_top r=1 s=2 states=1440 goals=6 load=1.000 worstA0top=6 pos=6 neg=6 worstany=7 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=1 s=2 states=1440 goals=6 load=1.000 worstA0top=6 pos=6 neg=6 worstany=7 unreach=0 secs=0.0
+  RESULT mode=pair_top r=2 s=3 states=53760 goals=8 load=1.000 worstA0top=9 pos=8 neg=9 worstany=9 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=2 s=3 states=53760 goals=8 load=1.000 worstA0top=9 pos=9 neg=8 worstany=9 unreach=0 secs=0.0
+Independent double-check of the NEW r=3 computation with the original Python
+instrument (PYTHONHASHSEED=0): pair_top r=3 s=3 worstA0top=11 worstany=11,
+pair_bottom r=3 s=3 worstA0top=10 worstany=11 -- exact match with the C
+RESULT lines below (pair_top witness state identical between instruments).
+VALIDATION STATUS: PASSED (13/13 configs exact + new-number cross-check).
+
+--------------------------------------------------------------------------------
+COMPUTATION 1 -- DEBT GROWTH TEST: free-pair configuration, r=3, both
+pair-end conventions, s=0..5 (task asked s=3,4 plus cheap s=0..2; s=5 added).
+Question: worst A0-top = 2r+5 = 11 (debt stays 2) or 2r+6 = 12 (debt grows)?
+  RESULT mode=pair_top r=3 s=0 states=11520 goals=2 load=1.000 worstA0top=9 pos=9 neg=9 worstany=9 unreach=0 secs=0.0
+  RESULT mode=pair_top r=3 s=1 states=80640 goals=4 load=1.000 worstA0top=10 pos=10 neg=10 worstany=10 unreach=0 secs=0.0
+  RESULT mode=pair_top r=3 s=2 states=322560 goals=6 load=1.000 worstA0top=10 pos=10 neg=10 worstany=10 unreach=0 secs=0.0
+  RESULT mode=pair_top r=3 s=3 states=967680 goals=8 load=1.000 worstA0top=11 pos=10 neg=11 worstany=11 unreach=0 secs=0.0
+  RESULT mode=pair_top r=3 s=4 states=2419200 goals=10 load=1.000 worstA0top=11 pos=10 neg=11 worstany=11 unreach=0 secs=0.1
+  RESULT mode=pair_top r=3 s=5 states=5322240 goals=12 load=1.000 worstA0top=11 pos=10 neg=11 worstany=11 unreach=0 secs=0.2
+  RESULT mode=pair_bottom r=3 s=0 states=11520 goals=2 load=1.000 worstA0top=9 pos=9 neg=9 worstany=9 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=3 s=1 states=80640 goals=4 load=1.000 worstA0top=10 pos=10 neg=10 worstany=10 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=3 s=2 states=322560 goals=6 load=1.000 worstA0top=10 pos=10 neg=10 worstany=10 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=3 s=3 states=967680 goals=8 load=1.000 worstA0top=10 pos=10 neg=10 worstany=11 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=3 s=4 states=2419200 goals=10 load=1.000 worstA0top=11 pos=11 neg=10 worstany=11 unreach=0 secs=0.1
+  RESULT mode=pair_bottom r=3 s=5 states=5322240 goals=12 load=1.000 worstA0top=11 pos=11 neg=10 worstany=11 unreach=0 secs=0.2
+Worst A0-top witnesses at the r=3 maximum (d=11):
+  pair_top    s=3: A0- s A1+ A2+ A3+ s q s p
+  pair_top    s=5: A0- s A1+ A2+ A3+ s q s p s s
+  pair_bottom s=4: A0+ s A1+ A3+ s A2- s p s q
+Saturation cross-checks at smaller r (max over conventions = 2r+5, reached
+from s=3 on, flat thereafter):
+  RESULT mode=pair_top r=1 s=3 states=3360 goals=8 load=1.000 worstA0top=7 pos=6 neg=7 worstany=7 unreach=0 secs=0.0
+  RESULT mode=pair_top r=1 s=4 states=6720 goals=10 load=1.000 worstA0top=7 pos=6 neg=7 worstany=7 unreach=0 secs=0.0
+  RESULT mode=pair_top r=2 s=4 states=120960 goals=10 load=1.000 worstA0top=9 pos=8 neg=9 worstany=9 unreach=0 secs=0.0
+  RESULT mode=pair_top r=2 s=5 states=241920 goals=12 load=1.000 worstA0top=9 pos=8 neg=9 worstany=9 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=1 s=3 states=3360 goals=8 load=1.000 worstA0top=6 pos=6 neg=6 worstany=7 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=1 s=4 states=6720 goals=10 load=1.000 worstA0top=6 pos=6 neg=6 worstany=7 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=2 s=4 states=120960 goals=10 load=1.000 worstA0top=9 pos=9 neg=8 worstany=9 unreach=0 secs=0.0
+  RESULT mode=pair_bottom r=2 s=5 states=241920 goals=12 load=1.000 worstA0top=9 pos=9 neg=8 worstany=9 unreach=0 secs=0.0
+VERDICT 1: worst A0-top at r=3 is 11 = 2r+5 (max over both conventions and
+all tested s; pair_top saturates at s=3, pair_bottom at s=4; never 12).
+Sequence of the free-pair worst A0-top, max over conventions:
+  r=1: 7 = 2r+5, r=2: 9 = 2r+5, r=3: 11 = 2r+5.
+The boundary debt is 2, CONSTANT in r. The discharge framing of the 3/2
+route SURVIVES this test. (Also: worst any-top at r=3 is 11 too.)
+
+--------------------------------------------------------------------------------
+COMPUTATION 2 -- GAP A EXTENSION: chain-only consolidation.
+Question: worst A0-top stays exactly 2r+1, or a counterexample exceeds it?
+r=5, s=0..6 (target 2r+1 = 11):
+  RESULT mode=chain r=5 s=0 states=46080 goals=2 load=1.000 worstA0top=11 pos=11 neg=11 worstany=11 unreach=0 secs=0.0
+  RESULT mode=chain r=5 s=1 states=322560 goals=4 load=1.000 worstA0top=11 pos=11 neg=11 worstany=11 unreach=0 secs=0.0
+  RESULT mode=chain r=5 s=2 states=1290240 goals=6 load=1.000 worstA0top=11 pos=11 neg=11 worstany=11 unreach=0 secs=0.0
+  RESULT mode=chain r=5 s=3 states=3870720 goals=8 load=1.000 worstA0top=11 pos=11 neg=11 worstany=12 unreach=0 secs=0.1
+  RESULT mode=chain r=5 s=4 states=9676800 goals=10 load=1.000 worstA0top=11 pos=11 neg=11 worstany=12 unreach=0 secs=0.2
+  RESULT mode=chain r=5 s=5 states=21288960 goals=12 load=1.000 worstA0top=11 pos=11 neg=11 worstany=12 unreach=0 secs=0.6
+  RESULT mode=chain r=5 s=6 states=42577920 goals=14 load=1.000 worstA0top=11 pos=11 neg=11 worstany=12 unreach=0 secs=1.5
+r=6, s=0..7 (target 2r+1 = 13; s=7 = 2.214e9 states, 2.062 GiB table,
+memory_pressure 46-47% free at launch, BFS 90.9 s on 8 threads; the
+distance histogram sums exactly to the state count, so every state was
+reached and accounted):
+  RESULT mode=chain r=6 s=0 states=645120 goals=2 load=1.000 worstA0top=13 pos=13 neg=12 worstany=13 unreach=0 secs=0.0
+  RESULT mode=chain r=6 s=1 states=5160960 goals=4 load=1.000 worstA0top=13 pos=13 neg=13 worstany=13 unreach=0 secs=0.1
+  RESULT mode=chain r=6 s=2 states=23224320 goals=6 load=1.000 worstA0top=13 pos=13 neg=13 worstany=13 unreach=0 secs=0.5
+  RESULT mode=chain r=6 s=3 states=77414400 goals=8 load=1.000 worstA0top=13 pos=13 neg=13 worstany=13 unreach=0 secs=1.8
+  RESULT mode=chain r=6 s=4 states=212889600 goals=10 load=1.000 worstA0top=13 pos=13 neg=13 worstany=14 unreach=0 secs=5.7
+  RESULT mode=chain r=6 s=5 states=510935040 goals=12 load=1.000 worstA0top=13 pos=13 neg=13 worstany=14 unreach=0 secs=15.9
+  RESULT mode=chain r=6 s=6 states=1107025920 goals=14 load=1.000 worstA0top=13 pos=13 neg=13 worstany=14 unreach=0 secs=38.6
+  RESULT mode=chain r=6 s=7 states=2214051840 goals=16 load=1.000 worstA0top=13 pos=13 neg=13 worstany=14 unreach=0 secs=90.9
+r=6 s=7 witnesses:
+  A0+ top (d=13): A0+ A1+ A2+ A3+ A4+ A5+ A6+ s s s s s s s
+  A0- top (d=13): A0- A1+ A2+ A3+ A5+ s A4+ A6+ s s s s s s
+  any top (d=14): s A0+ A1+ A2+ s A3+ s A4+ s A5+ s A6- s s
+VERDICT 2: worst A0-top = 2r+1 EXACTLY at r=5 (11, all s=0..6) and r=6
+(13, all s=0..7). The lemma pattern holds; the counterexample hunt fails.
+No witness exceeding 2r+1 exists in the model at r <= 6. Secondary
+structural fact extends too: worst any-top = 2r+2 once spectators are
+plentiful (12 at r=5 from s=3; 14 at r=6 from s=4).
+================================================================================

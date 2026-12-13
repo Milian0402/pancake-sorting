@@ -1,0 +1,10 @@
+src/chainmin
+src/chainattack
+src/restarts
+src/tileattack
+src/anyrestart
+src/badviews
+src/badviews_count
+src/tiletrap2
+src/tiledirt
+out/

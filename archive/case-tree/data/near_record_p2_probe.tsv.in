@@ -1,0 +1,10 @@
+name	state	A	B	C	status	depth_limit	depth	cuts	delta_singletons	delta_blocks	gain	distinct_states	generated_edges	frontier_history	note
+3-1a-p	{3-1a-p}	1799	2395	1100	cracked	8	5	8,7,2,9,3	-1	-2	1089	0	0		previously verified five-flip P2 replacement
+3-1b-p	{3-1b-p}	1799	2395	1100	cracked	8	5	6,5,2,9,5	-1	-2	1089	0	0		previously verified five-flip P2 replacement
+8-1b-q	{8-1b-q}	1799	2395	1100	cracked	8	5	9,8,2,7,5	-1	-2	1089	0	0		previously verified five-flip P2 replacement
+8-1c-q	{8-1c-q}	1799	2395	1100	cracked	8	5	7,6,2,5,3	-1	-2	1089	0	0		previously verified five-flip P2 replacement
+9-1b-o	{9-1b-o}	1799	2395	1100	cracked	8	5	6,5,2,9,5	-1	-2	1089	0	0		previously verified five-flip P2 replacement
+9-1b-r	{9-1b-r}	1799	2395	1100	cracked	8	5	6,11,5,5,6	-1	-2	1089	0	0		previously verified five-flip P2 replacement
+3-1a-q	{3-1a-q}	1799	2395	1100	cracked	8	7	2,11,9,2,9,3,4	-3	-1	92	16323	172273	1:11:-1100;2:113:-401;3:1106:-298;4:9546:-206;5:4998:-103;6:539:-11	complete target-relevant search found a paying macro
+8-1b-p	{8-1b-p}	1799	2395	1100	holds_through_depth	8		-				16442	177410	1:12:-1100;2:122:-401;3:1176:-905;4:10209:-206;5:4151:-103;6:716:-11;7:55:-1111;8:0:-1008	no paying macro exists through the stated depth in the fixed object-boundary, no-splitting leaf calculus
+9-1b-p	{9-1b-p}	1799	2395	1100	cracked	8	7	2,11,9,2,9,5,2	-3	-1	92	17776	186360	1:12:-1100;2:123:-401;3:1196:-905;4:10486:-206;5:5164:-103;6:771:-11	complete target-relevant search found a paying macro

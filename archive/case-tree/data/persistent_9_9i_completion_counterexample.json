@@ -1,0 +1,164 @@
+{
+  "actual_batch_margin_micro": -187648,
+  "actual_slack": -2910,
+  "completion_edges": [
+    [
+      2,
+      3
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      10,
+      12
+    ]
+  ],
+  "final_actual_potential": 11379,
+  "final_hidden_bonds": [],
+  "final_partition_potential": 11379,
+  "final_runs": [
+    [
+      8,
+      9,
+      2
+    ],
+    [
+      1,
+      0,
+      6,
+      5,
+      13,
+      12
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      7
+    ]
+  ],
+  "final_stack": [
+    8,
+    9,
+    2,
+    1,
+    0,
+    6,
+    5,
+    13,
+    12,
+    11,
+    10,
+    3,
+    4,
+    7
+  ],
+  "hidden_final_debit": 0,
+  "hidden_initial_debit": 3002,
+  "hidden_sb_credit": 1799,
+  "hidden_ss_credit": 1203,
+  "initial_actual_potential": 16169,
+  "initial_hidden_bonds": [
+    [
+      2,
+      3
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "initial_partition_potential": 19171,
+  "initial_runs": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      8,
+      9
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      12,
+      13
+    ]
+  ],
+  "initial_stack": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "mode_id": "exact-double-0",
+  "object_cuts": [
+    12,
+    9,
+    11,
+    6,
+    14,
+    8,
+    11
+  ],
+  "physical_cuts": [
+    10,
+    7,
+    10,
+    6,
+    14,
+    6,
+    13
+  ],
+  "status": "counterexample",
+  "symbolic_batch_margin_micro": 4480,
+  "symbolic_slack": 92,
+  "target_cycle": [
+    12,
+    13,
+    5,
+    6,
+    0,
+    1,
+    4,
+    7,
+    8,
+    9,
+    2,
+    3,
+    11,
+    10
+  ],
+  "two_return_debt_micro": 1408
+}

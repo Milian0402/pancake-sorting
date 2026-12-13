@@ -1,0 +1,52 @@
+{
+  "algebra_checks": 131313,
+  "base_cases": [
+    {
+      "blocks": 2,
+      "contracted_states": 4,
+      "failures": 0,
+      "maximum_cyclic_distance": 1,
+      "minimum_issue20_slack": 1,
+      "signed_states": 8,
+      "simple_contracted_states": 2
+    },
+    {
+      "blocks": 3,
+      "contracted_states": 30,
+      "failures": 0,
+      "maximum_cyclic_distance": 3,
+      "minimum_issue20_slack": 1,
+      "signed_states": 48,
+      "simple_contracted_states": 6
+    },
+    {
+      "blocks": 4,
+      "contracted_states": 232,
+      "failures": 0,
+      "maximum_cyclic_distance": 5,
+      "minimum_issue20_slack": 0,
+      "signed_states": 384,
+      "simple_contracted_states": 10
+    },
+    {
+      "blocks": 5,
+      "contracted_states": 2330,
+      "failures": 0,
+      "maximum_cyclic_distance": 7,
+      "minimum_issue20_slack": 0,
+      "signed_states": 3840,
+      "simple_contracted_states": 46
+    }
+  ],
+  "distance_bound": "psrd <= ceil(3B/2)",
+  "formula_audit": {
+    "contracted_simple_states": 146,
+    "exact_distance_checks": 668,
+    "signed_states": 50360,
+    "simple_states": 668
+  },
+  "payment": "14*ceil(3B/2) <= 27B-22-H for B>=6 and H<=B-1",
+  "simple_definition": "every breakpoint cycle has length at most two",
+  "status": "simple all-block contraction proved; non-simple contraction remains",
+  "symbolic_threshold": 6
+}

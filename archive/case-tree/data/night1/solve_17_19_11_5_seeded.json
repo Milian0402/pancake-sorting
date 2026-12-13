@@ -1,0 +1,14 @@
+seeded 10 states
+progress rounds=64 explored=2327512
+progress rounds=128 explored=4264236
+progress rounds=192 explored=5973911
+progress rounds=256 explored=7499356
+progress rounds=320 explored=8959474
+progress rounds=384 explored=10233849
+progress rounds=448 explored=11239930
+progress rounds=512 explored=12202264
+progress rounds=576 explored=13064997
+progress rounds=640 explored=14001630
+progress rounds=704 explored=14858263
+progress rounds=768 explored=15580949
+{"verdict": "budget", "clean": true, "ratio": "17/11", "block": 19, "token_cap": 5, "explored_states": 16003285, "root_high": [45057, 45057], "root_low": [3520, 3712]}

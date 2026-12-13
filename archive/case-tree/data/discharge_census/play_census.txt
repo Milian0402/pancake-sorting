@@ -1,0 +1,41 @@
+== play census: surplus vs debt merges (greedy, no batching) ==
+
+random n=50 (400 games)
+  games=400  flips/n: mean=1.229  max=1.400
+  surplus merges: mean=34.5   debt merges: mean=12.7
+  surplus/debt: mean=2.91  min=1.42
+  games with surplus < 2*debt: 57 of 400
+  classical-fallback (stuck) events: mean=0.66
+
+random n=100 (200 games)
+  games=200  flips/n: mean=1.242  max=1.360
+  surplus merges: mean=71.8   debt merges: mean=25.5
+  surplus/debt: mean=2.92  min=1.74
+  games with surplus < 2*debt: 8 of 200
+  classical-fallback (stuck) events: mean=0.64
+
+random n=200 (60 games)
+  games=60  flips/n: mean=1.239  max=1.335
+  surplus merges: mean=148.2   debt merges: mean=49.1
+  surplus/debt: mean=3.06  min=1.93
+  games with surplus < 2*debt: 1 of 60
+  classical-fallback (stuck) events: mean=0.62
+
+anti-oriented domino ladder n=50
+  games=1  flips/n: mean=0.720  max=0.720
+  surplus merges: mean=12.0   debt merges: mean=12.0
+  surplus/debt: mean=1.00  min=1.00
+  games with surplus < 2*debt: 1 of 1
+  classical-fallback (stuck) events: mean=0.00
+anti-oriented domino ladder n=100
+  games=1  flips/n: mean=0.750  max=0.750
+  surplus merges: mean=24.0   debt merges: mean=25.0
+  surplus/debt: mean=0.96  min=0.96
+  games with surplus < 2*debt: 1 of 1
+  classical-fallback (stuck) events: mean=0.00
+anti-oriented domino ladder n=200
+  games=1  flips/n: mean=0.750  max=0.750
+  surplus merges: mean=49.0   debt merges: mean=50.0
+  surplus/debt: mean=0.98  min=0.98
+  games with surplus < 2*debt: 1 of 1
+  classical-fallback (stuck) events: mean=0.00

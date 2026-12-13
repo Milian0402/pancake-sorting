@@ -1,0 +1,16 @@
+{"block": 3, "feasible": true, "flip_cost": 1, "generate_seconds": 44.9, "ratio": 3.0, "root_credits": {"s0": 193, "s1": 257}, "singleton": 3, "solve_seconds": 36.5, "states": 543641, "token_cap": 4}
+{"block": 8, "feasible": true, "flip_cost": 3, "generate_seconds": 46.9, "ratio": 2.66667, "root_credits": {"s0": 641, "s1": 769}, "singleton": 8, "solve_seconds": 101.5, "states": 543641, "token_cap": 4}
+{"block": 5, "feasible": true, "flip_cost": 2, "generate_seconds": 49.1, "ratio": 2.5, "root_credits": {"s0": 449, "s1": 513}, "singleton": 5, "solve_seconds": 101.3, "states": 543641, "token_cap": 4}
+{"block": 12, "feasible": true, "flip_cost": 5, "generate_seconds": 52.4, "ratio": 2.4, "root_credits": {"s0": 1153, "s1": 1281}, "singleton": 12, "solve_seconds": 332.0, "states": 543641, "token_cap": 4}
+{"block": 7, "feasible": true, "flip_cost": 3, "generate_seconds": 51.0, "ratio": 2.33333, "root_credits": {"s0": 705, "s1": 769}, "singleton": 7, "solve_seconds": 221.8, "states": 543641, "token_cap": 4}
+{"block": 9, "feasible": true, "flip_cost": 4, "generate_seconds": 63.5, "ratio": 2.25, "root_credits": {"s0": 961, "s1": 1025}, "singleton": 9, "solve_seconds": 372.8, "states": 543641, "token_cap": 4}
+{"block": 11, "feasible": true, "flip_cost": 5, "generate_seconds": 65.3, "ratio": 2.2, "root_credits": {"s0": 1217, "s1": 1281}, "singleton": 11, "solve_seconds": 513.6, "states": 543641, "token_cap": 4}
+{"block": 13, "feasible": true, "flip_cost": 6, "generate_seconds": 61.0, "ratio": 2.16667, "root_credits": {"s0": 1473, "s1": 1537}, "singleton": 13, "solve_seconds": 510.5, "states": 543641, "token_cap": 4}
+{"block": 15, "feasible": true, "flip_cost": 7, "generate_seconds": 44.9, "ratio": 2.14286, "root_credits": {"s0": 1729, "s1": 1793}, "singleton": 15, "solve_seconds": 594.8, "states": 543641, "token_cap": 4}
+{"block": 17, "feasible": true, "flip_cost": 8, "generate_seconds": 50.0, "ratio": 2.125, "root_credits": {"s0": 1985, "s1": 2049}, "singleton": 17, "solve_seconds": 660.8, "states": 543641, "token_cap": 4}
+{"block": 19, "feasible": true, "flip_cost": 9, "generate_seconds": 42.5, "ratio": 2.11111, "root_credits": {"s0": 2241, "s1": 2305}, "singleton": 19, "solve_seconds": 741.5, "states": 543641, "token_cap": 4}
+{"block": 21, "feasible": true, "flip_cost": 10, "generate_seconds": 49.2, "ratio": 2.1, "root_credits": {"s0": 2497, "s1": 2561}, "singleton": 21, "solve_seconds": 857.3, "states": 543641, "token_cap": 4}
+{"block": 25, "feasible": true, "flip_cost": 12, "generate_seconds": 42.8, "ratio": 2.08333, "root_credits": {"s0": 3009, "s1": 3073}, "singleton": 25, "solve_seconds": 1029.3, "states": 543641, "token_cap": 4}
+{"block": 31, "feasible": true, "flip_cost": 15, "generate_seconds": 44.4, "ratio": 2.06667, "root_credits": {"s0": 3777, "s1": 3841}, "singleton": 31, "solve_seconds": 1308.3, "states": 543641, "token_cap": 4}
+{"block": 41, "feasible": true, "flip_cost": 20, "generate_seconds": 43.8, "ratio": 2.05, "root_credits": {"s0": 5057, "s1": 5121}, "singleton": 41, "solve_seconds": 1742.1, "states": 543641, "token_cap": 4}
+{"block": 61, "feasible": true, "flip_cost": 30, "generate_seconds": 46.0, "ratio": 2.03333, "root_credits": {"s0": 7617, "s1": 7681}, "singleton": 61, "solve_seconds": 2923.5, "states": 543641, "token_cap": 4}

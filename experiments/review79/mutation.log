@@ -1,0 +1,17 @@
+Original cuts [9, 10, 8, 8, 6, 4, 5, 1]
+
+=== [2/3] Independently auditing EVERY node & leaf of standalone_13_8_certificate.json ===
+Rejected with __debug__ = True Step 1: symbolic no-op!
+Original cuts [9, 10, 8, 8, 6, 4, 5, 1]
+
+=== [2/3] Independently auditing EVERY node & leaf of standalone_13_8_certificate.json ===
+  [PASS] Certificate sha256:    a084df53fea8b7ab...
+  [PASS] Prestates audited:     3 empty-Y + 102 sec67 + 66 sec389 + 9 sec1 = 180/180 realizable (+ 24 impossible verified: 13 adj + 9 subcycle + 2 spancyc-adj)
+  [PASS] Node counts:           {'node:gap_peek': 19, 'node:impossible_adjacent': 51, 'node:leaf': 3453, 'node:observe': 179, 'node:terminal_3run_n5': 1}
+  [PASS] Minimum leaf slack:    +-8 (ALL >= 0)
+  [PASS] Maximum flip depth:    16
+  [PASS] Minimum contractions:  0 (ALL >= 1)
+  [PASS] Max observation depth: 6
+
+=== [3/3] SYMBOLIC AUDIT VERDICT: 100% VERIFIED — ZERO GAPS, ZERO DEFICITS! ===
+Accepted with __debug__ = False

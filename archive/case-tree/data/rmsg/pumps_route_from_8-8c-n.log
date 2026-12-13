@@ -1,0 +1,26 @@
+loaded 2295 physical leaves
+selftest: ok=2295 bad=0
+allowed leaves: 252; targets: 302
+start state: _ s3[1] _ B6S~10F _ _ s7[1] _ B2S~9F _
+depth 1: frontier 1 -> new states 18; embeddings by slack {0: 49}; pumps 0
+depth 2: frontier 18 -> new states 372; embeddings by slack {0: 1441}; pumps 0
+depth 3: frontier 372 -> new states 25534; embeddings by slack {0: 119288, -11: 84}; pumps 40
+pumpable negative cycles: 40
+  [ exact ] path 8-8c-n -> 3-1a-h -> 9-1a-d -> 8-8c-n net slack -11
+    ancestor _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+    current  _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+  [ exact ] path 8-8c-n -> 3-1a-h -> 9-1a-d -> 8-8c-n net slack -11
+    ancestor _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+    current  _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+  [ exact ] path 8-8c-n -> 3-1a-h -> 9-1a-d -> 8-8c-n net slack -11
+    ancestor _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+    current  _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+  [ exact ] path 8-8c-n -> 3-1a-h -> 9-1a-d -> 8-8c-n net slack -11
+    ancestor _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+    current  _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+  [ exact ] path 8-8c-n -> 3-1a-h -> 9-1a-d -> 8-8c-n net slack -11
+    ancestor _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+    current  _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+  [ exact ] path 8-8c-n -> 3-1a-h -> 9-1a-d -> 8-8c-n net slack -11
+    ancestor _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _
+    current  _ s0[1] _ B1S~2F _ s3[1] _ B4S~5F _

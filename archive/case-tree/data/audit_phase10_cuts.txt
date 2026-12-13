@@ -1,0 +1,13 @@
+archived transitions: 15915
+positive physical prefixes: 15915
+collapsed symbolic source states: 15915
+maximal-run boundary cuts: 15915
+whole-run reversal projections: 15915
+fully named new junctions: 11217
+spectator-sensitive new junctions: 4698
+leading-gap junctions: 3432
+below-cut-gap junctions: 4393
+anonymous exposed endpoints: 77
+junction classes: anonymous/gap=43, anonymous/named=16, gap/gap=3161, gap/named=271, named/anonymous=18, named/gap=1189, named/named=11217
+unresolved cut-lifting obligations: 0
+VERDICT: CLEAN

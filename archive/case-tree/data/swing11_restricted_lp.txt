@@ -1,0 +1,13 @@
+floor ratio a/c as cross-boundary capacity k grows:
+  k=0: net flips saved per pair = 0; floor = 18/11 = 1.63636
+  k=1: net flips saved per pair = 0; floor = 18/11 = 1.63636
+  k=2: net flips saved per pair = 1; floor = 15/11 = 1.36364  <-- BELOW 18/11
+  k=3: net flips saved per pair = 1; floor = 15/11 = 1.36364  <-- BELOW 18/11
+  k=4: net flips saved per pair = 2; floor = 12/11 = 1.09091  <-- BELOW 18/11
+
+k=0 confirms the audited pin (18/11 exactly). Every net saved
+flip per binding pair is worth 3/11 on the coefficient; the
+enrichment must carry TWO units across a boundary to net one
+saved flip (bank cost 1, gain 2). The question swing 12 answers:
+whether orientation parity permits those units to exist at all
+in never-break play.

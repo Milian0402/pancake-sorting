@@ -1,0 +1,51 @@
+{
+  "coefficient": "1799/1100",
+  "cycle_condition": {
+    "required_gates": [
+      "no cycle with L<0",
+      "no cycle with L=0<R",
+      "zero-flip graph ranked"
+    ],
+    "with_q7": "11*D <= 1100*F + 92*Q",
+    "without_q7": "D <= 100*F"
+  },
+  "distance_below_18_over_11": "1/1100",
+  "m": 100,
+  "primitive_scores": {
+    "2P2": 22,
+    "P1": 0,
+    "P1+P2": 11,
+    "P2": 11,
+    "Q7": -92,
+    "fast_P2_5_flips": -1089
+  },
+  "stable_regime": {
+    "maximum_macro_flips": 12,
+    "maximum_transition_exposure": 5,
+    "proved_from_m": 60,
+    "strict_physical_slack_lower_bound_at_m100": 40
+  },
+  "supercell": {
+    "delta_blocks": 0,
+    "delta_singletons": -1100,
+    "flips": 1799,
+    "p1_cells": 200,
+    "p2_defect_units": 100,
+    "saved_flips": 1
+  },
+  "target_census": {
+    "failing_leaf_templates": 308,
+    "p2_defect_units": 309,
+    "tight_vector_counts": {
+      "2P2": 1,
+      "P1": 250,
+      "P1+P2": 5,
+      "P2": 302
+    }
+  },
+  "weights": {
+    "block": 2395,
+    "flip": 1100,
+    "singleton": 1799
+  }
+}

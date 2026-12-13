@@ -1,0 +1,13 @@
+multi-letter nodes: 28
+nodes using positional role aliases: 6
+maximal support strata: 36
+joint marginal coordinates: 614
+joint realizations checked: 633
+discharged: child=526, witness=20, surplus=0, repair=0, erasure=0, mixed=28
+physically incompatible coordinates: 40
+unbuildable coordinates: 0
+unresolved coordinates: 0
+unresolved by node: none
+atomic bonds validated: true
+observation schema validated: false
+VERDICT: INCOMPLETE

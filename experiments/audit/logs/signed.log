@@ -1,0 +1,10 @@
+Signed words instantiated 600739
+Units, total, maximal, worst excess 2 28 8 6
+Units, total, maximal, worst excess 3 270 118 9
+Units, total, maximal, worst excess 4 3240 1288 4
+Units, total, maximal, worst excess 5 48600 19816 3
+Units, total, maximal, worst excess 6 874800 356848 -2
+Exceptional shapes 82
+Probe templates after impossible inputs removed 21
+Rotation scan {'rotations': 1065204, 'requires alternative': 226759} unique inputs 222661 other entries 0
+All checks passed

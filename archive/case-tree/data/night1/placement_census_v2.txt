@@ -1,0 +1,2 @@
+S-P1 with forced-attach exits (visible top + L-minted second, 6 flips): 0 of 20
+names: []

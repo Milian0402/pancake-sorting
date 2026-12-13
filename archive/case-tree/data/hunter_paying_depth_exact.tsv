@@ -1,0 +1,6 @@
+n	states	terminals	nonterminal	max_paying_depth	depth1	depth2	depth3	depth4	depth5	depth6	depth7	depth8	depth9	depth10
+2	2	2	0	0	0	0	0	0	0	0	0	0	0	0
+4	24	8	16	1	16	0	0	0	0	0	0	0	0	0
+6	720	12	708	3	606	60	42	0	0	0	0	0	0	0
+8	40320	16	40304	4	35512	2312	2456	24	0	0	0	0	0	0
+10	3628800	20	3628780	6	3275990	145290	201870	4350	1260	20	0	0	0	0

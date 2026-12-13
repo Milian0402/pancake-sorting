@@ -1,0 +1,8 @@
+{"machine": "arm64", "python": "3.14.10", "seed": 38429381}
+{"group": "regressions", "inputs": 2, "fast_fallbacks": 0, "methods": {"13/8": {"mean_flips": 104}, "21/13": {"mean_flips": 118, "fewer_equal_more": [0, 0, 2]}, "fast": {"mean_flips": 118, "fewer_equal_more": [0, 1, 1]}}}
+{"regression_flips": {"13/8": [4, 204], "21/13": [9, 227], "fast": [4, 232]}}
+{"group": "uniform-200", "inputs": 100, "fast_fallbacks": 0, "methods": {"13/8": {"mean_flips": 247.22, "median_ms": 20.44604}, "21/13": {"mean_flips": 245.7, "fewer_equal_more": [55, 7, 38], "median_ms": 2.63734}, "fast": {"mean_flips": 210.18, "fewer_equal_more": [100, 0, 0], "median_ms": 0.4577}}}
+{"group": "stride-200", "inputs": 78, "fast_fallbacks": 0, "methods": {"13/8": {"mean_flips": 233.4231}, "21/13": {"mean_flips": 231.9231, "fewer_equal_more": [35, 1, 42]}, "fast": {"mean_flips": 218.0641, "fewer_equal_more": [71, 2, 5]}}}
+{"group": "top-five-200", "inputs": 120, "fast_fallbacks": 0, "methods": {"13/8": {"mean_flips": 4.1833}, "21/13": {"mean_flips": 4.3917, "fewer_equal_more": [4, 106, 10]}, "fast": {"mean_flips": 3.6083, "fewer_equal_more": [35, 85, 0]}}}
+{"group": "all-2-to-8", "inputs": 46232, "fast_fallbacks": 0, "methods": {"13/8": {"mean_flips": 8.0658}, "21/13": {"mean_flips": 8.4774, "fewer_equal_more": [6204, 25163, 14865]}, "fast": {"mean_flips": 6.5835, "fewer_equal_more": [32261, 13847, 124]}}}
+{"group": "uniform-1000", "inputs": 12, "fast_fallbacks": 0, "methods": {"13/8": {"mean_flips": 1239.4167}, "21/13": {"mean_flips": 1225.1667, "fewer_equal_more": [10, 0, 2]}, "fast": {"mean_flips": 1053.0833, "fewer_equal_more": [12, 0, 0]}}}

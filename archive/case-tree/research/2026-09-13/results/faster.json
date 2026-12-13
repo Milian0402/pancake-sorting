@@ -1,0 +1,81 @@
+{
+  "scope": "positive physical replays and exact accounting; no exhaustive negative search",
+  "opening_gain": 3832,
+  "five_flip_plain_gain": "0",
+  "eight_flip_integer_gain": 225,
+  "eight_flip_plain_gain": "1/4",
+  "retuned_coefficient_excess": "23/1485",
+  "trace": [
+    {
+      "step": 1,
+      "cut": 32,
+      "F": 12,
+      "B": 4,
+      "L": 1
+    },
+    {
+      "step": 2,
+      "cut": 23,
+      "F": 11,
+      "B": 5,
+      "L": 2
+    },
+    {
+      "step": 3,
+      "cut": 2,
+      "F": 10,
+      "B": 6,
+      "L": 3
+    },
+    {
+      "step": 4,
+      "cut": 20,
+      "F": 9,
+      "B": 7,
+      "L": 3
+    },
+    {
+      "step": 5,
+      "cut": 13,
+      "F": 8,
+      "B": 8,
+      "L": 4
+    },
+    {
+      "step": 6,
+      "cut": 28,
+      "F": 8,
+      "B": 8,
+      "L": 3
+    },
+    {
+      "step": 7,
+      "cut": 6,
+      "F": 7,
+      "B": 9,
+      "L": 3
+    },
+    {
+      "step": 8,
+      "cut": 30,
+      "F": 7,
+      "B": 8,
+      "L": 3
+    }
+  ],
+  "five_flip_word": {
+    "symbolic_steps_checked": 5,
+    "deterministic_materializations": 7776,
+    "physical_flip_counts": [
+      4,
+      5
+    ],
+    "spectator_lengths": [
+      0,
+      1,
+      4
+    ],
+    "spectator_orientations": "all 32 combinations",
+    "all_lengths_proof": "signed whole-word equality; finite substitutions check its implementation"
+  }
+}

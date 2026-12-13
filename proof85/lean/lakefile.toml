@@ -1,0 +1,16 @@
+name = "certified_pancakes"
+version = "1.0.0"
+defaultTargets = ["Direct"]
+[[lean_lib]]
+name = "Pancakes"
+precompileModules = true
+[[lean_lib]]
+name = "Direct"
+precompileModules = true
+[[lean_exe]]
+name = "certified"
+root = "Main"
+
+[[lean_exe]]
+name = "tests"
+root = "Tests"

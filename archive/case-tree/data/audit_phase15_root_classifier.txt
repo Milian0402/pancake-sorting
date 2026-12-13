@@ -1,0 +1,11 @@
+concrete sizes: 4..9
+permutations checked: 409104
+terminal one-run stacks: 78
+nonterminal stacks: 409026
+root case counts: 1=279528, 2=17638, 3=7654, 4=73652, 5=15316, 6=2592, 7=3384, 8=5962, 9=3300
+all nine cases reached: true
+classification total: true
+classification unique: true
+source decision tree encoded: true
+unresolved root classifications: 0
+VERDICT: CLEAN

@@ -1,0 +1,23 @@
+split obstructions: 1076
+early redispatch repairs: 905
+split-and-resume repairs: 150
+residual split branches: 21
+early signatures: 767
+split-and-resume signatures: 129
+residual signatures: 17
+early by shape: BB=140, BS=479, SS=286
+split-and-resume by shape: BS=78, SS=72
+residual by shape: BB=4, BS=9, SS=8
+residual score range: 103..1994
+residual archived leaf scores: 11=17, 22=4
+residual archived families: 2P2=4, P1+P2=16, P2=1
+local bond-coupling truth-table cases: 4376
+archived cuts preserve planned bonds: true
+split erasure returns to archive projection: true
+nested merge score dominance proved: true
+spectator macro physical replay proved: true
+spectator macro score dominance proved: true
+successor mode congruence proved: false
+census complete: true
+unresolved accounting failures: 0
+VERDICT: CLEAN

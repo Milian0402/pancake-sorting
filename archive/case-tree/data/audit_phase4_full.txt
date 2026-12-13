@@ -1,0 +1,14 @@
+deep single-letter obligations: 4312; elastic: 4284; witnessed: 28; unresolved: 0
+legacy multi-letter nodes: 31; first-two-role combos checked: 352; discharged by witness/surplus: 15; unresolved: 0
+multi-letter joint coordinates: CLOSED (strata=36, coordinates=614, realizations=633, incompatible=40, unresolved=0, atomic-bonds=true)
+parent-derived marginal domains: CLOSED (nodes=28, roles=69, candidate-cells=3124, omitted=2709, routed=2709, unresolved=0)
+known-role support over-approximation: CLOSED (nodes=29, alias-nodes=7, roles=72, supports=232, coordinates=2670, realizations=5353, incompatible=260, unresolved=0)
+constructed observation-role universe: CLOSED (nodes=128, roles=171, components=155, anchored=128, free=27, unresolved=0)
+constructed multi-letter observation schema: CLOSED
+coincidence-class children: 19; classified as legal merges: 19; unresolved: 0
+successor sweep: 94 first-component cells; enumerated consistent: 20; absent discharged: 74; unresolved: 0
+phase-1 digit obligations consumed: 74/74 (surplus=32, witness=42)
+phase-1 obligations consumed: 4386/4386
+
+
+VERDICT: CLEAN - no unresolved cells

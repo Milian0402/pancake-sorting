@@ -1,0 +1,22 @@
+attempt 7/4 B=9 cap5 16:08
+{"block": 9, "explored_states": 645487, "ratio": "7/4", "root_high": [16385, 16385], "root_low": [1089, 1025], "seconds": 1555.6, "token_cap": 5, "verdict": "budget"}
+attempt 7/4 B=10 cap5 16:34
+{"block": 10, "explored_states": 640695, "ratio": "7/4", "root_high": [16385, 16385], "root_low": [1089, 1025], "seconds": 1109.5, "token_cap": 5, "verdict": "budget"}
+RUNG 7/4 open-at-budget cap5
+attempt 12/7 B=16 cap5 16:53
+{"block": 16, "explored_states": 646333, "ratio": "12/7", "root_high": [28673, 28673], "root_low": [1921, 1793], "seconds": 2351.7, "token_cap": 5, "verdict": "budget"}
+attempt 12/7 B=17 cap5 17:32
+{"block": 17, "explored_states": 618464, "ratio": "12/7", "root_high": [28673, 28673], "root_low": [1921, 1793], "seconds": 1520.1, "token_cap": 5, "verdict": "budget"}
+RUNG 12/7 open-at-budget cap5
+attempt 5/3 B=6 cap5 17:57
+{"block": 6, "explored_states": 653424, "ratio": "5/3", "root_high": [12289, 12289], "root_low": [834, 770], "seconds": 582.3, "token_cap": 5, "verdict": "budget"}
+attempt 5/3 B=7 cap5 18:07
+{"block": 7, "explored_states": 616046, "ratio": "5/3", "root_high": [12289, 12289], "root_low": [833, 769], "seconds": 814.9, "token_cap": 5, "verdict": "budget"}
+RUNG 5/3 open-at-budget cap5
+attempt 18/11 B=24 cap5 18:20
+attempt 18/11 B=25 cap5 18:27
+{"block": 25, "explored_states": 620056, "ratio": "18/11", "root_high": [45057, 45057], "root_low": [3073, 2817], "seconds": 2110.2, "token_cap": 5, "verdict": "budget"}
+RUNG 18/11 open-at-budget cap5
+attempt 13/8 B=17 cap5 19:02
+{"block": 17, "explored_states": 653154, "ratio": "13/8", "root_high": [32769, 32769], "root_low": [2241, 2049], "seconds": 1816.0, "token_cap": 5, "verdict": "budget"}
+attempt 13/8 B=18 cap5 19:32

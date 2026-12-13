@@ -1,0 +1,13 @@
+non-root raw-role nodes: 29
+nodes conservatively over-approximating positional aliases: 7
+raw roles: 72
+role supports including empty: 232
+observed-cell support coordinates: 2670
+realizations checked: 5353
+discharged: child=1631, witness=702, surplus=0, mixed=77
+physically incompatible coordinates: 260
+unresolved coordinates: 0
+unresolved by node: none
+positional-alias dependence eliminated: true
+raw role universe validated: false
+VERDICT: CLEAN

@@ -1,0 +1,10 @@
+multi-letter nodes: 28
+nodes using positional role aliases: 6
+fresh roles: 69
+parent-derived cells: 3124
+archived marginal cells: 415
+omitted marginal cells: 2709
+discharged: elastic=827, witness=1882, surplus=0
+unresolved marginal cells: 0
+unresolved by node: none
+VERDICT: CLEAN

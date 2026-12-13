@@ -1,0 +1,5 @@
+Rejected a zero cut
+Rejected an unpaid plan
+Rejected a missing final plan
+Rejected false impossibility
+Rejected a missing observation branch

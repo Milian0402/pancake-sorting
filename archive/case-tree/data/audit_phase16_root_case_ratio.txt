@@ -1,0 +1,29 @@
+{
+  "edges": 18264,
+  "exact_visible_target_edges": 276,
+  "exact_zero_surplus_positive_exposure_self_loops": [
+    {
+      "exposure": 11,
+      "leaf": "3-3a-o",
+      "mode": "case-3",
+      "published_surplus": 0
+    },
+    {
+      "exposure": 11,
+      "leaf": "3-3h-j",
+      "mode": "case-3",
+      "published_surplus": 0
+    }
+  ],
+  "physical_leaves": 2295,
+  "proof_boundary": "root-case state alone is too coarse; attachment state or a replacement action is required",
+  "states": 9,
+  "status": "nine-root-case quotient rejected by exact P2 self-loop",
+  "target_basis_edges": {
+    "block_top_overapprox": 162,
+    "hidden_top_overapprox": 17775,
+    "singleton_top_overapprox": 51,
+    "visible_exact": 276
+  },
+  "tight_edges": 4486
+}

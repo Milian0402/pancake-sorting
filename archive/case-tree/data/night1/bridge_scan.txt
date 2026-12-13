@@ -1,0 +1,2 @@
+exits: 20
+catalogue leaves applicable from some exit: 2; bridges found: 0

@@ -1,0 +1,23 @@
+Nonempty middle gap by case {'3-1': 3, '3-3': 9, '3-6': 18, '3-7': 18, '3-8': 8, '3-9': 7, '8-1': 3, '8-3': 9, '8-6': 18, '8-7': 18, '8-8': 8, '8-9': 7, '9-1': 3, '9-3': 6, '9-6': 15, '9-7': 15, '9-8': 6, '9-9': 6}
+Total roots including three empty cases 180
+Excluded {'proper cycle': 9, 'cycle forces adjacency': 2, 'adjacent': 13}
+Nodes {'observe': 179, 'terminal_3run_n5': 1, 'leaf': 3453, 'impossible_adjacent': 51, 'gap_peek': 19}
+Minimum slack, minimum contractions 0 1
+Maximum cuts, maximum observations 16 6
+Tight leaves by (singletons lost, blocks lost, cuts) {(1, 3, 8): 143, (3, 1, 7): 782, (5, -1, 6): 386, (2, 6, 16): 2}
+Previous open examples passed 48
+joint {'matched': 315}
+third {'matched': 6198}
+Targeted test activity {'replaced': 25390, 'joint': 12614, 'Y-pair': 6091, 'Y-block': 112}
+9 100 {'equal': 36, 'more': 24, 'fewer': 40}
+10 100 {'fewer': 26, 'more': 20, 'equal': 54}
+12 100 {'more': 22, 'equal': 51, 'fewer': 27}
+17 100 {'equal': 48, 'fewer': 28, 'more': 24}
+24 100 {'fewer': 29, 'more': 25, 'equal': 46}
+32 100 {'equal': 44, 'more': 30, 'fewer': 26}
+50 100 {'more': 14, 'equal': 58, 'fewer': 28}
+100 100 {'fewer': 27, 'more': 21, 'equal': 52}
+200 100 {'equal': 59, 'more': 11, 'fewer': 30}
+500 20 {'more': 2, 'equal': 11, 'fewer': 7}
+1000 10 {'more': 3, 'fewer': 5, 'equal': 2}
+All integration tests passed.

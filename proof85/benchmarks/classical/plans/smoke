@@ -1,0 +1,10 @@
+# family n batches samples rounds methods phases
+uniform 4 2 30 2 01234578 cu
+uniform 12 2 10 2 01234578 cu
+uniform 24 2 5 2 01234578 cu
+uniform 100 2 1 2 01234578 cu
+uniform 1000 2 1 2 01234578 cu
+uniform 2304 2 1 2 01234578 cu
+uniform 4097 2 1 2 01234578 cu
+nearhalf 2304 3 1 3 023 c
+nearhalf 4096 3 1 3 023 c

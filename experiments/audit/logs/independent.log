@@ -1,0 +1,13 @@
+Independent pre-probe construction matched 180 roots
+Original leaves 3453 {'words': 78628, 'forced input adjacency': 7, 'max flips': 23, 'max merges': 13, 'deficient': 386, 'null': 16, 'partial': 9}
+All word checks {'words': 99277, 'forced input adjacency': 7, 'max flips': 28, 'max merges': 15, 'deficient': 386, 'null': 16, 'partial': 9} minimum saving if skipping handoff 75
+Single H trials 315 distinct marked failures 5
+Replaying the neighbor choice for case 3 cumulative keys 826
+Replaying the neighbor choice for case 9 cumulative keys 3192
+Replaying the neighbor choice for case 9 cumulative keys 4113
+Replaying the neighbor choice for case 9 cumulative keys 5895
+Replaying the neighbor choice for case 9 cumulative keys 6198
+Deferred views reconstructed by trying the other neighbor 315 6198 {'block': 112, 'singleton': 40616}
+Missing keys 0 unused 0
+Missing keys 0 unused 0
+All reachable deferrals covered

@@ -1,0 +1,7 @@
+=== bootstrap 16/9 B=21 cap4 seed=lazy_9_12_5_cap4.tsv 19:47 ===
+{"block": 21, "certificate": {"rows": 305, "states": 139}, "explored_states": 17400, "ratio": "16/9", "root_high": [2434, 2373], "root_low": [1858, 2305], "seconds": 1.5, "token_cap": 4, "verdict": "feasible"}
+bootstrap advanced: seed is now data/reveal_certificates/boot_16_21_9_cap4.tsv
+=== bootstrap 23/13 B=31 cap4 seed=boot_16_21_9_cap4.tsv 19:47 ===
+{"block": 31, "certificate": {"rows": 305, "states": 139}, "explored_states": 17522, "ratio": "23/13", "root_high": [3522, 3397], "root_low": [2690, 3329], "seconds": 1.7, "token_cap": 4, "verdict": "feasible"}
+bootstrap advanced: seed is now data/reveal_certificates/boot_23_31_13_cap4.tsv
+=== bootstrap 7/4 B=9 cap4 seed=boot_23_31_13_cap4.tsv 19:48 ===

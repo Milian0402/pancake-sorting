@@ -1,0 +1,11 @@
+Pancake sorting
+Copyright 2026 Milian0402
+
+The original work in this repository is licensed under the Apache License,
+Version 2.0. See LICENSE for the full text.
+
+The historical comparisons use the separate solution file associated with
+Chitturi et al. (2009), https://doi.org/10.1016/j.tcs.2008.04.045.
+It is obtained separately. See archive/case-tree/PUBLISHED_18_11.md for
+the source and checksum. This project grants no rights to third-party
+material, including that file or its contents in locally generated tables.

@@ -1,0 +1,5 @@
+name	A	B	C	status	depth	cuts	nodes	states	ceiling	seconds	delta_singletons	delta_blocks
+8-1b-e-b	18	24	11	cracked	6	9,7,8,4,9,3	3874401	3668090	16	14.161183	-5	1
+8-1b-e-b	13	18	8	holds	0	-	11646215	10862675	16	26.593560	-	-
+8-1b-e-b	49	66	30	holds	0	-	11646215	10862675	16	18.964577	-	-
+8-1b-e-b	1799	2400	1100	holds	0	-	11646215	10862675	16	24.959513	-	-

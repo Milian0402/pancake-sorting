@@ -1,0 +1,31 @@
+{
+  "classification": {
+    "checks": 50,
+    "graph": "Hamilton paths in i->i+2 or i->i-1",
+    "small_blocks_checked_through": 16
+  },
+  "formula": {
+    "blocks_checked_through": 128,
+    "checks": 1655,
+    "family_counts": {
+      "all_plus": 62,
+      "asymmetric": 82,
+      "reverse": 125,
+      "symmetric": 1386
+    },
+    "minimum_margin": 1
+  },
+  "physical_lifts": {
+    "checks": 648,
+    "trials_per_family_size": 8
+  },
+  "reverse_family": {
+    "direct_base_sizes": [4, 5, 6, 7, 8, 9],
+    "even_upper": "d(-f_B)<=3B/2+1",
+    "even_upper_from": 28,
+    "exact_table_sizes": [10, 27],
+    "odd_exact_theorem": "T(B)=(3B+3)/2 for solved odd B; all odd B>=29 plus B=27"
+  },
+  "status": "maximal hard-link all-block family proved",
+  "theorem": "every all-block stack with H=B-1 has a complete issue-20-paying word"
+}

@@ -1,0 +1,3637 @@
+{
+ "chain_lemma": {
+  "blocks_above_both_neighbours": 0,
+  "positions_without_well_oriented_pair": 6146,
+  "stacks": 217
+ },
+ "description": "Attachment ledger of notebook/attachment-repayment.md. For the attach player, the repaired attach2 and attach3 players and the look player on every grown stack: debt by macro type, the fate of every attachment created by an attach move, and the cumulative debt after each tenth of the pairs. Also: macros with positive debt on a wider sample, the chain lemma replay, and the short-continuation census at the attach player's attach positions. Regenerate with python3 src/attach_ledger.py --write.",
+ "players": {
+  "attach": {
+   "attach-grown-n300-a": {
+    "F0": 150,
+    "attach_fates": {
+     "attach -> broken by C2": 4,
+     "attach -> cashed by cash-2": 1,
+     "attach -> cashed by cash-3": 3,
+     "attach -> cashed by cash-on-arrival": 4,
+     "attach -> paired-away by C2": 3
+    },
+    "debt": 25,
+    "debt_by_tenths": [
+     2,
+     1,
+     1,
+     6,
+     6,
+     8,
+     15,
+     14,
+     18,
+     25
+    ],
+    "macros": {
+     "BB-own": [
+      53,
+      0
+     ],
+     "C1": [
+      96,
+      0
+     ],
+     "C2": [
+      46,
+      0
+     ],
+     "attach": [
+      15,
+      30
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "cash-3": [
+      3,
+      0
+     ],
+     "cash-on-arrival": [
+      4,
+      -4
+     ],
+     "flip-C3": [
+      16,
+      0
+     ],
+     "join-elsewhere": [
+      22,
+      0
+     ]
+    }
+   },
+   "attach-grown-n300-b": {
+    "F0": 150,
+    "attach_fates": {
+     "attach -> broken by C2": 4,
+     "attach -> cashed by cash-3": 2,
+     "attach -> cashed by cash-on-arrival": 4,
+     "attach -> paired-away by C2": 4
+    },
+    "debt": 24,
+    "debt_by_tenths": [
+     2,
+     4,
+     4,
+     4,
+     4,
+     7,
+     7,
+     10,
+     16,
+     24
+    ],
+    "macros": {
+     "BB-own": [
+      63,
+      0
+     ],
+     "C1": [
+      100,
+      0
+     ],
+     "C2": [
+      44,
+      0
+     ],
+     "attach": [
+      14,
+      28
+     ],
+     "cash-3": [
+      2,
+      0
+     ],
+     "cash-on-arrival": [
+      4,
+      -4
+     ],
+     "flip-C3": [
+      14,
+      0
+     ],
+     "join-elsewhere": [
+      17,
+      0
+     ]
+    }
+   },
+   "attach2-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C2": 1,
+     "attach -> cashed by cash-3": 1,
+     "attach -> cashed by cash-on-arrival": 1
+    },
+    "debt": -9,
+    "debt_by_tenths": [
+     2,
+     3,
+     5,
+     5,
+     3,
+     3,
+     3,
+     3,
+     -7,
+     -9
+    ],
+    "macros": {
+     "BB-own": [
+      34,
+      0
+     ],
+     "C1": [
+      95,
+      -2
+     ],
+     "C2": [
+      23,
+      -2
+     ],
+     "C3": [
+      10,
+      -10
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      16,
+      0
+     ],
+     "join-elsewhere": [
+      5,
+      0
+     ]
+    }
+   },
+   "attach2-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C2": 1,
+     "attach -> cashed by cash-2": 1,
+     "attach -> cashed by cash-on-arrival": 1
+    },
+    "debt": -26,
+    "debt_by_tenths": [
+     1,
+     2,
+     2,
+     1,
+     0,
+     0,
+     0,
+     -5,
+     -6,
+     -26
+    ],
+    "macros": {
+     "BB-own": [
+      26,
+      0
+     ],
+     "C1": [
+      104,
+      0
+     ],
+     "C2": [
+      13,
+      -2
+     ],
+     "C3": [
+      28,
+      -28
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      22,
+      0
+     ],
+     "join-elsewhere": [
+      10,
+      0
+     ]
+    }
+   },
+   "attach3-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> broken by C2": 1,
+     "attach -> cashed by cash-2": 2,
+     "attach -> cashed by cash-on-arrival": 1
+    },
+    "debt": -13,
+    "debt_by_tenths": [
+     0,
+     1,
+     3,
+     3,
+     2,
+     5,
+     3,
+     0,
+     -1,
+     -13
+    ],
+    "macros": {
+     "BB-own": [
+      45,
+      0
+     ],
+     "C1": [
+      105,
+      0
+     ],
+     "C2": [
+      12,
+      0
+     ],
+     "C3": [
+      18,
+      -18
+     ],
+     "attach": [
+      4,
+      8
+     ],
+     "cash-2": [
+      2,
+      -2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      15,
+      0
+     ],
+     "join-elsewhere": [
+      9,
+      0
+     ]
+    }
+   },
+   "attach3-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -41,
+    "debt_by_tenths": [
+     2,
+     2,
+     -2,
+     -4,
+     -4,
+     -5,
+     -8,
+     -9,
+     -13,
+     -41
+    ],
+    "macros": {
+     "BB-own": [
+      24,
+      0
+     ],
+     "C1": [
+      110,
+      -2
+     ],
+     "C2": [
+      10,
+      0
+     ],
+     "C3": [
+      41,
+      -41
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      23,
+      0
+     ],
+     "join-elsewhere": [
+      13,
+      0
+     ]
+    }
+   },
+   "attach3-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -23,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     -1,
+     -6,
+     -9,
+     -23
+    ],
+    "macros": {
+     "BB-own": [
+      34,
+      0
+     ],
+     "C1": [
+      106,
+      -2
+     ],
+     "C2": [
+      13,
+      0
+     ],
+     "C3": [
+      22,
+      -22
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      27,
+      0
+     ],
+     "join-elsewhere": [
+      10,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -10,
+    "debt_by_tenths": [
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     -1,
+     -2,
+     -10
+    ],
+    "macros": {
+     "BB-own": [
+      3,
+      0
+     ],
+     "C1": [
+      27,
+      -4
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "C3": [
+      8,
+      -8
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      3,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -12,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -3,
+     -9,
+     -12
+    ],
+    "macros": {
+     "BB-own": [
+      3,
+      0
+     ],
+     "C1": [
+      28,
+      -2
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      10,
+      -10
+     ],
+     "flip-C3": [
+      3,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ]
+    }
+   },
+   "disc-grown-n80": {
+    "F0": 40,
+    "attach_fates": {},
+    "debt": -13,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -2,
+     -2,
+     -13
+    ],
+    "macros": {
+     "BB-own": [
+      7,
+      0
+     ],
+     "C1": [
+      40,
+      -4
+     ],
+     "C3": [
+      9,
+      -9
+     ],
+     "flip-C3": [
+      9,
+      0
+     ],
+     "join-elsewhere": [
+      3,
+      0
+     ]
+    }
+   },
+   "look-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C2": 1,
+     "attach -> cashed by cash-2": 1
+    },
+    "debt": -27,
+    "debt_by_tenths": [
+     1,
+     3,
+     3,
+     3,
+     0,
+     -2,
+     -6,
+     -6,
+     -11,
+     -27
+    ],
+    "macros": {
+     "BB-own": [
+      18,
+      0
+     ],
+     "C1": [
+      112,
+      0
+     ],
+     "C2": [
+      7,
+      -2
+     ],
+     "C3": [
+      28,
+      -28
+     ],
+     "attach": [
+      2,
+      4
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      24,
+      0
+     ],
+     "join-elsewhere": [
+      6,
+      0
+     ]
+    }
+   },
+   "look-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-on-arrival": 1
+    },
+    "debt": -40,
+    "debt_by_tenths": [
+     2,
+     2,
+     1,
+     0,
+     -1,
+     -3,
+     -6,
+     -16,
+     -21,
+     -40
+    ],
+    "macros": {
+     "BB-own": [
+      24,
+      0
+     ],
+     "C1": [
+      109,
+      -2
+     ],
+     "C2": [
+      10,
+      0
+     ],
+     "C3": [
+      39,
+      -39
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      26,
+      0
+     ],
+     "join-elsewhere": [
+      6,
+      0
+     ]
+    }
+   },
+   "look-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -29,
+    "debt_by_tenths": [
+     2,
+     2,
+     2,
+     -1,
+     -2,
+     -3,
+     -6,
+     -9,
+     -17,
+     -29
+    ],
+    "macros": {
+     "BB-own": [
+      25,
+      0
+     ],
+     "C1": [
+      107,
+      -4
+     ],
+     "C2": [
+      12,
+      0
+     ],
+     "C3": [
+      26,
+      -26
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      16,
+      0
+     ],
+     "join-elsewhere": [
+      5,
+      0
+     ]
+    }
+   },
+   "look-annealed-n40": {
+    "F0": 20,
+    "attach_fates": {
+     "attach -> cashed by C1": 1,
+     "attach -> cashed by cash-on-arrival": 1,
+     "attach -> paired-away by C2": 1
+    },
+    "debt": 0,
+    "debt_by_tenths": [
+     0,
+     2,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     1,
+     2,
+     0
+    ],
+    "macros": {
+     "BB-own": [
+      6,
+      0
+     ],
+     "C1": [
+      14,
+      -2
+     ],
+     "C2": [
+      5,
+      0
+     ],
+     "C3": [
+      3,
+      -3
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ]
+    }
+   },
+   "lookN-grown-n200": {
+    "F0": 94,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -31,
+    "debt_by_tenths": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     -4,
+     -6,
+     -10,
+     -16,
+     -31
+    ],
+    "macros": {
+     "BB-own": [
+      33,
+      0
+     ],
+     "C1": [
+      84,
+      -8
+     ],
+     "C2": [
+      10,
+      0
+     ],
+     "C3": [
+      25,
+      -25
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      9,
+      0
+     ],
+     "join-elsewhere": [
+      8,
+      0
+     ]
+    }
+   },
+   "port-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 1
+    },
+    "debt": -1,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1
+    ],
+    "macros": {
+     "BB-own": [
+      6,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      2,
+      -2
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      2,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ]
+    }
+   },
+   "port-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -2,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ],
+    "macros": {
+     "BB-own": [
+      8,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "C3": [
+      2,
+      -2
+     ],
+     "flip-C3": [
+      6,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "attach2": {
+   "attach-grown-n300-a": {
+    "F0": 150,
+    "attach_fates": {
+     "attach -> cashed by cash-on-arrival": 2,
+     "attach -> cashed by keep-cash": 1
+    },
+    "debt": -29,
+    "debt_by_tenths": [
+     2,
+     1,
+     1,
+     3,
+     3,
+     2,
+     -2,
+     -5,
+     -13,
+     -29
+    ],
+    "macros": {
+     "BB-own": [
+      39,
+      0
+     ],
+     "C1": [
+      118,
+      -2
+     ],
+     "C2": [
+      29,
+      0
+     ],
+     "C3": [
+      30,
+      -30
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "cash-on-arrival": [
+      2,
+      -2
+     ],
+     "flip-C3": [
+      26,
+      0
+     ],
+     "join-elsewhere": [
+      8,
+      0
+     ],
+     "keep-cash": [
+      1,
+      -1
+     ]
+    }
+   },
+   "attach-grown-n300-b": {
+    "F0": 150,
+    "attach_fates": {
+     "attach -> cashed by cash-on-arrival": 2,
+     "attach -> cashed by keep-cash": 1
+    },
+    "debt": -39,
+    "debt_by_tenths": [
+     2,
+     4,
+     4,
+     4,
+     3,
+     3,
+     2,
+     -1,
+     -3,
+     -39
+    ],
+    "macros": {
+     "BB-own": [
+      34,
+      0
+     ],
+     "C1": [
+      125,
+      0
+     ],
+     "C2": [
+      22,
+      0
+     ],
+     "C3": [
+      42,
+      -42
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "cash-on-arrival": [
+      2,
+      -2
+     ],
+     "flip-C3": [
+      24,
+      0
+     ],
+     "join-elsewhere": [
+      9,
+      0
+     ],
+     "keep-cash": [
+      1,
+      -1
+     ]
+    }
+   },
+   "attach2-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-3": 5,
+     "attach -> cashed by cash-on-arrival": 1,
+     "attach -> cashed by keep-cash": 4
+    },
+    "debt": 18,
+    "debt_by_tenths": [
+     2,
+     3,
+     5,
+     5,
+     7,
+     7,
+     7,
+     13,
+     14,
+     18
+    ],
+    "macros": {
+     "BB-own": [
+      44,
+      0
+     ],
+     "C1": [
+      77,
+      0
+     ],
+     "C2": [
+      33,
+      0
+     ],
+     "C3": [
+      1,
+      -1
+     ],
+     "attach": [
+      10,
+      20
+     ],
+     "cash-3": [
+      5,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      18,
+      0
+     ],
+     "join-elsewhere": [
+      7,
+      0
+     ],
+     "keep-cash": [
+      4,
+      0
+     ]
+    }
+   },
+   "attach2-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 1,
+     "attach -> cashed by cash-3": 3,
+     "attach -> cashed by cash-on-arrival": 4,
+     "attach -> cashed by keep-cash": 5
+    },
+    "debt": 20,
+    "debt_by_tenths": [
+     1,
+     4,
+     8,
+     11,
+     13,
+     16,
+     20,
+     20,
+     20,
+     20
+    ],
+    "macros": {
+     "BB-own": [
+      25,
+      0
+     ],
+     "C1": [
+      85,
+      0
+     ],
+     "C2": [
+      21,
+      0
+     ],
+     "C3": [
+      1,
+      -1
+     ],
+     "attach": [
+      13,
+      26
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "cash-3": [
+      4,
+      0
+     ],
+     "cash-on-arrival": [
+      4,
+      -4
+     ],
+     "flip-C3": [
+      18,
+      0
+     ],
+     "join-elsewhere": [
+      18,
+      0
+     ],
+     "keep-cash": [
+      5,
+      0
+     ]
+    }
+   },
+   "attach3-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 2,
+     "attach -> cashed by cash-on-arrival": 1,
+     "attach -> cashed by keep-cash": 1
+    },
+    "debt": -14,
+    "debt_by_tenths": [
+     0,
+     1,
+     3,
+     3,
+     2,
+     5,
+     3,
+     0,
+     -1,
+     -14
+    ],
+    "macros": {
+     "BB-own": [
+      45,
+      0
+     ],
+     "C1": [
+      105,
+      0
+     ],
+     "C2": [
+      11,
+      0
+     ],
+     "C3": [
+      18,
+      -18
+     ],
+     "attach": [
+      4,
+      8
+     ],
+     "cash-2": [
+      2,
+      -2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      15,
+      0
+     ],
+     "join-elsewhere": [
+      8,
+      0
+     ],
+     "keep-cash": [
+      1,
+      -1
+     ]
+    }
+   },
+   "attach3-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -41,
+    "debt_by_tenths": [
+     2,
+     2,
+     -2,
+     -4,
+     -4,
+     -5,
+     -8,
+     -9,
+     -13,
+     -41
+    ],
+    "macros": {
+     "BB-own": [
+      24,
+      0
+     ],
+     "C1": [
+      110,
+      -2
+     ],
+     "C2": [
+      10,
+      0
+     ],
+     "C3": [
+      41,
+      -41
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      23,
+      0
+     ],
+     "join-elsewhere": [
+      13,
+      0
+     ]
+    }
+   },
+   "attach3-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -23,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     -1,
+     -6,
+     -9,
+     -23
+    ],
+    "macros": {
+     "BB-own": [
+      34,
+      0
+     ],
+     "C1": [
+      106,
+      -2
+     ],
+     "C2": [
+      13,
+      0
+     ],
+     "C3": [
+      22,
+      -22
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      27,
+      0
+     ],
+     "join-elsewhere": [
+      10,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -10,
+    "debt_by_tenths": [
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     1,
+     -1,
+     -2,
+     -10
+    ],
+    "macros": {
+     "BB-own": [
+      3,
+      0
+     ],
+     "C1": [
+      27,
+      -4
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "C3": [
+      8,
+      -8
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      3,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -12,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -3,
+     -9,
+     -12
+    ],
+    "macros": {
+     "BB-own": [
+      3,
+      0
+     ],
+     "C1": [
+      28,
+      -2
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      10,
+      -10
+     ],
+     "flip-C3": [
+      3,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ]
+    }
+   },
+   "disc-grown-n80": {
+    "F0": 40,
+    "attach_fates": {},
+    "debt": -13,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -2,
+     -2,
+     -13
+    ],
+    "macros": {
+     "BB-own": [
+      7,
+      0
+     ],
+     "C1": [
+      40,
+      -4
+     ],
+     "C3": [
+      9,
+      -9
+     ],
+     "flip-C3": [
+      9,
+      0
+     ],
+     "join-elsewhere": [
+      3,
+      0
+     ]
+    }
+   },
+   "look-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 1,
+     "attach -> cashed by keep-cash": 1
+    },
+    "debt": -24,
+    "debt_by_tenths": [
+     1,
+     3,
+     3,
+     3,
+     3,
+     1,
+     -3,
+     -8,
+     -15,
+     -24
+    ],
+    "macros": {
+     "BB-own": [
+      22,
+      0
+     ],
+     "C1": [
+      110,
+      0
+     ],
+     "C2": [
+      8,
+      0
+     ],
+     "C3": [
+      27,
+      -27
+     ],
+     "attach": [
+      2,
+      4
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      19,
+      0
+     ],
+     "join-elsewhere": [
+      5,
+      0
+     ],
+     "keep-cash": [
+      1,
+      0
+     ]
+    }
+   },
+   "look-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-on-arrival": 1
+    },
+    "debt": -40,
+    "debt_by_tenths": [
+     2,
+     2,
+     1,
+     0,
+     -1,
+     -3,
+     -6,
+     -16,
+     -21,
+     -40
+    ],
+    "macros": {
+     "BB-own": [
+      24,
+      0
+     ],
+     "C1": [
+      109,
+      -2
+     ],
+     "C2": [
+      10,
+      0
+     ],
+     "C3": [
+      39,
+      -39
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      26,
+      0
+     ],
+     "join-elsewhere": [
+      6,
+      0
+     ]
+    }
+   },
+   "look-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -29,
+    "debt_by_tenths": [
+     2,
+     2,
+     2,
+     -1,
+     -2,
+     -3,
+     -6,
+     -9,
+     -17,
+     -29
+    ],
+    "macros": {
+     "BB-own": [
+      25,
+      0
+     ],
+     "C1": [
+      107,
+      -4
+     ],
+     "C2": [
+      12,
+      0
+     ],
+     "C3": [
+      26,
+      -26
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      16,
+      0
+     ],
+     "join-elsewhere": [
+      5,
+      0
+     ]
+    }
+   },
+   "look-annealed-n40": {
+    "F0": 20,
+    "attach_fates": {
+     "attach -> cashed by C1": 1,
+     "attach -> cashed by keep-cash": 1
+    },
+    "debt": -1,
+    "debt_by_tenths": [
+     0,
+     2,
+     1,
+     -1,
+     -1,
+     -1,
+     -1,
+     0,
+     0,
+     -1
+    ],
+    "macros": {
+     "BB-own": [
+      7,
+      0
+     ],
+     "C1": [
+      15,
+      -2
+     ],
+     "C2": [
+      4,
+      0
+     ],
+     "C3": [
+      2,
+      -2
+     ],
+     "attach": [
+      2,
+      4
+     ],
+     "flip-C3": [
+      1,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ],
+     "keep-cash": [
+      1,
+      -1
+     ]
+    }
+   },
+   "lookN-grown-n200": {
+    "F0": 94,
+    "attach_fates": {
+     "attach -> cashed by C1": 1
+    },
+    "debt": -31,
+    "debt_by_tenths": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     -4,
+     -6,
+     -10,
+     -16,
+     -31
+    ],
+    "macros": {
+     "BB-own": [
+      33,
+      0
+     ],
+     "C1": [
+      84,
+      -8
+     ],
+     "C2": [
+      10,
+      0
+     ],
+     "C3": [
+      25,
+      -25
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      9,
+      0
+     ],
+     "join-elsewhere": [
+      8,
+      0
+     ]
+    }
+   },
+   "port-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 1
+    },
+    "debt": -1,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1
+    ],
+    "macros": {
+     "BB-own": [
+      6,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      2,
+      -2
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      2,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ]
+    }
+   },
+   "port-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -2,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ],
+    "macros": {
+     "BB-own": [
+      8,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "C3": [
+      2,
+      -2
+     ],
+     "flip-C3": [
+      6,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "attach3": {
+   "attach-grown-n300-a": {
+    "F0": 150,
+    "attach_fates": {
+     "attach-K -> cashed by C1": 1
+    },
+    "debt": -54,
+    "debt_by_tenths": [
+     2,
+     0,
+     0,
+     -4,
+     -6,
+     -6,
+     -6,
+     -13,
+     -19,
+     -54
+    ],
+    "macros": {
+     "BB-own": [
+      41,
+      0
+     ],
+     "C1": [
+      133,
+      -4
+     ],
+     "C2": [
+      16,
+      -1
+     ],
+     "C3": [
+      51,
+      -51
+     ],
+     "attach-K": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      28,
+      0
+     ],
+     "join-elsewhere": [
+      7,
+      0
+     ]
+    }
+   },
+   "attach-grown-n300-b": {
+    "F0": 150,
+    "attach_fates": {
+     "attach-K -> cashed by cash-on-arrival": 1
+    },
+    "debt": -45,
+    "debt_by_tenths": [
+     2,
+     1,
+     0,
+     0,
+     -2,
+     -3,
+     -4,
+     -10,
+     -20,
+     -45
+    ],
+    "macros": {
+     "BB-own": [
+      24,
+      0
+     ],
+     "C1": [
+      130,
+      0
+     ],
+     "C2": [
+      18,
+      -1
+     ],
+     "C3": [
+      45,
+      -45
+     ],
+     "attach-K": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      19,
+      0
+     ],
+     "join-elsewhere": [
+      7,
+      0
+     ]
+    }
+   },
+   "attach2-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach-K -> cashed by cash-on-arrival": 1
+    },
+    "debt": -38,
+    "debt_by_tenths": [
+     2,
+     2,
+     2,
+     2,
+     0,
+     -2,
+     -4,
+     -7,
+     -19,
+     -38
+    ],
+    "macros": {
+     "BB-own": [
+      27,
+      0
+     ],
+     "C1": [
+      104,
+      -4
+     ],
+     "C2": [
+      15,
+      0
+     ],
+     "C3": [
+      35,
+      -35
+     ],
+     "attach-K": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      9,
+      0
+     ],
+     "join-elsewhere": [
+      11,
+      0
+     ]
+    }
+   },
+   "attach2-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach-K -> cashed by C1": 1
+    },
+    "debt": -45,
+    "debt_by_tenths": [
+     2,
+     2,
+     2,
+     0,
+     -1,
+     -5,
+     -6,
+     -11,
+     -19,
+     -45
+    ],
+    "macros": {
+     "BB-own": [
+      32,
+      0
+     ],
+     "C1": [
+      111,
+      -4
+     ],
+     "C2": [
+      8,
+      0
+     ],
+     "C3": [
+      43,
+      -43
+     ],
+     "attach-K": [
+      1,
+      2
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "flip-C3": [
+      20,
+      0
+     ],
+     "join-elsewhere": [
+      10,
+      0
+     ]
+    }
+   },
+   "attach3-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 2,
+     "attach -> cashed by cash-on-arrival": 1,
+     "attach-K -> cashed by cash-3": 1,
+     "attach-K -> cashed by keep-cash": 3
+    },
+    "debt": 11,
+    "debt_by_tenths": [
+     0,
+     1,
+     3,
+     3,
+     2,
+     5,
+     7,
+     11,
+     11,
+     11
+    ],
+    "macros": {
+     "BB-own": [
+      47,
+      0
+     ],
+     "C1": [
+      96,
+      0
+     ],
+     "C2": [
+      17,
+      0
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "attach-K": [
+      4,
+      8
+     ],
+     "cash-2": [
+      2,
+      -2
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      17,
+      0
+     ],
+     "join-elsewhere": [
+      11,
+      0
+     ],
+     "keep-cash": [
+      3,
+      0
+     ]
+    }
+   },
+   "attach3-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 1,
+     "attach-K -> broken by keep-cash": 1,
+     "attach-K -> cashed by cash-2": 2,
+     "attach-K -> cashed by cash-3": 1,
+     "attach-K -> cashed by cash-on-arrival": 1,
+     "attach-K -> cashed by keep-cash": 2
+    },
+    "debt": 11,
+    "debt_by_tenths": [
+     4,
+     9,
+     12,
+     12,
+     12,
+     12,
+     11,
+     11,
+     11,
+     11
+    ],
+    "macros": {
+     "BB-own": [
+      33,
+      0
+     ],
+     "C1": [
+      101,
+      0
+     ],
+     "C2": [
+      11,
+      0
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "attach-K": [
+      7,
+      14
+     ],
+     "cash-2": [
+      3,
+      -3
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      24,
+      0
+     ],
+     "join-elsewhere": [
+      11,
+      0
+     ],
+     "keep-cash": [
+      3,
+      -1
+     ]
+    }
+   },
+   "attach3-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-2": 2,
+     "attach -> cashed by keep-cash": 1,
+     "attach-K -> cashed by cash-2": 3,
+     "attach-K -> cashed by cash-3": 3,
+     "attach-K -> cashed by keep-cash": 2
+    },
+    "debt": 17,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     4,
+     6,
+     6,
+     9,
+     11,
+     11,
+     17
+    ],
+    "macros": {
+     "BB-own": [
+      56,
+      0
+     ],
+     "C1": [
+      86,
+      0
+     ],
+     "C2": [
+      23,
+      0
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "attach-K": [
+      8,
+      16
+     ],
+     "cash-2": [
+      5,
+      -5
+     ],
+     "cash-3": [
+      3,
+      0
+     ],
+     "flip-C3": [
+      12,
+      0
+     ],
+     "join-elsewhere": [
+      14,
+      0
+     ],
+     "keep-cash": [
+      3,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {
+     "attach-K -> cashed by cash-on-arrival": 1
+    },
+    "debt": -7,
+    "debt_by_tenths": [
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     -1,
+     -1,
+     -1,
+     -7
+    ],
+    "macros": {
+     "BB-own": [
+      4,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      8,
+      -8
+     ],
+     "attach-K": [
+      1,
+      2
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      3,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -12,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -3,
+     -9,
+     -12
+    ],
+    "macros": {
+     "BB-own": [
+      3,
+      0
+     ],
+     "C1": [
+      28,
+      -2
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      10,
+      -10
+     ],
+     "flip-C3": [
+      3,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ]
+    }
+   },
+   "disc-grown-n80": {
+    "F0": 40,
+    "attach_fates": {},
+    "debt": -13,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -2,
+     -2,
+     -13
+    ],
+    "macros": {
+     "BB-own": [
+      7,
+      0
+     ],
+     "C1": [
+      40,
+      -4
+     ],
+     "C3": [
+      9,
+      -9
+     ],
+     "flip-C3": [
+      9,
+      0
+     ],
+     "join-elsewhere": [
+      3,
+      0
+     ]
+    }
+   },
+   "look-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-3": 1,
+     "attach -> cashed by cash-on-arrival": 1,
+     "attach-K -> cashed by cash-3": 2
+    },
+    "debt": 7,
+    "debt_by_tenths": [
+     2,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ],
+    "macros": {
+     "BB-own": [
+      35,
+      0
+     ],
+     "C1": [
+      107,
+      0
+     ],
+     "C2": [
+      9,
+      0
+     ],
+     "attach": [
+      2,
+      4
+     ],
+     "attach-K": [
+      2,
+      4
+     ],
+     "cash-3": [
+      3,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      28,
+      0
+     ],
+     "join-elsewhere": [
+      10,
+      0
+     ]
+    }
+   },
+   "look-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach-K -> cashed by C1": 1
+    },
+    "debt": -28,
+    "debt_by_tenths": [
+     2,
+     2,
+     2,
+     2,
+     -1,
+     -2,
+     -2,
+     -10,
+     -15,
+     -28
+    ],
+    "macros": {
+     "BB-own": [
+      17,
+      0
+     ],
+     "C1": [
+      107,
+      -2
+     ],
+     "C2": [
+      13,
+      0
+     ],
+     "C3": [
+      28,
+      -28
+     ],
+     "attach-K": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      25,
+      0
+     ],
+     "join-elsewhere": [
+      3,
+      0
+     ]
+    }
+   },
+   "look-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach-K -> cashed by cash-2": 1,
+     "attach-K -> cashed by keep-cash": 2
+    },
+    "debt": 5,
+    "debt_by_tenths": [
+     2,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "macros": {
+     "BB-own": [
+      22,
+      0
+     ],
+     "C1": [
+      94,
+      0
+     ],
+     "C2": [
+      23,
+      0
+     ],
+     "attach-K": [
+      3,
+      6
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      14,
+      0
+     ],
+     "join-elsewhere": [
+      12,
+      0
+     ],
+     "keep-cash": [
+      2,
+      0
+     ]
+    }
+   },
+   "look-annealed-n40": {
+    "F0": 20,
+    "attach_fates": {
+     "attach-K -> cashed by cash-3": 1,
+     "attach-K -> cashed by keep-cash": 2
+    },
+    "debt": 6,
+    "debt_by_tenths": [
+     0,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4,
+     4,
+     6,
+     6
+    ],
+    "macros": {
+     "BB-own": [
+      1,
+      0
+     ],
+     "C1": [
+      14,
+      0
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "attach-K": [
+      3,
+      6
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "flip-C3": [
+      1,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ],
+     "keep-cash": [
+      2,
+      0
+     ]
+    }
+   },
+   "lookN-grown-n200": {
+    "F0": 94,
+    "attach_fates": {
+     "attach -> cashed by C1": 2,
+     "attach -> cashed by cash-2": 1,
+     "attach-K -> cashed by C1": 1,
+     "attach-K -> cashed by cash-2": 1
+    },
+    "debt": -27,
+    "debt_by_tenths": [
+     0,
+     1,
+     0,
+     -1,
+     -2,
+     -4,
+     -6,
+     -14,
+     -17,
+     -27
+    ],
+    "macros": {
+     "BB-own": [
+      23,
+      0
+     ],
+     "C1": [
+      70,
+      -6
+     ],
+     "C2": [
+      17,
+      0
+     ],
+     "C3": [
+      24,
+      -24
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "attach-K": [
+      2,
+      4
+     ],
+     "cash-2": [
+      2,
+      -2
+     ],
+     "cash-on-arrival": [
+      4,
+      -4
+     ],
+     "flip-C3": [
+      18,
+      0
+     ],
+     "join-elsewhere": [
+      5,
+      0
+     ],
+     "keep-cash": [
+      1,
+      -1
+     ]
+    }
+   },
+   "port-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {
+     "attach-K -> cashed by keep-cash": 1
+    },
+    "debt": -8,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     1,
+     1,
+     -1,
+     -8
+    ],
+    "macros": {
+     "BB-own": [
+      5,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      10,
+      -10
+     ],
+     "attach-K": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      4,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ],
+     "keep-cash": [
+      1,
+      0
+     ]
+    }
+   },
+   "port-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -2,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ],
+    "macros": {
+     "BB-own": [
+      8,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "C3": [
+      2,
+      -2
+     ],
+     "flip-C3": [
+      6,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ]
+    }
+   }
+  },
+  "look": {
+   "attach-grown-n300-a": {
+    "F0": 150,
+    "attach_fates": {},
+    "debt": -46,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -3,
+     -10,
+     -18,
+     -46
+    ],
+    "macros": {
+     "BB-own": [
+      31,
+      0
+     ],
+     "C1": [
+      137,
+      -2
+     ],
+     "C2": [
+      12,
+      0
+     ],
+     "C3": [
+      44,
+      -44
+     ],
+     "flip-C3": [
+      24,
+      0
+     ],
+     "join-elsewhere": [
+      14,
+      0
+     ],
+     "look-3": [
+      1,
+      0
+     ]
+    }
+   },
+   "attach-grown-n300-b": {
+    "F0": 150,
+    "attach_fates": {},
+    "debt": -59,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -3,
+     -4,
+     -11,
+     -24,
+     -59
+    ],
+    "macros": {
+     "BB-own": [
+      31,
+      0
+     ],
+     "C1": [
+      130,
+      0
+     ],
+     "C2": [
+      17,
+      -1
+     ],
+     "C3": [
+      58,
+      -58
+     ],
+     "flip-C3": [
+      22,
+      0
+     ],
+     "join-elsewhere": [
+      14,
+      0
+     ],
+     "look-4": [
+      1,
+      0
+     ]
+    }
+   },
+   "attach2-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {},
+    "debt": -46,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     -2,
+     -3,
+     -4,
+     -5,
+     -8,
+     -21,
+     -46
+    ],
+    "macros": {
+     "BB-own": [
+      15,
+      0
+     ],
+     "C1": [
+      105,
+      0
+     ],
+     "C2": [
+      12,
+      -1
+     ],
+     "C3": [
+      45,
+      -45
+     ],
+     "flip-C3": [
+      20,
+      0
+     ],
+     "join-elsewhere": [
+      6,
+      0
+     ],
+     "look-4": [
+      1,
+      0
+     ]
+    }
+   },
+   "attach2-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {},
+    "debt": -32,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -5,
+     -10,
+     -17,
+     -32
+    ],
+    "macros": {
+     "BB-own": [
+      18,
+      0
+     ],
+     "C1": [
+      107,
+      -2
+     ],
+     "C2": [
+      8,
+      0
+     ],
+     "C3": [
+      30,
+      -30
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "flip-C3": [
+      18,
+      0
+     ],
+     "join-elsewhere": [
+      10,
+      0
+     ],
+     "look-3": [
+      2,
+      0
+     ],
+     "look-4": [
+      1,
+      0
+     ]
+    }
+   },
+   "attach3-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {},
+    "debt": -42,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     -1,
+     -4,
+     -5,
+     -10,
+     -20,
+     -23,
+     -42
+    ],
+    "macros": {
+     "BB-own": [
+      25,
+      0
+     ],
+     "C1": [
+      114,
+      0
+     ],
+     "C2": [
+      4,
+      0
+     ],
+     "C3": [
+      41,
+      -41
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      21,
+      0
+     ],
+     "join-elsewhere": [
+      5,
+      0
+     ],
+     "look-3": [
+      1,
+      0
+     ]
+    }
+   },
+   "attach3-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {},
+    "debt": -34,
+    "debt_by_tenths": [
+     0,
+     -1,
+     -1,
+     -2,
+     -2,
+     -4,
+     -6,
+     -9,
+     -20,
+     -34
+    ],
+    "macros": {
+     "BB-own": [
+      25,
+      0
+     ],
+     "C1": [
+      107,
+      -2
+     ],
+     "C2": [
+      12,
+      0
+     ],
+     "C3": [
+      32,
+      -32
+     ],
+     "flip-C3": [
+      21,
+      0
+     ],
+     "join-elsewhere": [
+      6,
+      0
+     ],
+     "look-3": [
+      1,
+      0
+     ]
+    }
+   },
+   "attach3-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by keep-cash": 1
+    },
+    "debt": -18,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     0,
+     -7,
+     -18
+    ],
+    "macros": {
+     "BB-own": [
+      47,
+      0
+     ],
+     "C1": [
+      100,
+      0
+     ],
+     "C2": [
+      17,
+      0
+     ],
+     "C3": [
+      20,
+      -20
+     ],
+     "attach": [
+      1,
+      2
+     ],
+     "flip-C3": [
+      18,
+      0
+     ],
+     "join-elsewhere": [
+      13,
+      0
+     ],
+     "keep-cash": [
+      1,
+      0
+     ],
+     "look-3": [
+      2,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -7,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -1,
+     -7
+    ],
+    "macros": {
+     "BB-own": [
+      1,
+      0
+     ],
+     "C1": [
+      25,
+      -2
+     ],
+     "C2": [
+      4,
+      0
+     ],
+     "C3": [
+      5,
+      -5
+     ],
+     "flip-C3": [
+      5,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ],
+     "look-3": [
+      1,
+      0
+     ]
+    }
+   },
+   "beam-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -12,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -3,
+     -9,
+     -12
+    ],
+    "macros": {
+     "BB-own": [
+      3,
+      0
+     ],
+     "C1": [
+      28,
+      -2
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      10,
+      -10
+     ],
+     "flip-C3": [
+      3,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ]
+    }
+   },
+   "disc-grown-n80": {
+    "F0": 40,
+    "attach_fates": {},
+    "debt": -13,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -1,
+     -2,
+     -2,
+     -13
+    ],
+    "macros": {
+     "BB-own": [
+      7,
+      0
+     ],
+     "C1": [
+      40,
+      -4
+     ],
+     "C3": [
+      9,
+      -9
+     ],
+     "flip-C3": [
+      9,
+      0
+     ],
+     "join-elsewhere": [
+      3,
+      0
+     ]
+    }
+   },
+   "look-1-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by cash-3": 1,
+     "attach -> cashed by cash-on-arrival": 1,
+     "attach-K -> cashed by cash-3": 2
+    },
+    "debt": 7,
+    "debt_by_tenths": [
+     2,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7,
+     7
+    ],
+    "macros": {
+     "BB-own": [
+      35,
+      0
+     ],
+     "C1": [
+      107,
+      0
+     ],
+     "C2": [
+      9,
+      0
+     ],
+     "attach": [
+      2,
+      4
+     ],
+     "attach-K": [
+      2,
+      4
+     ],
+     "cash-3": [
+      3,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      28,
+      0
+     ],
+     "join-elsewhere": [
+      10,
+      0
+     ]
+    }
+   },
+   "look-2-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach -> cashed by keep-cash": 2,
+     "attach-K -> cashed by cash-3": 1,
+     "attach-K -> cashed by cash-on-arrival": 1
+    },
+    "debt": 6,
+    "debt_by_tenths": [
+     0,
+     0,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     6
+    ],
+    "macros": {
+     "BB-own": [
+      55,
+      0
+     ],
+     "C1": [
+      92,
+      0
+     ],
+     "C2": [
+      21,
+      0
+     ],
+     "attach": [
+      2,
+      4
+     ],
+     "attach-K": [
+      2,
+      4
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "cash-on-arrival": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      19,
+      0
+     ],
+     "join-elsewhere": [
+      12,
+      0
+     ],
+     "keep-cash": [
+      3,
+      -1
+     ],
+     "look-3": [
+      2,
+      0
+     ]
+    }
+   },
+   "look-3-grown-n240": {
+    "F0": 120,
+    "attach_fates": {
+     "attach-K -> cashed by cash-2": 1,
+     "attach-K -> cashed by keep-cash": 2
+    },
+    "debt": 5,
+    "debt_by_tenths": [
+     2,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "macros": {
+     "BB-own": [
+      22,
+      0
+     ],
+     "C1": [
+      94,
+      0
+     ],
+     "C2": [
+      23,
+      0
+     ],
+     "attach-K": [
+      3,
+      6
+     ],
+     "cash-2": [
+      1,
+      -1
+     ],
+     "flip-C3": [
+      14,
+      0
+     ],
+     "join-elsewhere": [
+      12,
+      0
+     ],
+     "keep-cash": [
+      2,
+      0
+     ]
+    }
+   },
+   "look-annealed-n40": {
+    "F0": 20,
+    "attach_fates": {
+     "attach-K -> cashed by cash-3": 1,
+     "attach-K -> cashed by keep-cash": 2
+    },
+    "debt": 6,
+    "debt_by_tenths": [
+     0,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4,
+     4,
+     6,
+     6
+    ],
+    "macros": {
+     "BB-own": [
+      1,
+      0
+     ],
+     "C1": [
+      14,
+      0
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "attach-K": [
+      3,
+      6
+     ],
+     "cash-3": [
+      1,
+      0
+     ],
+     "flip-C3": [
+      1,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ],
+     "keep-cash": [
+      2,
+      0
+     ]
+    }
+   },
+   "lookN-grown-n200": {
+    "F0": 94,
+    "attach_fates": {
+     "attach -> cashed by C1": 2,
+     "attach -> cashed by cash-2": 1,
+     "attach-K -> cashed by C1": 1,
+     "attach-K -> cashed by cash-2": 1
+    },
+    "debt": -27,
+    "debt_by_tenths": [
+     0,
+     1,
+     0,
+     -1,
+     -2,
+     -4,
+     -6,
+     -14,
+     -17,
+     -27
+    ],
+    "macros": {
+     "BB-own": [
+      23,
+      0
+     ],
+     "C1": [
+      70,
+      -6
+     ],
+     "C2": [
+      17,
+      0
+     ],
+     "C3": [
+      24,
+      -24
+     ],
+     "attach": [
+      3,
+      6
+     ],
+     "attach-K": [
+      2,
+      4
+     ],
+     "cash-2": [
+      2,
+      -2
+     ],
+     "cash-on-arrival": [
+      4,
+      -4
+     ],
+     "flip-C3": [
+      18,
+      0
+     ],
+     "join-elsewhere": [
+      5,
+      0
+     ],
+     "keep-cash": [
+      1,
+      -1
+     ]
+    }
+   },
+   "port-grown-n60-a": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -6,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1,
+     -6
+    ],
+    "macros": {
+     "BB-own": [
+      7,
+      0
+     ],
+     "C1": [
+      27,
+      -2
+     ],
+     "C2": [
+      2,
+      0
+     ],
+     "C3": [
+      4,
+      -4
+     ],
+     "flip-C3": [
+      4,
+      0
+     ],
+     "join-elsewhere": [
+      2,
+      0
+     ],
+     "look-3": [
+      1,
+      0
+     ]
+    }
+   },
+   "port-grown-n60-b": {
+    "F0": 30,
+    "attach_fates": {},
+    "debt": -2,
+    "debt_by_tenths": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     -2
+    ],
+    "macros": {
+     "BB-own": [
+      8,
+      0
+     ],
+     "C1": [
+      27,
+      0
+     ],
+     "C2": [
+      3,
+      0
+     ],
+     "C3": [
+      2,
+      -2
+     ],
+     "flip-C3": [
+      6,
+      0
+     ],
+     "join-elsewhere": [
+      1,
+      0
+     ]
+    }
+   }
+  }
+ },
+ "positive_debt_macros": {
+  "by_player": {
+   "attach": {
+    "attach +2": 71
+   },
+   "attach2": {
+    "attach +2": 64
+   },
+   "attach3": {
+    "attach +2": 25,
+    "attach-K +2": 43
+   },
+   "look": {
+    "attach +2": 14,
+    "attach-K +2": 16
+   }
+  },
+  "stacks": 217
+ },
+ "short_continuations": {
+  "horizon": 4,
+  "max_units": 40,
+  "positions_by_shortest_non_losing_length": {
+   "3": 16,
+   "4": 1,
+   "none": 2
+  }
+ }
+}

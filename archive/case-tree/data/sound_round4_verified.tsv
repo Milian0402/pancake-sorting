@@ -1,0 +1,131 @@
+id	candidate_status	verified_status	slack	min_delta_ends	relevant_gaps	reason
+r4c0	unresolved	unresolved				unresolved
+r4c1	unresolved	unresolved				unresolved
+r4c2	unresolved	unresolved				unresolved
+r4c3	unresolved	unresolved				unresolved
+r4c4	unresolved	unresolved				unresolved
+r4c5	unresolved	unresolved				unresolved
+r4c6	unresolved	unresolved				unresolved
+r4c7	unresolved	unresolved				unresolved
+r4c8	unresolved	unresolved				unresolved
+r4c9	unresolved	unresolved				unresolved
+r4c10	unresolved	unresolved				unresolved
+r4c11	unresolved	unresolved				unresolved
+r4c12	pass	pass	2	0	2
+r4c13	pass	pass	0	-1	3
+r4c14	unresolved	unresolved				unresolved
+r4c15	unresolved	unresolved				unresolved
+r4c16	unresolved	unresolved				unresolved
+r4c17	unresolved	unresolved				unresolved
+r4c18	unresolved	unresolved				unresolved
+r4c19	unresolved	unresolved				unresolved
+r4c20	unresolved	unresolved				unresolved
+r4c21	unresolved	unresolved				unresolved
+r4c22	unresolved	unresolved				unresolved
+r4c23	unresolved	unresolved				unresolved
+r4c24	pass	pass	2	0	3
+r4c25	pass	pass	2	0	2
+r4c26	unresolved	unresolved				unresolved
+r4c27	unresolved	unresolved				unresolved
+r4c28	unresolved	unresolved				unresolved
+r4c29	unresolved	unresolved				unresolved
+r4c30	unresolved	unresolved				unresolved
+r4c31	unresolved	unresolved				unresolved
+r4c32	unresolved	unresolved				unresolved
+r4c33	unresolved	unresolved				unresolved
+r4c34	unresolved	unresolved				unresolved
+r4c35	unresolved	unresolved				unresolved
+r4c36	pass	pass	9	0	5
+r4c37	pass	pass	7	-1	5
+r4c38	pass	pass	1	0	5
+r4c39	pass	pass	7	-1	5
+r4c40	pass	pass	1	0	5
+r4c41	pass	pass	7	-1	5
+r4c42	pass	unresolved	-1	-1	5	negative worst-case gap slack
+r4c43	pass	pass	7	-1	5
+r4c44	unresolved	unresolved				unresolved
+r4c45	unresolved	unresolved				unresolved
+r4c46	pass	pass	2	0	2
+r4c47	unresolved	unresolved				unresolved
+r4c48	unresolved	unresolved				unresolved
+r4c49	unresolved	unresolved				unresolved
+r4c50	unresolved	unresolved				unresolved
+r4c51	unresolved	unresolved				unresolved
+r4c52	unresolved	unresolved				unresolved
+r4c53	unresolved	unresolved				unresolved
+r4c54	unresolved	unresolved				unresolved
+r4c55	unresolved	unresolved				unresolved
+r4c56	unresolved	unresolved				unresolved
+r4c57	pass	pass	2	0	2
+r4c58	pass	pass	2	0	2
+r4c59	pass	pass	7	-1	5
+r4c60	pass	pass	7	-1	5
+r4c61	pass	pass	7	0	2
+r4c62	pass	pass	2	-1	4
+r4c63	pass	unresolved	-1	-1	5	negative worst-case gap slack
+r4c64	pass	pass	7	-1	5
+r4c65	pass	pass	2	0	2
+r4c66	pass	pass	2	0	2
+r4c67	pass	pass	2	0	2
+r4c68	pass	pass	10	0	2
+r4c69	pass	pass	7	0	2
+r4c70	pass	pass	4	0	3
+r4c71	pass	pass	7	0	2
+r4c72	pass	pass	7	0	2
+r4c73	unresolved	unresolved				unresolved
+r4c74	unresolved	unresolved				unresolved
+r4c75	unresolved	unresolved				unresolved
+r4c76	unresolved	unresolved				unresolved
+r4c77	unresolved	unresolved				unresolved
+r4c78	unresolved	unresolved				unresolved
+r4c79	pass	pass	2	0	2
+r4c80	unresolved	unresolved				unresolved
+r4c81	unresolved	unresolved				unresolved
+r4c82	unresolved	unresolved				unresolved
+r4c83	unresolved	unresolved				unresolved
+r4c84	unresolved	unresolved				unresolved
+r4c85	unresolved	unresolved				unresolved
+r4c86	unresolved	unresolved				unresolved
+r4c87	unresolved	unresolved				unresolved
+r4c88	pass	pass	2	0	2
+r4c89	pass	pass	0	-1	3
+r4c90	pass	pass	4	0	2
+r4c91	pass	pass	5	-1	2
+r4c92	pass	pass	2	0	2
+r4c93	pass	pass	2	0	2
+r4c94	pass	pass	7	-1	5
+r4c95	pass	pass	7	-1	5
+r4c96	pass	unresolved	-1	-1	5	negative worst-case gap slack
+r4c97	pass	unresolved	-1	-1	5	negative worst-case gap slack
+r4c98	pass	pass	2	0	3
+r4c99	pass	pass	2	0	2
+r4c100	pass	pass	4	0	4
+r4c101	pass	pass	7	0	2
+r4c102	pass	pass	2	0	2
+r4c103	pass	pass	10	0	2
+r4c104	pass	pass	2	0	2
+r4c105	pass	pass	2	0	2
+r4c106	pass	pass	4	0	2
+r4c107	pass	pass	7	0	3
+r4c108	pass	pass	2	0	2
+r4c109	pass	pass	4	0	2
+r4c110	pass	pass	4	0	3
+r4c111	pass	pass	4	0	3
+r4c112	pass	pass	2	0	2
+r4c113	pass	pass	4	0	2
+r4c114	pass	pass	4	0	2
+r4c115	pass	pass	7	0	2
+r4c116	pass	pass	2	0	2
+r4c117	pass	pass	2	0	2
+r4c118	pass	pass	2	0	2
+r4c119	pass	pass	10	0	2
+r4c120	pass	pass	22	2	0
+r4c121	pass	pass	22	2	0
+r4c122	pass	pass	14	2	0
+r4c123	pass	pass	33	1	0
+r4c124	pass	pass	17	1	0
+r4c125	pass	pass	1	2	0
+r4c126	pass	pass	5	0	0
+r4c127	pass	pass	9	2	0
+r4c128	pass	pass	1	2	0
+r4c129	pass	pass	5	0	0

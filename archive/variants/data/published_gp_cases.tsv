@@ -1,0 +1,12 @@
+name	kind	delta_s	delta_b	flips	slack_18_24_11	slack_13_18_8	description
+case_1	base	-2	1	1	1	0	two singletons become one block
+case_2	base	-1	0	1	7	5	a singleton joins a block
+case_3	base	-1	-1	4	-2	-1	difficult singleton and two-block configuration
+case_4	base	-1	0	1	7	5	a block joins a singleton
+case_5	base	0	-1	1	13	10	two blocks join in one flip
+case_6	base	0	-1	2	2	2	two blocks join in two flips
+case_7	base	0	-1	2	2	2	two blocks join in two flips
+case_8	base	-1	-1	4	-2	-1	difficult mixed three-object configuration
+case_9	base	-1	-1	4	-2	-1	reflection of the difficult mixed configuration
+compound_3_3	compound	-2	-2	7	7	6	published seven-flip replacement for two case-3 steps
+compound_8_8	compound	-1	-1	3	9	7	published three-flip replacement for two case-8 steps

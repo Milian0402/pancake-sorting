@@ -1,0 +1,1 @@
+Retired: the previous 131-case claim depended on an incomplete transposition search and resource-limit-as-proof behavior. No case in this historical set is proved unswappable by that run. Use src/one_shot_record_assault.py and require an exact `holds` verdict instead.

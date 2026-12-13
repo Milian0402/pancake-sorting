@@ -1,0 +1,50 @@
+name: Reproduce tables and earlier proofs
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tables:
+    name: Research examples and benchmark calculations
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute the exhibits and every matching histogram
+        run: make verify-results verify-pairs
+      - name: Replay all pattern words and exhaust lower budgets through 30
+        run: |
+          make .build/patterns
+          .build/patterns --small < data/patterns.csv
+      - name: Match every historical key to the original experiment
+        run: python3 proof85/history/extract.py .
+
+  earlier:
+    name: The 21/13 certificate and historical Lean modules
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned Lean
+        run: |
+          curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean-toolchain)"
+      - run: make verify-archive-lean
+      - run: LEAN_NUM_THREADS=2 make verify-21

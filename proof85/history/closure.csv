@@ -1,0 +1,3219 @@
+index,old_status,old_obstruction,alternative_status,links,words,old_margin,min_new_margin
+0,open,top singleton,old word,5,1,-1,1
+1,open,top singleton,old word,5,1,-1,1
+2,verified,,old word,7,1,-1,1
+3,open,,old word,7,1,-1,1
+4,open,,old word,7,1,-1,1
+5,open,,old word,7,1,-1,1
+6,open,top singleton,old word,5,1,-1,1
+7,open,,old word,7,1,-1,1
+8,open,top singleton,old word,5,1,-1,1
+9,verified,,old word,9,1,-1,1
+10,verified,,old word,9,1,-1,1
+11,open,,old word,8,1,-1,1
+12,open,top singleton,old word,5,1,-1,1
+13,open,,old word,7,1,-1,1
+14,open,,open,9,1,-1,0
+15,open,,old word,8,1,-1,1
+16,verified,,old word,8,1,-1,1
+17,open,,old word,9,1,-1,1
+18,open,,old word,9,1,-1,1
+19,open,,old word,8,1,-1,1
+20,open,,old word,8,1,-1,1
+21,open,,old word,8,1,-1,1
+22,verified,,old word,8,1,-1,1
+23,open,top singleton,old word,5,1,-1,1
+24,open,top singleton,old word,5,1,-1,1
+25,open,,replacement,9,1,-1,0
+26,open,,replacement,9,1,-1,0
+27,open,,old word,9,1,-1,1
+28,open,,old word,9,1,-1,1
+29,open,,old word,7,1,-1,1
+30,verified,,old word,7,1,-1,1
+31,open,,old word,8,1,-1,1
+32,open,,old word,8,1,-1,1
+33,open,,old word,9,1,-1,1
+34,open,,old word,9,1,-1,1
+35,verified,,old word,7,1,-1,1
+36,open,top singleton,old word,5,1,-1,1
+37,open,top singleton,old word,5,1,-1,1
+38,open,,old word,7,1,-1,1
+39,open,,old word,7,1,-1,1
+40,verified,,old word,7,1,-1,1
+41,open,top singleton,old word,5,1,-1,1
+42,open,,open,9,1,-1,0
+43,verified,,replacement,9,1,-1,0
+44,verified,,replacement,9,1,-1,0
+45,open,,open,9,1,-1,0
+46,open,,old word,8,1,-1,1
+47,open,,open,9,1,-1,0
+48,open,,open,9,1,-1,0
+49,open,,open,9,1,-1,0
+50,open,,old word,7,1,-1,1
+51,open,,open,9,1,-1,0
+52,open,,open,9,1,-1,0
+53,verified,,open,9,1,-1,0
+54,verified,,open,9,1,-1,0
+55,verified,,old word,8,1,-1,1
+56,verified,,old word,6,1,-1,1
+57,open,,old word,6,1,-1,1
+58,open,top singleton,old word,5,1,-1,1
+59,verified,,old word,6,1,-1,1
+60,open,top singleton,old word,5,1,-1,1
+61,open,,open,9,1,-1,0
+62,open,,open,9,1,-1,0
+63,open,,open,9,1,-1,0
+64,open,,old word,9,1,-1,1
+65,open,,open,9,1,-1,0
+66,open,,open,9,1,-1,0
+67,open,,old word,7,1,-1,1
+68,open,,old word,9,1,-1,1
+69,open,,open,10,1,-1,0
+70,open,,replacement,9,1,-1,0
+71,open,,old word,9,1,-1,1
+72,open,,open,9,1,-1,0
+73,open,,open,9,1,-1,0
+74,open,,open,9,1,-1,0
+75,open,,open,9,1,-1,0
+76,open,,open,9,1,-1,0
+77,open,,old word,11,1,-1,1
+78,open,,old word,9,1,-1,1
+79,open,top singleton,old word,5,1,-1,1
+80,open,,old word,8,1,-1,1
+81,verified,,old word,8,1,-1,1
+82,verified,,old word,9,1,-1,1
+83,open,,replacement,10,1,-1,0
+84,open,,replacement,11,1,-1,0
+85,open,,old word,7,1,-1,1
+86,open,,open,9,1,-1,0
+87,open,,open,9,1,-1,0
+88,verified,,replacement,9,1,-1,0
+89,verified,,old word,6,1,-1,1
+90,open,top singleton,old word,5,1,-1,1
+91,open,top singleton,old word,5,1,-1,1
+92,open,top singleton,old word,5,1,-1,1
+93,open,,old word,8,1,-1,1
+94,open,,old word,8,1,-1,1
+95,open,,old word,8,1,-1,1
+96,open,,old word,8,1,-1,1
+97,verified,,old word,9,1,-1,1
+98,open,,open,9,1,-1,0
+99,open,,open,9,1,-1,0
+100,open,,open,9,1,-1,0
+101,open,,open,9,1,-1,0
+102,open,,open,9,1,-1,0
+103,open,,open,9,1,-1,0
+104,open,,open,9,1,-1,0
+105,open,,open,9,1,-1,0
+106,open,,open,9,1,-1,0
+107,open,,open,9,1,-1,0
+108,open,,open,9,1,-1,0
+109,open,,open,9,1,-1,0
+110,open,,open,9,1,-1,0
+111,open,,open,9,1,-1,0
+112,open,,open,9,1,-1,0
+113,open,,open,9,1,-1,0
+114,verified,,open,9,1,-1,0
+115,open,,open,9,1,-1,0
+116,open,,open,9,1,-1,0
+117,open,,old word,6,1,-1,1
+118,open,top singleton,old word,5,1,-1,1
+119,open,top singleton,old word,5,1,-1,1
+120,open,,old word,6,1,-1,1
+121,open,,old word,6,1,-1,1
+122,open,top singleton,old word,5,1,-1,1
+123,open,,old word,6,1,-1,1
+124,open,,old word,8,1,-1,1
+125,verified,,open,9,1,-1,0
+126,open,,open,9,1,-1,0
+127,verified,,open,9,1,-1,0
+128,open,,open,9,1,-1,0
+129,verified,,open,9,1,-1,0
+130,open,,open,9,1,-1,0
+131,open,,open,9,1,-1,0
+132,open,,open,9,1,-1,0
+133,open,,open,9,1,-1,0
+134,verified,,open,9,1,-1,0
+135,open,,open,10,1,-1,0
+136,open,,open,10,1,-1,0
+137,open,,open,10,1,-1,0
+138,verified,,open,9,1,-1,0
+139,open,,open,9,1,-1,0
+140,open,,open,10,1,-1,0
+141,open,,open,9,1,-1,0
+142,open,,open,9,1,-1,0
+143,open,,open,9,1,-1,0
+144,open,,open,9,1,-1,0
+145,open,,open,9,1,-1,0
+146,open,,open,9,2,-1,0
+147,open,,old word,10,1,-1,1
+148,open,,open,10,1,-1,0
+149,open,,open,10,1,-1,0
+150,open,,open,9,1,-1,0
+151,open,,open,9,1,-1,0
+152,verified,,open,10,1,-1,0
+153,open,,open,10,1,-1,0
+154,open,,open,9,1,-1,0
+155,open,,open,9,1,-1,0
+156,open,,open,9,1,-1,0
+157,open,,open,9,1,-1,0
+158,open,,open,9,1,-1,0
+159,open,,open,9,1,-1,0
+160,open,,open,9,1,-1,0
+161,open,,open,10,1,-1,0
+162,verified,,old word,6,1,-1,1
+163,open,,old word,6,1,-1,1
+164,open,,old word,6,1,-1,1
+165,open,,old word,6,1,-1,1
+166,open,top singleton,old word,5,1,-1,1
+167,open,top singleton,old word,5,1,-1,1
+168,open,,open,9,1,-1,0
+169,open,,open,9,1,-1,0
+170,open,,open,9,1,-1,0
+171,verified,,open,9,1,-1,0
+172,open,,open,9,1,-1,0
+173,open,,open,9,1,-1,0
+174,open,,open,9,1,-1,0
+175,open,,open,9,1,-1,0
+176,verified,,replacement,9,1,-1,0
+177,verified,,open,9,1,-1,0
+178,open,,open,9,1,-1,0
+179,open,,open,9,1,-1,0
+180,open,,open,9,1,-1,0
+181,verified,,replacement,10,1,-1,0
+182,open,,open,10,1,-1,0
+183,open,,open,10,1,-1,0
+184,open,,open,10,1,-1,0
+185,open,,open,10,1,-1,0
+186,open,,open,9,1,-1,0
+187,open,,open,10,1,-1,0
+188,open,,open,9,1,-1,0
+189,open,,open,9,1,-1,0
+190,open,,open,9,1,-1,0
+191,open,,open,9,1,-1,0
+192,open,,open,9,1,-1,0
+193,open,,open,9,1,-1,0
+194,open,,open,9,1,-1,0
+195,open,,open,9,1,-1,0
+196,open,,old word,10,1,-1,1
+197,open,,old word,10,1,-1,1
+198,open,,open,9,1,-1,0
+199,open,,open,9,1,-1,0
+200,open,,open,9,1,-1,0
+201,open,,open,9,1,-1,0
+202,open,,open,9,1,-1,0
+203,open,,open,9,1,-1,0
+204,open,,open,9,1,-1,0
+205,open,,open,9,1,-1,0
+206,open,,open,9,1,-1,0
+207,open,,open,9,1,-1,0
+208,open,,open,9,1,-1,0
+209,open,,open,9,1,-1,0
+210,open,,open,9,1,-1,0
+211,open,,open,9,1,-1,0
+212,open,,open,9,1,-1,0
+213,open,,open,10,1,-1,0
+214,open,,open,10,1,-1,0
+215,open,,open,10,1,-1,0
+216,open,,open,9,1,-1,0
+217,open,,open,9,1,-1,0
+218,open,,open,9,1,-1,0
+219,open,,open,9,1,-1,0
+220,open,,open,9,1,-1,0
+221,open,,open,9,1,-1,0
+222,open,,open,9,1,-1,0
+223,open,,open,9,1,-1,0
+224,open,,open,9,1,-1,0
+225,open,,open,9,1,-1,0
+226,open,,open,9,1,-1,0
+227,open,,open,9,1,-1,0
+228,open,,open,9,1,-1,0
+229,open,,open,9,1,-1,0
+230,open,,old word,9,1,-1,1
+231,open,,old word,9,1,-1,1
+232,open,,old word,8,1,-1,1
+233,open,,old word,8,1,-1,1
+234,open,,old word,8,1,-1,1
+235,open,,old word,11,1,-1,1
+236,open,,old word,11,1,-1,1
+237,open,,open,9,1,-1,0
+238,open,,old word,6,1,-1,1
+239,open,,old word,6,1,-1,1
+240,open,top singleton,old word,5,1,-1,1
+241,open,top singleton,old word,5,1,-1,1
+242,verified,,replacement,10,1,-1,0
+243,verified,,old word,9,1,-1,1
+244,verified,,open,9,1,-1,0
+245,open,,open,9,1,-1,0
+246,open,,open,9,1,-1,0
+247,open,,open,9,1,-1,0
+248,open,,old word,11,1,-1,1
+249,open,,open,9,1,-1,0
+250,open,,open,9,1,-1,0
+251,open,,open,9,1,-1,0
+252,open,,old word,8,1,-1,1
+253,open,,old word,9,1,-1,1
+254,open,,replacement,11,1,-1,0
+255,open,,replacement,11,1,-1,0
+256,open,,replacement,11,1,-1,0
+257,open,,replacement,11,1,-1,0
+258,open,,replacement,11,1,-1,0
+259,open,,old word,11,1,-1,1
+260,open,,open,9,1,-1,0
+261,open,,open,9,1,-1,0
+262,open,,open,9,1,-1,0
+263,open,,old word,6,1,-1,1
+264,open,top singleton,old word,5,1,-1,1
+265,open,,old word,6,1,-1,1
+266,open,,old word,6,1,-1,1
+267,open,top singleton,old word,5,1,-1,1
+268,open,,open,9,1,-1,0
+269,open,,open,9,1,-1,0
+270,verified,,old word,8,1,-1,1
+271,open,,old word,9,1,-1,1
+272,open,,old word,10,1,-1,1
+273,open,,open,9,1,-1,0
+274,open,,open,9,1,-1,0
+275,open,,open,9,1,-1,0
+276,open,,open,9,1,-1,0
+277,verified,,old word,8,1,-1,1
+278,verified,,old word,9,1,-1,1
+279,open,,replacement,10,1,-1,0
+280,open,,old word,11,1,-1,1
+281,open,,open,9,1,-1,0
+282,open,,open,9,1,-1,0
+283,open,,open,9,1,-1,0
+284,open,,old word,8,1,-1,1
+285,open,,old word,9,1,-1,1
+286,open,,old word,8,1,-1,1
+287,open,,old word,10,1,-1,1
+288,open,,old word,9,1,-1,1
+289,open,,old word,11,1,-1,1
+290,open,,old word,10,1,-1,1
+291,open,,old word,10,1,-1,1
+292,open,,old word,10,1,-1,1
+293,open,,replacement,11,1,-1,0
+294,open,,open,11,1,-1,0
+295,open,,replacement,11,1,-1,0
+296,open,,replacement,11,1,-1,0
+297,open,,replacement,11,1,-1,0
+298,open,,open,9,1,-1,0
+299,open,,open,9,1,-1,0
+300,verified,,old word,9,1,-1,1
+301,open,,open,9,1,-1,0
+302,open,,open,9,1,-1,0
+303,open,,open,9,1,-1,0
+304,open,,open,9,1,-1,0
+305,open,,open,9,1,-1,0
+306,open,,open,9,1,-1,0
+307,verified,,old word,6,1,-1,1
+308,verified,,open,9,1,-1,0
+309,verified,,replacement,9,1,-1,0
+310,verified,,open,9,1,-1,0
+311,open,,open,9,1,-1,0
+312,open,,open,9,1,-1,0
+313,verified,,replacement,10,1,-1,0
+314,verified,,replacement,9,1,-1,0
+315,verified,,replacement,9,1,-1,0
+316,open,,old word,6,1,-1,1
+317,open,,old word,6,1,-1,1
+318,open,,open,9,1,-1,0
+319,open,,open,9,1,-1,0
+320,open,,open,9,1,-1,0
+321,open,,open,9,1,-1,0
+322,open,,open,9,1,-1,0
+323,open,,open,9,1,-1,0
+324,open,,open,9,1,-1,0
+325,open,,open,9,1,-1,0
+326,open,,old word,6,1,-1,1
+327,open,top singleton,old word,5,1,-1,1
+328,open,,old word,6,1,-1,1
+329,open,top singleton,old word,5,1,-1,1
+330,open,,old word,7,1,-1,1
+331,open,,old word,6,1,-1,1
+332,open,top singleton,old word,5,1,-1,1
+333,verified,,old word,6,1,-1,1
+334,verified,,old word,7,1,-1,1
+335,open,,old word,7,1,-1,1
+336,open,,old word,6,1,-1,1
+337,open,top singleton,old word,5,1,-1,1
+338,open,,old word,7,1,-1,1
+339,open,,old word,7,1,-1,1
+340,open,,old word,7,1,-1,1
+341,open,,old word,7,1,-1,1
+342,open,,old word,7,1,-1,1
+343,open,,old word,6,1,-1,1
+344,open,top singleton,old word,5,1,-1,1
+345,open,,old word,7,1,-1,1
+346,open,,old word,7,1,-1,1
+347,open,,old word,7,1,-1,1
+348,open,,old word,7,1,-1,1
+349,open,,old word,7,1,-1,1
+350,open,,old word,8,1,-1,1
+351,open,,old word,8,1,-1,1
+352,verified,,old word,7,2,-1,1
+353,open,,old word,6,1,-1,1
+354,open,,old word,6,1,-1,1
+355,open,,old word,7,1,-1,1
+356,open,,old word,6,1,-1,1
+357,verified,,old word,7,1,-1,1
+358,open,top singleton,old word,5,1,-1,1
+359,open,top singleton,old word,5,1,-1,1
+360,open,,old word,7,1,-1,1
+361,open,,old word,9,1,-1,1
+362,open,,old word,9,1,-1,1
+363,open,,old word,7,1,-1,1
+364,verified,,old word,9,1,-1,1
+365,verified,,old word,9,1,-1,1
+366,open,,open,9,1,-1,0
+367,open,,old word,7,1,-1,1
+368,open,,open,9,1,-1,0
+369,open,,old word,7,1,-1,1
+370,open,,old word,7,1,-1,1
+371,open,,old word,7,1,-1,1
+372,verified,,old word,8,1,-1,1
+373,open,,old word,7,1,-1,1
+374,open,,old word,7,1,-1,1
+375,open,top singleton,old word,5,1,-1,1
+376,open,,old word,7,1,-1,1
+377,open,,old word,7,1,-1,1
+378,verified,,old word,8,1,-1,1
+379,verified,,old word,8,1,-1,1
+380,open,,old word,7,1,-1,1
+381,verified,,old word,8,1,-1,1
+382,open,,old word,7,1,-1,1
+383,open,,old word,7,1,-1,1
+384,open,,old word,7,1,-1,1
+385,open,,old word,7,1,-1,1
+386,open,,old word,6,1,-1,1
+387,open,top singleton,old word,5,1,-1,1
+388,open,,old word,7,1,-1,1
+389,open,,old word,7,1,-1,1
+390,open,,old word,7,1,-1,1
+391,open,,old word,7,1,-1,1
+392,open,,old word,7,1,-1,1
+393,open,,old word,6,1,-1,1
+394,open,top singleton,old word,5,1,-1,1
+395,open,,old word,7,1,-1,1
+396,open,,old word,7,1,-1,1
+397,open,,open,9,1,-1,0
+398,open,,old word,7,1,-1,1
+399,open,,old word,7,1,-1,1
+400,open,,open,9,1,-1,0
+401,open,,old word,8,1,-1,1
+402,verified,,old word,7,1,-1,1
+403,verified,,old word,7,2,-1,1
+404,verified,,old word,6,1,-1,1
+405,open,,old word,6,1,-1,1
+406,open,,old word,7,1,-1,1
+407,verified,,old word,7,1,-1,1
+408,open,,old word,6,1,-1,1
+409,verified,,old word,7,1,-1,1
+410,open,top singleton,old word,5,1,-1,1
+411,open,,old word,6,1,-1,1
+412,open,top singleton,old word,5,1,-1,1
+413,open,,old word,6,1,-1,1
+414,open,,old word,7,1,-1,1
+415,open,,open,9,1,-1,0
+416,open,,old word,6,1,-1,1
+417,open,,old word,6,1,-1,1
+418,open,,old word,6,1,-1,1
+419,open,top singleton,old word,5,1,-1,1
+420,open,top singleton,old word,5,1,-1,1
+421,verified,,old word,7,1,-1,1
+422,verified,,old word,6,1,-1,1
+423,open,,old word,6,1,-1,1
+424,open,,old word,8,1,-1,1
+425,open,,old word,8,1,-1,2
+426,open,,old word,6,1,-1,1
+427,open,,old word,6,1,-1,1
+428,open,,old word,7,1,-1,1
+429,open,,old word,6,1,-1,1
+430,open,,old word,6,1,-1,1
+431,open,top singleton,old word,5,1,-1,1
+432,open,,old word,6,1,-1,1
+433,open,,old word,6,1,-1,1
+434,open,top singleton,old word,5,1,-1,1
+435,open,,old word,7,1,-1,1
+436,verified,,old word,7,1,-1,1
+437,open,,old word,8,1,-1,1
+438,verified,,old word,6,1,-1,1
+439,open,,old word,6,1,-1,1
+440,open,,old word,6,1,-1,1
+441,open,,old word,8,1,-1,1
+442,open,,old word,8,1,-1,1
+443,open,,old word,8,1,-1,1
+444,open,,old word,8,1,-1,1
+445,open,,old word,8,1,-1,1
+446,open,,old word,7,1,-1,1
+447,open,,old word,6,1,-1,1
+448,open,,old word,6,1,-1,1
+449,open,,old word,6,1,-1,1
+450,open,,old word,6,1,-1,1
+451,open,,old word,8,1,-1,1
+452,open,,old word,8,1,-1,1
+453,verified,,old word,8,1,-1,1
+454,open,,old word,8,1,-1,1
+455,open,,old word,9,1,-1,1
+456,open,,old word,8,1,-1,1
+457,open,,open,9,1,-1,0
+458,open,,old word,7,1,-1,1
+459,verified,,old word,6,1,-1,1
+460,open,,old word,9,1,-1,1
+461,open,,old word,9,1,-1,1
+462,open,,old word,9,1,-1,1
+463,open,,old word,7,1,-1,1
+464,open,,old word,8,1,-1,1
+465,open,,old word,7,1,-1,1
+466,open,,old word,8,1,-1,1
+467,verified,,open,9,1,-1,0
+468,open,,old word,7,1,-1,1
+469,open,,old word,6,1,-1,1
+470,open,,old word,7,1,-1,1
+471,open,,old word,7,1,-1,1
+472,open,,old word,6,1,-1,1
+473,open,,old word,8,1,-1,1
+474,open,,old word,9,1,-1,1
+475,open,,old word,8,1,-1,1
+476,open,,old word,8,1,-1,1
+477,open,,old word,8,1,-1,1
+478,open,,open,9,1,-1,0
+479,open,,open,9,1,-1,0
+480,open,,open,9,1,-1,0
+481,open,,old word,7,1,-1,1
+482,open,,old word,8,2,-1,1
+483,verified,,old word,7,1,-1,1
+484,verified,,old word,7,1,-1,1
+485,open,,old word,7,1,-1,1
+486,open,,old word,9,1,-1,1
+487,open,,old word,9,1,-1,1
+488,open,,old word,9,1,-1,1
+489,open,,open,9,1,-1,0
+490,open,,open,9,1,-1,0
+491,open,,old word,8,2,-1,1
+492,verified,,old word,7,1,-1,1
+493,open,,old word,7,1,-1,1
+494,open,,old word,6,1,-1,1
+495,open,,open,9,1,-1,0
+496,open,,open,9,1,-1,0
+497,open,,old word,8,1,-1,1
+498,open,,old word,8,1,-1,1
+499,open,,old word,7,1,-1,1
+500,open,,old word,7,1,-1,1
+501,open,,old word,8,1,-1,1
+502,open,,old word,8,1,-1,1
+503,open,,old word,9,1,-1,1
+504,open,,old word,9,1,-1,1
+505,open,,old word,8,1,-1,1
+506,open,,old word,8,1,-1,1
+507,open,,old word,8,1,-1,1
+508,open,,old word,9,1,-1,1
+509,open,,old word,9,1,-1,1
+510,open,,open,9,1,-1,0
+511,open,,old word,8,2,-1,1
+512,open,,old word,8,2,-1,1
+513,open,,old word,7,1,-1,1
+514,open,,old word,7,1,-1,1
+515,open,,old word,8,2,-1,1
+516,open,,old word,6,1,-1,1
+517,open,,old word,7,1,-1,1
+518,open,,old word,9,1,-1,1
+519,open,,old word,9,1,-1,1
+520,open,,old word,9,1,-1,1
+521,open,,old word,9,1,-1,1
+522,open,,replacement,9,1,-1,0
+523,open,,old word,9,1,-1,1
+524,open,,old word,9,1,-1,1
+525,open,,old word,9,1,-1,1
+526,open,,old word,9,1,-1,1
+527,open,,old word,9,1,-1,1
+528,open,,old word,9,1,-1,1
+529,open,,old word,9,1,-1,1
+530,open,,open,9,1,-1,0
+531,open,,open,9,1,-1,0
+532,open,,old word,9,1,-1,1
+533,verified,,old word,7,1,-1,1
+534,open,,open,9,1,-1,0
+535,open,,old word,9,1,-1,1
+536,open,,old word,9,1,-1,1
+537,verified,,old word,9,1,-1,1
+538,open,,old word,9,1,-1,1
+539,open,,old word,9,1,-1,1
+540,open,,old word,8,2,-1,1
+541,open,,old word,8,2,-1,1
+542,open,,old word,8,2,-1,1
+543,open,,old word,8,1,-1,1
+544,open,,open,9,1,-1,0
+545,open,,old word,8,1,-1,1
+546,open,,open,9,1,-1,0
+547,open,,open,9,1,-1,0
+548,open,,old word,8,1,-1,1
+549,open,,old word,8,1,-1,1
+550,open,,old word,8,1,-1,1
+551,open,,open,9,1,-1,0
+552,open,,open,9,1,-1,0
+553,open,,open,9,1,-1,0
+554,open,,open,9,1,-1,0
+555,open,,open,9,1,-1,0
+556,open,,open,9,1,-1,0
+557,open,,open,9,1,-1,0
+558,open,,old word,6,1,-1,1
+559,open,top singleton,old word,5,1,-1,1
+560,open,,old word,6,1,-1,1
+561,open,,old word,7,1,-1,1
+562,open,,old word,7,1,-1,1
+563,open,,old word,7,1,-1,1
+564,open,,old word,7,1,-1,1
+565,open,,old word,7,1,-1,1
+566,open,,old word,7,1,-1,1
+567,open,,old word,7,1,-1,1
+568,open,,old word,7,1,-1,1
+569,open,,old word,6,1,-1,1
+570,open,top singleton,old word,5,1,-1,1
+571,open,,old word,7,1,-1,1
+572,open,,old word,7,1,-1,1
+573,open,,old word,7,1,-1,1
+574,open,,old word,7,1,-1,1
+575,open,,old word,8,1,-1,1
+576,open,,old word,8,1,-1,1
+577,verified,,old word,7,1,-1,1
+578,open,,old word,6,1,-1,1
+579,open,,old word,6,1,-1,1
+580,open,,old word,6,1,-1,1
+581,verified,,old word,8,1,-1,1
+582,open,,old word,7,1,-1,1
+583,verified,,old word,7,1,-1,1
+584,open,,old word,6,1,-1,1
+585,open,,old word,6,1,-1,1
+586,open,top singleton,old word,5,1,-1,1
+587,open,,old word,6,1,-1,1
+588,open,top singleton,old word,5,1,-1,1
+589,open,,old word,6,1,-1,1
+590,open,,old word,9,1,-1,1
+591,open,,old word,7,1,-1,1
+592,open,,old word,9,1,-1,1
+593,open,,old word,9,1,-1,1
+594,open,,old word,8,1,-1,1
+595,open,,open,10,1,-1,0
+596,open,,old word,7,1,-1,1
+597,open,,old word,8,2,-1,1
+598,open,,old word,7,1,-1,1
+599,open,,old word,7,1,-1,1
+600,open,,old word,7,1,-1,1
+601,open,,old word,9,1,-1,1
+602,open,,old word,9,1,-1,1
+603,open,,old word,9,1,-1,1
+604,open,,old word,9,1,-1,1
+605,open,,old word,9,1,-1,1
+606,open,,old word,9,1,-1,1
+607,open,,old word,8,2,-1,1
+608,open,,old word,7,1,-1,1
+609,open,,old word,9,1,-1,1
+610,open,,old word,7,1,-1,1
+611,open,,old word,9,1,-1,1
+612,open,,old word,9,1,-1,1
+613,open,,old word,8,1,-1,1
+614,open,,open,9,1,-1,0
+615,open,,old word,7,1,-1,1
+616,open,,old word,7,1,-1,1
+617,open,,old word,9,1,-1,1
+618,open,,old word,9,1,-1,1
+619,open,,old word,9,1,-1,1
+620,open,,old word,9,1,-1,1
+621,open,,old word,8,1,-1,1
+622,open,,open,9,1,-1,0
+623,open,,open,9,1,-1,0
+624,open,,old word,7,1,-1,1
+625,open,,old word,7,1,-1,1
+626,open,,old word,9,1,-1,1
+627,open,,old word,9,1,-1,1
+628,open,,old word,7,1,-1,1
+629,open,,old word,7,1,-1,1
+630,open,,old word,9,1,-1,1
+631,open,,old word,9,1,-1,1
+632,open,,open,9,1,-1,0
+633,open,,open,9,1,-1,0
+634,verified,,old word,9,1,-1,1
+635,open,,old word,7,1,-1,1
+636,open,,old word,7,1,-1,1
+637,open,,old word,9,1,-1,1
+638,open,,old word,9,1,-1,1
+639,open,,old word,7,1,-1,1
+640,open,,old word,8,1,-1,1
+641,open,,old word,8,1,-1,1
+642,open,,old word,6,1,-1,1
+643,open,,old word,6,1,-1,1
+644,open,,old word,7,1,-1,1
+645,open,,old word,7,1,-1,1
+646,open,,old word,8,1,-1,1
+647,open,,old word,8,1,-1,1
+648,open,,old word,7,1,-1,1
+649,open,,old word,8,1,-1,1
+650,open,top singleton,old word,5,1,-1,1
+651,open,,old word,8,1,-1,1
+652,open,,old word,8,1,-1,1
+653,open,,old word,7,1,-1,1
+654,open,,open,9,1,-1,0
+655,open,,open,9,1,-1,0
+656,open,,open,9,1,-1,0
+657,open,,open,9,1,-1,0
+658,open,,open,9,1,-1,0
+659,open,,old word,7,1,-1,1
+660,open,,old word,7,1,-1,1
+661,open,,old word,8,1,-1,1
+662,open,,old word,9,1,-1,1
+663,open,,old word,9,1,-1,1
+664,verified,,old word,9,1,-1,1
+665,open,,open,9,1,-1,0
+666,open,,open,9,1,-1,0
+667,open,,old word,8,1,-1,1
+668,open,,old word,8,1,-1,1
+669,open,,old word,8,1,-1,1
+670,open,,old word,8,1,-1,1
+671,verified,,old word,7,1,-1,1
+672,open,,old word,8,1,-1,1
+673,open,,old word,8,1,-1,1
+674,open,,old word,8,1,-1,1
+675,verified,,old word,9,1,-1,1
+676,open,,old word,8,1,-1,1
+677,open,,old word,8,1,-1,1
+678,verified,,old word,9,1,-1,1
+679,verified,,old word,9,1,-1,1
+680,verified,,old word,7,1,-1,1
+681,open,,old word,7,1,-1,1
+682,open,,old word,6,1,-1,1
+683,open,,old word,6,1,-1,1
+684,open,,old word,9,1,-1,1
+685,open,,old word,8,1,-1,1
+686,verified,,old word,9,1,-1,1
+687,open,,old word,7,1,-1,1
+688,open,,old word,7,1,-1,1
+689,open,,old word,7,1,-1,1
+690,open,,old word,8,1,-1,1
+691,open,,old word,6,1,-1,1
+692,open,top singleton,old word,5,1,-1,1
+693,open,top singleton,old word,5,1,-1,1
+694,verified,,old word,8,1,-1,1
+695,open,,old word,7,1,-1,1
+696,open,,old word,9,1,-1,1
+697,open,,old word,8,1,-1,1
+698,open,,old word,8,1,-1,1
+699,verified,,old word,9,1,-1,1
+700,open,,open,9,1,-1,0
+701,open,,open,9,2,-1,0
+702,open,,open,9,1,-1,0
+703,verified,,old word,9,1,-1,1
+704,open,,old word,7,1,-1,1
+705,open,,old word,7,1,-1,1
+706,open,,old word,9,1,-1,1
+707,open,,old word,9,1,-1,1
+708,open,,open,9,2,-1,0
+709,open,,open,9,2,-1,0
+710,open,,open,9,1,-1,0
+711,open,,old word,9,1,-1,1
+712,open,,old word,9,1,-1,1
+713,open,,old word,9,1,-1,1
+714,open,,old word,9,1,-1,1
+715,verified,,old word,9,1,-1,1
+716,verified,,old word,9,1,-1,1
+717,verified,,old word,9,1,-1,1
+718,open,,old word,8,1,-1,1
+719,open,,old word,8,1,-1,1
+720,open,,old word,8,1,-1,1
+721,open,,open,9,1,-1,0
+722,open,,old word,8,1,-1,1
+723,verified,,old word,9,1,-1,1
+724,open,,old word,8,1,-1,1
+725,open,,old word,8,1,-1,1
+726,verified,,old word,9,1,-1,1
+727,verified,,old word,9,1,-1,1
+728,open,,old word,7,1,-1,1
+729,open,,old word,7,2,-1,1
+730,open,,old word,6,1,-1,1
+731,open,,old word,6,1,-1,1
+732,open,,replacement,9,1,-1,0
+733,open,,old word,8,1,-1,1
+734,open,,old word,8,1,-1,1
+735,open,,old word,8,1,-1,1
+736,verified,,old word,9,1,-1,1
+737,verified,,old word,9,1,-1,1
+738,verified,,old word,9,1,-1,1
+739,verified,,old word,9,1,-1,1
+740,open,,old word,7,1,-1,1
+741,open,,old word,7,1,-1,1
+742,open,,old word,7,1,-1,1
+743,open,,old word,9,1,-1,1
+744,open,,old word,8,1,-1,1
+745,open,,old word,8,1,-1,1
+746,open,,old word,8,1,-1,1
+747,open,,old word,8,1,-1,1
+748,open,,old word,7,1,-1,1
+749,open,,old word,10,1,-1,1
+750,open,,old word,10,1,-1,1
+751,open,,old word,10,1,-1,1
+752,open,,old word,10,1,-1,1
+753,open,,old word,10,1,-1,1
+754,open,,old word,10,1,-1,1
+755,verified,,open,11,1,-1,0
+756,open,,old word,10,1,-1,1
+757,open,,old word,7,1,-1,1
+758,open,,old word,7,1,-1,1
+759,open,,old word,8,1,-1,1
+760,open,,old word,7,1,-1,1
+761,open,,old word,7,1,-1,1
+762,verified,,old word,9,1,-1,1
+763,open,,old word,8,1,-1,1
+764,open,,old word,9,1,-1,1
+765,open,,old word,8,1,-1,1
+766,open,,old word,8,1,-1,1
+767,verified,,old word,9,1,-1,1
+768,verified,,old word,7,1,-1,1
+769,open,,old word,9,1,-1,1
+770,open,,old word,9,1,-1,1
+771,open,,old word,8,1,-1,1
+772,open,,old word,8,1,-1,1
+773,open,,old word,9,1,-1,1
+774,open,,old word,8,1,-1,1
+775,open,,old word,7,1,-1,1
+776,open,,old word,7,1,-1,1
+777,open,,old word,8,1,-1,1
+778,open,,old word,8,1,-1,1
+779,open,,old word,8,1,-1,1
+780,open,,old word,7,1,-1,1
+781,open,,old word,6,1,-1,1
+782,open,,old word,6,1,-1,1
+783,open,,old word,6,1,-1,1
+784,verified,,old word,9,1,-1,1
+785,verified,,old word,9,1,-1,1
+786,verified,,old word,9,1,-1,1
+787,open,,old word,7,1,-1,1
+788,open,,old word,7,1,-1,1
+789,open,,old word,7,1,-1,1
+790,open,,old word,7,1,-1,1
+791,open,,old word,8,1,-1,1
+792,open,,old word,8,1,-1,1
+793,open,,old word,8,1,-1,1
+794,open,,old word,6,1,-1,1
+795,open,top singleton,old word,5,1,-1,1
+796,open,,old word,7,1,-1,1
+797,open,,old word,9,1,-1,1
+798,open,,old word,7,1,-1,1
+799,open,,old word,7,1,-1,1
+800,open,,old word,7,1,-1,1
+801,open,,old word,8,1,-1,1
+802,open,top singleton,old word,5,1,-1,1
+803,open,,old word,8,1,-1,1
+804,open,,old word,8,1,-1,1
+805,open,,old word,8,1,-1,1
+806,open,,old word,8,1,-1,1
+807,verified,,old word,9,1,-1,1
+808,verified,,old word,9,1,-1,1
+809,verified,,old word,9,1,-1,1
+810,verified,,old word,7,1,-1,1
+811,open,,old word,7,1,-1,1
+812,open,,old word,6,1,-1,1
+813,open,,old word,6,1,-1,1
+814,verified,,old word,9,1,-1,1
+815,open,,old word,9,1,-1,1
+816,open,,old word,7,1,-1,1
+817,open,,old word,7,1,-1,1
+818,open,,old word,7,1,-1,1
+819,open,,old word,8,1,-1,1
+820,open,,old word,8,1,-1,1
+821,open,,old word,7,1,-1,1
+822,open,,old word,8,1,-1,1
+823,open,,old word,6,1,-1,1
+824,open,top singleton,old word,5,1,-1,1
+825,verified,,old word,9,1,-1,1
+826,verified,,old word,9,1,-1,1
+827,verified,,old word,9,2,-1,1
+828,open,,old word,8,1,-1,1
+829,open,,old word,6,1,-1,1
+830,verified,,old word,8,1,-1,1
+831,open,,old word,8,1,-1,1
+832,open,,old word,8,1,-1,1
+833,open,,old word,8,1,-1,1
+834,open,,old word,8,1,-1,1
+835,verified,,old word,7,1,-1,1
+836,open,,old word,6,1,-1,1
+837,verified,,old word,9,1,-1,1
+838,open,,old word,7,1,-1,1
+839,verified,,old word,9,1,-1,1
+840,verified,,old word,8,1,-1,1
+841,open,,old word,8,1,-1,1
+842,open,,old word,8,1,-1,1
+843,verified,,old word,8,1,-1,1
+844,open,,old word,8,1,-1,1
+845,open,,old word,7,1,-1,1
+846,open,,old word,8,1,-1,1
+847,open,,old word,8,1,-1,1
+848,verified,,old word,9,1,-1,1
+849,open,,old word,6,1,-1,1
+850,open,,old word,7,1,-1,1
+851,open,,old word,8,1,-1,1
+852,open,,old word,8,1,-1,1
+853,open,,old word,7,1,-1,1
+854,open,,old word,8,1,-1,1
+855,open,top singleton,old word,5,1,-1,1
+856,open,,old word,8,1,-1,1
+857,open,,old word,7,1,-1,1
+858,verified,,old word,8,1,-1,1
+859,open,,old word,8,1,-1,1
+860,open,,old word,8,1,-1,1
+861,open,,old word,7,1,-1,1
+862,open,,old word,7,1,-1,1
+863,open,,old word,7,1,-1,1
+864,open,,old word,7,1,-1,1
+865,open,,old word,8,1,-1,1
+866,open,,old word,8,1,-1,1
+867,open,,old word,9,1,-1,1
+868,open,,old word,9,1,-1,1
+869,verified,,old word,9,1,-1,1
+870,open,,open,9,1,-1,0
+871,open,,open,9,1,-1,0
+872,open,,open,9,1,-1,0
+873,open,,old word,8,1,-1,1
+874,open,,old word,8,1,-1,1
+875,open,,old word,8,1,-1,1
+876,open,,old word,8,1,-1,1
+877,open,,old word,8,1,-1,1
+878,open,,old word,8,1,-1,1
+879,verified,,old word,7,1,-1,1
+880,open,,old word,7,1,-1,1
+881,open,,old word,8,1,-1,1
+882,open,,old word,8,1,-1,1
+883,open,,old word,8,1,-1,1
+884,open,,old word,8,1,-1,1
+885,open,,old word,8,1,-1,1
+886,verified,,old word,9,1,-1,1
+887,verified,,old word,9,1,-1,1
+888,open,,old word,7,1,-1,1
+889,open,,old word,6,1,-1,1
+890,open,,old word,6,1,-1,1
+891,open,,old word,9,1,-1,1
+892,open,,old word,8,1,-1,1
+893,verified,,old word,9,2,-1,1
+894,verified,,old word,9,1,-1,1
+895,open,,old word,7,1,-1,1
+896,open,,old word,7,1,-1,1
+897,open,,old word,7,1,-1,1
+898,open,,old word,8,1,-1,1
+899,open,,old word,6,1,-1,1
+900,open,,old word,6,1,-1,1
+901,open,top singleton,old word,5,1,-1,1
+902,open,top singleton,old word,5,1,-1,1
+903,verified,,old word,8,1,-1,1
+904,open,,old word,7,1,-1,1
+905,open,,old word,9,1,-1,1
+906,open,,old word,8,1,-1,1
+907,open,,old word,8,1,-1,1
+908,open,,old word,8,1,-1,1
+909,open,,open,9,1,-1,0
+910,open,,open,9,2,-1,0
+911,open,,open,9,1,-1,0
+912,verified,,old word,9,1,-1,1
+913,open,,old word,7,1,-1,1
+914,open,,old word,7,1,-1,1
+915,verified,,old word,7,1,-1,1
+916,open,,old word,9,1,-1,1
+917,verified,,old word,9,1,-1,1
+918,open,,old word,9,1,-1,1
+919,open,,old word,9,1,-1,1
+920,verified,,old word,9,1,-1,1
+921,verified,,old word,9,1,-1,1
+922,open,,open,9,2,-1,0
+923,open,,open,9,1,-1,0
+924,open,,open,9,2,-1,0
+925,open,,open,9,1,-1,0
+926,open,,open,9,1,-1,0
+927,open,,open,9,1,-1,0
+928,open,,open,9,1,-1,0
+929,open,,open,9,1,-1,0
+930,open,,old word,8,1,-1,1
+931,open,,old word,9,1,-1,1
+932,open,,old word,9,1,-1,1
+933,open,,old word,9,1,-1,1
+934,open,,old word,8,1,-1,1
+935,open,,old word,8,1,-1,1
+936,open,,old word,9,1,-1,1
+937,verified,,old word,9,1,-1,1
+938,open,,old word,8,1,-1,1
+939,open,,old word,8,1,-1,1
+940,open,,old word,8,1,-1,1
+941,open,,old word,7,1,-1,1
+942,open,,old word,8,1,-1,1
+943,open,,old word,8,1,-1,1
+944,open,,old word,8,1,-1,1
+945,open,,old word,8,1,-1,1
+946,open,,old word,8,1,-1,1
+947,open,,open,9,1,-1,0
+948,open,,old word,8,1,-1,1
+949,open,,old word,8,1,-1,1
+950,open,,old word,8,1,-1,1
+951,open,,old word,7,1,-1,1
+952,open,,old word,7,2,-1,1
+953,open,,old word,6,1,-1,1
+954,open,,old word,6,1,-1,1
+955,open,,old word,7,1,-1,1
+956,open,,old word,6,1,-1,1
+957,open,,old word,8,1,-1,1
+958,open,,old word,9,1,-1,1
+959,open,,old word,8,1,-1,1
+960,open,,old word,8,1,-1,1
+961,verified,,old word,9,1,-1,1
+962,open,,old word,7,1,-1,1
+963,open,,old word,7,1,-1,1
+964,open,,old word,7,1,-1,1
+965,open,,replacement,9,1,-1,0
+966,open,,old word,8,1,-1,1
+967,open,,old word,8,1,-1,1
+968,open,,old word,8,1,-1,1
+969,open,,old word,8,1,-1,1
+970,open,,old word,8,1,-1,1
+971,verified,,old word,7,1,-1,1
+972,verified,,old word,7,1,-1,1
+973,open,,old word,7,1,-1,1
+974,open,,old word,7,1,-1,1
+975,open,,old word,7,1,-1,1
+976,verified,,old word,8,1,-1,1
+977,verified,,old word,8,1,-1,1
+978,open,,old word,7,1,-1,1
+979,open,,old word,7,1,-1,1
+980,open,,old word,8,1,-1,1
+981,open,top singleton,old word,5,1,-1,1
+982,open,,old word,6,1,-1,1
+983,open,top singleton,old word,5,1,-1,1
+984,open,,old word,8,1,-1,1
+985,verified,,replacement,14,1,-1,0
+986,verified,,replacement,14,1,-1,0
+987,verified,,replacement,14,1,-1,0
+988,verified,,replacement,14,1,-1,0
+989,open,,old word,8,1,-1,1
+990,open,,old word,8,1,-1,1
+991,open,,old word,8,1,-1,1
+992,open,,old word,8,1,-1,1
+993,verified,,old word,9,1,-1,1
+994,open,,old word,8,1,-1,1
+995,open,,old word,8,1,-1,1
+996,open,,old word,9,1,-1,1
+997,open,,old word,9,1,-1,1
+998,open,,old word,7,1,-1,1
+999,open,,old word,7,1,-1,1
+1000,open,,old word,6,1,-1,1
+1001,open,,old word,7,1,-1,1
+1002,open,,old word,7,1,-1,1
+1003,open,,old word,6,1,-1,1
+1004,open,,old word,6,1,-1,1
+1005,open,,old word,9,1,-1,1
+1006,open,,old word,9,1,-1,1
+1007,open,,old word,8,1,-1,1
+1008,open,,old word,9,1,-1,1
+1009,verified,,old word,9,1,-1,1
+1010,open,,old word,9,1,-1,1
+1011,open,,old word,9,1,-1,1
+1012,verified,,old word,9,1,-1,1
+1013,open,,old word,7,1,-1,1
+1014,open,,old word,7,1,-1,1
+1015,open,,old word,7,1,-1,1
+1016,open,,old word,7,1,-1,1
+1017,open,,old word,7,1,-1,1
+1018,open,,old word,7,1,-1,1
+1019,open,,old word,6,1,-1,1
+1020,open,,old word,6,1,-1,1
+1021,open,top singleton,old word,5,1,-1,1
+1022,open,top singleton,old word,5,1,-1,1
+1023,open,,old word,9,1,-1,1
+1024,open,,old word,9,1,-1,1
+1025,open,,old word,8,1,-1,1
+1026,open,,old word,7,1,-1,1
+1027,open,,old word,8,1,-1,1
+1028,open,,old word,8,1,-1,1
+1029,open,,old word,8,1,-1,1
+1030,open,,old word,8,1,-1,1
+1031,open,,old word,6,1,-1,1
+1032,open,,old word,6,1,-1,1
+1033,open,,old word,8,1,-1,1
+1034,open,,old word,8,1,-1,1
+1035,open,,old word,8,1,-1,1
+1036,open,,old word,8,1,-1,1
+1037,open,,old word,8,1,-1,1
+1038,verified,,old word,9,1,-1,1
+1039,open,,old word,8,1,-1,1
+1040,verified,,old word,9,1,-1,1
+1041,open,,old word,9,1,-1,1
+1042,open,,old word,7,1,-1,1
+1043,open,,old word,6,1,-1,1
+1044,open,,old word,9,1,-1,1
+1045,open,,old word,9,1,-1,1
+1046,open,,old word,8,1,-1,1
+1047,open,,old word,8,1,-1,1
+1048,open,,old word,9,1,-1,1
+1049,verified,,old word,9,1,-1,1
+1050,open,,old word,7,1,-1,1
+1051,verified,,old word,8,1,-1,1
+1052,verified,,replacement,14,1,-1,0
+1053,verified,,old word,9,2,-1,1
+1054,verified,,old word,9,2,-1,1
+1055,verified,,old word,9,1,-1,1
+1056,open,,old word,7,1,-1,1
+1057,open,,old word,9,1,-1,1
+1058,verified,,old word,9,1,-1,1
+1059,open,,old word,7,1,-1,1
+1060,open,,old word,8,1,-1,1
+1061,open,,old word,8,1,-1,1
+1062,verified,,old word,9,1,-1,1
+1063,open,,old word,8,1,-1,1
+1064,verified,,old word,9,1,-1,1
+1065,verified,,old word,9,1,-1,1
+1066,verified,,old word,9,1,-1,1
+1067,open,,old word,7,1,-1,1
+1068,open,,old word,6,1,-1,1
+1069,open,,old word,9,1,-1,1
+1070,verified,,old word,9,1,-1,1
+1071,open,,old word,7,1,-1,1
+1072,open,,old word,7,1,-1,1
+1073,open,,old word,8,1,-1,1
+1074,open,,old word,6,1,-1,1
+1075,open,top singleton,old word,5,1,-1,1
+1076,open,top singleton,old word,5,1,-1,1
+1077,verified,,old word,8,1,-1,1
+1078,open,,old word,7,1,-1,1
+1079,verified,,old word,7,1,-1,1
+1080,open,,old word,8,1,-1,1
+1081,open,,open,9,1,-1,0
+1082,open,,open,9,1,-1,0
+1083,open,,open,9,2,-1,0
+1084,open,,open,9,2,-1,0
+1085,open,,open,9,2,-1,0
+1086,open,,open,9,1,-1,0
+1087,open,,open,9,1,-1,0
+1088,open,,open,9,1,-1,0
+1089,open,,open,9,1,-1,0
+1090,open,,open,9,1,-1,0
+1091,open,,open,9,1,-1,0
+1092,open,,open,9,2,-1,0
+1093,open,,open,9,2,-1,0
+1094,open,,open,9,2,-1,0
+1095,open,,open,9,1,-1,0
+1096,open,,open,9,1,-1,0
+1097,open,,old word,7,1,-1,1
+1098,open,,old word,7,1,-1,1
+1099,verified,,old word,7,1,-1,1
+1100,verified,,old word,7,1,-1,1
+1101,open,,open,9,1,-1,0
+1102,open,,open,9,1,-1,0
+1103,open,,open,9,1,-1,0
+1104,open,,open,9,1,-1,0
+1105,open,,open,9,1,-1,0
+1106,open,,open,9,1,-1,0
+1107,open,,old word,9,1,-1,1
+1108,open,,old word,9,1,-1,1
+1109,open,,old word,9,1,-1,1
+1110,open,,old word,9,1,-1,1
+1111,open,,old word,8,1,-1,1
+1112,verified,,old word,9,1,-1,1
+1113,verified,,old word,9,1,-1,1
+1114,open,,old word,9,1,-1,1
+1115,open,,old word,8,1,-1,1
+1116,open,,old word,8,1,-1,1
+1117,open,,old word,8,1,-1,1
+1118,open,,open,9,1,-1,0
+1119,open,,old word,8,1,-1,1
+1120,open,,old word,8,1,-1,1
+1121,verified,,old word,9,1,-1,1
+1122,open,,old word,8,1,-1,1
+1123,open,,old word,8,1,-1,1
+1124,verified,,old word,9,1,-1,1
+1125,open,,old word,7,1,-1,1
+1126,open,,old word,7,2,-1,1
+1127,open,,old word,6,1,-1,1
+1128,open,,old word,8,1,-1,1
+1129,verified,,old word,9,1,-1,1
+1130,verified,,old word,9,1,-1,1
+1131,verified,,old word,9,1,-1,1
+1132,open,,old word,7,1,-1,1
+1133,open,,old word,7,1,-1,1
+1134,open,,replacement,9,1,-1,0
+1135,open,,old word,9,1,-1,1
+1136,open,,old word,8,1,-1,1
+1137,open,,old word,8,1,-1,1
+1138,open,,open,9,1,-1,0
+1139,open,,old word,8,1,-1,1
+1140,open,,old word,7,2,-1,1
+1141,open,,old word,6,1,-1,1
+1142,open,,old word,7,1,-1,1
+1143,open,,old word,6,1,-1,1
+1144,open,,old word,6,1,-1,1
+1145,open,,old word,8,1,-1,1
+1146,open,,old word,8,1,-1,1
+1147,open,,old word,8,1,-1,1
+1148,open,,old word,8,1,-1,1
+1149,open,,open,9,1,-1,0
+1150,open,,old word,9,1,-1,1
+1151,open,,old word,8,1,-1,1
+1152,open,,old word,8,1,-1,1
+1153,open,,old word,8,1,-1,1
+1154,verified,,old word,9,1,-1,1
+1155,open,,old word,8,1,-1,1
+1156,verified,,old word,9,1,-1,1
+1157,verified,,old word,9,1,-1,1
+1158,verified,,old word,9,1,-1,1
+1159,open,,old word,7,1,-1,1
+1160,open,,old word,7,1,-1,1
+1161,open,,old word,7,2,-1,1
+1162,open,,old word,6,1,-1,1
+1163,open,,old word,7,1,-1,1
+1164,open,,old word,6,1,-1,1
+1165,open,,old word,6,1,-1,1
+1166,open,,old word,8,1,-1,1
+1167,verified,,old word,9,1,-1,1
+1168,open,,old word,9,1,-1,1
+1169,open,,old word,9,1,-1,1
+1170,verified,,old word,9,1,-1,1
+1171,open,,old word,9,1,-1,1
+1172,open,,old word,7,1,-1,1
+1173,open,,old word,7,1,-1,1
+1174,open,,old word,7,1,-1,1
+1175,verified,,old word,9,1,-1,1
+1176,verified,,old word,9,1,-1,1
+1177,open,,old word,8,1,-1,1
+1178,open,,old word,8,1,-1,1
+1179,verified,,old word,7,1,-1,1
+1180,verified,,old word,7,1,-1,1
+1181,open,,old word,7,1,-1,1
+1182,open,,old word,9,1,-1,1
+1183,open,,old word,9,1,-1,1
+1184,verified,,old word,9,1,-1,1
+1185,verified,,old word,9,1,-1,1
+1186,open,,old word,9,1,-1,1
+1187,verified,,old word,9,1,-1,1
+1188,open,,old word,7,1,-1,1
+1189,open,,old word,7,1,-1,1
+1190,open,,old word,8,1,-1,1
+1191,open,,old word,8,1,-1,1
+1192,verified,,old word,9,1,-1,1
+1193,open,,old word,9,1,-1,1
+1194,verified,,old word,9,1,-1,1
+1195,open,,old word,9,1,-1,1
+1196,open,,old word,8,1,-1,1
+1197,open,,old word,8,1,-1,1
+1198,open,,old word,8,1,-1,1
+1199,open,,old word,8,1,-1,1
+1200,open,,old word,8,1,-1,1
+1201,open,,open,9,1,-1,0
+1202,open,,replacement,9,1,-1,0
+1203,open,,old word,8,1,-1,1
+1204,verified,,old word,9,1,-1,1
+1205,open,,old word,8,1,-1,1
+1206,verified,,old word,9,1,-1,1
+1207,open,,old word,8,1,-1,1
+1208,verified,,old word,9,1,-1,1
+1209,verified,,old word,9,1,-1,1
+1210,open,,old word,6,1,-1,1
+1211,open,,old word,8,1,-1,1
+1212,verified,,old word,9,1,-1,1
+1213,open,,old word,9,1,-1,1
+1214,open,,old word,9,1,-1,1
+1215,verified,,old word,9,1,-1,1
+1216,verified,,old word,9,1,-1,1
+1217,verified,,replacement,9,1,-1,0
+1218,open,,old word,9,1,-1,1
+1219,open,,old word,8,1,-1,1
+1220,open,,old word,8,1,-1,1
+1221,open,,old word,8,1,-1,1
+1222,open,,old word,8,1,-1,1
+1223,verified,,old word,9,1,-1,1
+1224,open,,old word,7,1,-1,1
+1225,verified,,old word,9,1,-1,1
+1226,verified,,old word,9,1,-1,1
+1227,open,,old word,8,1,-1,1
+1228,open,,old word,8,1,-1,1
+1229,verified,,old word,9,1,-1,1
+1230,open,,old word,9,1,-1,1
+1231,open,,old word,9,1,-1,1
+1232,open,,old word,9,1,-1,1
+1233,open,,old word,8,1,-1,1
+1234,open,,old word,8,1,-1,1
+1235,open,,old word,8,1,-1,1
+1236,open,,old word,8,1,-1,1
+1237,open,,old word,9,1,-1,1
+1238,verified,,old word,9,1,-1,1
+1239,verified,,old word,9,1,-1,1
+1240,verified,,old word,9,1,-1,1
+1241,verified,,old word,9,1,-1,1
+1242,open,,old word,8,1,-1,1
+1243,open,,old word,8,1,-1,1
+1244,verified,,old word,6,1,-1,1
+1245,verified,,old word,6,1,-1,1
+1246,verified,,old word,6,1,-1,1
+1247,open,,old word,8,1,-1,1
+1248,verified,,old word,9,1,-1,1
+1249,verified,,old word,7,1,-1,1
+1250,open,,old word,7,1,-1,1
+1251,open,,old word,8,1,-1,1
+1252,open,,old word,10,1,-1,1
+1253,open,,old word,8,1,-1,1
+1254,open,,old word,10,1,-1,1
+1255,open,,old word,10,1,-1,1
+1256,open,,old word,10,1,-1,1
+1257,open,,old word,10,1,-1,1
+1258,open,,old word,10,1,-1,1
+1259,open,,old word,8,1,-1,1
+1260,open,,old word,7,1,-1,1
+1261,open,,old word,8,1,-1,1
+1262,open,,old word,7,1,-1,1
+1263,open,,old word,8,1,-1,1
+1264,open,,old word,7,1,-1,1
+1265,open,,old word,8,1,-1,1
+1266,verified,,old word,7,1,-1,1
+1267,verified,,old word,9,1,-1,1
+1268,verified,,old word,7,1,-1,1
+1269,open,,old word,8,1,-1,1
+1270,open,,old word,8,1,-1,1
+1271,open,,old word,8,1,-1,1
+1272,open,,old word,8,1,-1,1
+1273,verified,,old word,7,1,-1,1
+1274,verified,,old word,7,1,-1,1
+1275,open,,old word,8,1,-1,1
+1276,verified,,old word,7,1,-1,1
+1277,open,,old word,9,1,-1,1
+1278,verified,,old word,9,1,-1,2
+1279,open,,old word,8,1,-1,1
+1280,verified,,old word,7,1,-1,1
+1281,open,,old word,8,1,-1,1
+1282,verified,,old word,7,1,-1,1
+1283,verified,,old word,8,1,-1,1
+1284,open,,old word,8,1,-1,1
+1285,open,,old word,8,1,-1,1
+1286,open,,old word,10,1,-1,1
+1287,open,,old word,10,1,-1,1
+1288,open,,old word,10,1,-1,1
+1289,open,,old word,9,1,-1,1
+1290,open,,old word,8,1,-1,1
+1291,open,,old word,8,1,-1,1
+1292,open,,old word,8,1,-1,1
+1293,open,,old word,8,1,-1,1
+1294,open,,old word,10,1,-1,1
+1295,open,,old word,10,1,-1,1
+1296,open,,old word,10,1,-1,1
+1297,open,,old word,10,1,-1,1
+1298,open,,old word,10,1,-1,1
+1299,open,,old word,10,1,-1,1
+1300,open,,old word,10,1,-1,1
+1301,open,,old word,10,1,-1,1
+1302,open,,old word,9,1,-1,1
+1303,verified,,open,10,1,-1,0
+1304,open,,old word,10,1,-1,1
+1305,open,,old word,10,1,-1,1
+1306,open,,old word,10,1,-1,1
+1307,open,,old word,10,1,-1,1
+1308,open,,old word,10,1,-1,1
+1309,open,,old word,10,1,-1,1
+1310,open,,old word,10,1,-1,1
+1311,open,,old word,10,1,-1,1
+1312,open,,old word,10,1,-1,1
+1313,open,,old word,10,1,-1,1
+1314,verified,,open,10,1,-1,0
+1315,verified,,open,10,1,-1,0
+1316,verified,,open,10,1,-1,0
+1317,open,,old word,9,1,-1,1
+1318,open,,old word,9,1,-1,1
+1319,open,,old word,9,1,-1,1
+1320,open,,old word,9,1,-1,1
+1321,open,,old word,9,1,-1,1
+1322,verified,,old word,6,1,-1,1
+1323,open,,old word,10,1,-1,1
+1324,open,,old word,8,1,-1,1
+1325,verified,,old word,7,1,-1,1
+1326,open,,old word,9,1,-1,1
+1327,open,,old word,9,1,-1,1
+1328,open,,old word,9,1,-1,1
+1329,verified,,old word,9,1,-1,1
+1330,verified,,old word,7,1,-1,1
+1331,open,,old word,8,1,-1,1
+1332,open,,old word,7,1,-1,1
+1333,open,,old word,8,1,-1,1
+1334,verified,,old word,8,1,-1,1
+1335,open,,old word,8,1,-1,1
+1336,open,,old word,10,1,-1,1
+1337,open,,old word,10,1,-1,1
+1338,open,,old word,10,1,-1,1
+1339,open,,old word,9,1,-1,1
+1340,open,,old word,8,1,-1,1
+1341,open,,old word,7,1,-1,1
+1342,open,,old word,8,1,-1,1
+1343,verified,,old word,9,1,-1,1
+1344,open,,old word,9,1,-1,1
+1345,open,,old word,9,1,-1,1
+1346,open,,old word,8,1,-1,1
+1347,open,,old word,7,1,-1,1
+1348,open,,old word,9,1,-1,1
+1349,open,,old word,9,1,-1,1
+1350,open,,old word,8,1,-1,1
+1351,open,,old word,7,1,-1,1
+1352,open,,old word,9,1,-1,1
+1353,verified,,old word,9,1,-1,1
+1354,open,,old word,9,1,-1,1
+1355,open,,old word,8,1,-1,1
+1356,verified,,old word,9,1,-1,1
+1357,verified,,old word,7,1,-1,1
+1358,open,,old word,9,1,-1,1
+1359,open,,old word,9,1,-1,1
+1360,open,,old word,9,1,-1,1
+1361,open,,old word,8,1,-1,1
+1362,open,,old word,9,1,-1,1
+1363,open,,old word,8,1,-1,1
+1364,open,,old word,7,1,-1,1
+1365,open,,old word,7,1,-1,1
+1366,open,,old word,8,1,-1,1
+1367,open,,old word,8,1,-1,1
+1368,open,,old word,7,1,-1,1
+1369,open,,old word,9,1,-1,1
+1370,open,,old word,9,1,-1,1
+1371,open,,old word,9,1,-1,1
+1372,open,,old word,9,1,-1,1
+1373,verified,,old word,8,1,-1,1
+1374,verified,,old word,8,1,-1,1
+1375,open,,old word,7,1,-1,1
+1376,open,,old word,7,1,-1,1
+1377,open,,old word,9,1,-1,1
+1378,open,,old word,9,1,-1,1
+1379,open,,old word,7,1,-1,1
+1380,open,,old word,7,1,-1,1
+1381,open,,old word,7,1,-1,1
+1382,open,,old word,8,1,-1,1
+1383,open,,old word,8,1,-1,1
+1384,open,,old word,7,1,-1,1
+1385,open,,old word,7,1,-1,1
+1386,open,,old word,8,1,-1,1
+1387,verified,,old word,9,1,-1,1
+1388,verified,,old word,9,1,-1,1
+1389,open,,old word,9,1,-1,1
+1390,open,,old word,9,1,-1,1
+1391,open,,replacement,9,1,-1,0
+1392,verified,,old word,8,1,-1,1
+1393,verified,,old word,7,1,-1,1
+1394,open,,old word,7,1,-1,1
+1395,open,,old word,7,1,-1,1
+1396,open,,old word,8,1,-1,1
+1397,open,,old word,7,1,-1,1
+1398,open,,replacement,9,1,-1,0
+1399,open,,old word,9,1,-1,1
+1400,verified,,old word,8,1,-1,1
+1401,open,,old word,7,1,-1,1
+1402,open,,old word,7,1,-1,1
+1403,open,,old word,9,1,-1,1
+1404,open,,old word,7,1,-1,1
+1405,open,,old word,7,1,-1,1
+1406,open,,old word,8,1,-1,1
+1407,open,,old word,8,1,-1,1
+1408,open,,old word,8,1,-1,1
+1409,verified,,old word,8,1,-1,1
+1410,verified,,old word,8,1,-1,1
+1411,verified,,old word,8,1,-1,1
+1412,open,,replacement,9,1,-1,0
+1413,open,,old word,8,1,-1,1
+1414,open,,open,9,1,-1,0
+1415,open,,open,9,1,-1,0
+1416,open,,replacement,9,1,-1,0
+1417,open,,open,9,1,-1,0
+1418,open,,open,9,1,-1,0
+1419,open,,open,9,1,-1,0
+1420,open,,old word,9,1,-1,1
+1421,open,,old word,8,1,-1,1
+1422,open,,old word,8,1,-1,1
+1423,open,,old word,9,1,-1,1
+1424,open,,old word,8,1,-1,1
+1425,open,,old word,8,1,-1,1
+1426,open,,old word,9,1,-1,1
+1427,open,,old word,9,1,-1,1
+1428,open,,old word,8,1,-1,1
+1429,open,,old word,8,1,-1,1
+1430,open,,old word,9,1,-1,1
+1431,open,,old word,8,1,-1,1
+1432,open,,replacement,9,1,-1,0
+1433,open,,replacement,9,2,-1,0
+1434,open,,old word,8,1,-1,1
+1435,open,,old word,8,1,-1,1
+1436,open,,old word,8,1,-1,1
+1437,open,,old word,8,1,-1,1
+1438,open,,replacement,9,1,-1,0
+1439,open,,replacement,9,1,-1,0
+1440,open,,old word,8,1,-1,1
+1441,open,,old word,8,1,-1,1
+1442,open,,replacement,9,1,-1,0
+1443,open,,old word,8,1,-1,1
+1444,open,,old word,8,1,-1,1
+1445,open,,old word,8,1,-1,1
+1446,open,,replacement,9,1,-1,0
+1447,open,,replacement,9,1,-1,0
+1448,open,,replacement,9,2,-1,0
+1449,open,,old word,8,1,-1,1
+1450,open,,replacement,9,1,-1,0
+1451,open,,replacement,9,1,-1,0
+1452,open,,replacement,9,1,-1,0
+1453,open,,replacement,9,1,-1,0
+1454,open,,open,9,1,-1,0
+1455,open,,replacement,9,1,-1,0
+1456,open,,old word,8,1,-1,1
+1457,open,,old word,8,1,-1,1
+1458,verified,,open,9,1,-1,0
+1459,open,,old word,9,1,-1,1
+1460,open,,old word,9,1,-1,1
+1461,open,,old word,8,1,-1,1
+1462,verified,,old word,9,1,-1,1
+1463,open,,old word,9,1,-1,1
+1464,open,,old word,9,1,-1,1
+1465,open,,old word,9,1,-1,1
+1466,open,,old word,8,1,-1,1
+1467,open,,old word,7,1,-1,1
+1468,open,,old word,8,1,-1,1
+1469,verified,,old word,9,1,-1,1
+1470,open,,old word,9,1,-1,1
+1471,open,,old word,9,1,-1,1
+1472,open,,old word,9,1,-1,1
+1473,open,,old word,9,1,-1,1
+1474,open,,old word,8,1,-1,1
+1475,open,,old word,8,1,-1,1
+1476,open,,old word,8,1,-1,1
+1477,open,,old word,8,1,-1,1
+1478,verified,,old word,8,1,-1,1
+1479,open,,old word,9,1,-1,1
+1480,open,,old word,7,1,-1,1
+1481,open,,old word,9,1,-1,1
+1482,open,,old word,8,1,-1,1
+1483,verified,,open,10,2,-1,0
+1484,verified,,open,10,2,-1,0
+1485,verified,,open,10,2,-1,0
+1486,open,,replacement,9,1,-1,0
+1487,open,,replacement,9,2,-1,0
+1488,open,,open,9,1,-1,0
+1489,open,,old word,9,1,-1,1
+1490,verified,,old word,9,1,-1,1
+1491,open,,old word,8,1,-1,1
+1492,verified,,old word,7,1,-1,1
+1493,verified,,open,10,1,-1,0
+1494,open,,old word,8,1,-1,1
+1495,open,,old word,9,1,-1,1
+1496,open,,old word,8,1,-1,1
+1497,open,,old word,9,1,-1,1
+1498,verified,,old word,6,1,-1,1
+1499,open,"top block, interval",old word,5,1,-1,1
+1500,open,"top block, interval",old word,5,1,-1,1
+1501,open,"top block, interval",old word,5,1,-1,1
+1502,open,,old word,6,1,-1,1
+1503,open,,old word,6,1,-1,1
+1504,open,,old word,6,1,-1,1
+1505,open,,old word,6,1,-1,1
+1506,open,,old word,6,1,-1,1
+1507,open,"top block, interval",old word,5,1,-1,1
+1508,open,"top block, interval",old word,5,1,-1,1
+1509,open,"top block, interval",old word,5,1,-1,1
+1510,open,,old word,7,1,-1,1
+1511,open,"top block, interval",old word,5,1,-1,1
+1512,open,"top block, interval",old word,5,1,-1,1
+1513,open,"top block, interval",old word,5,1,-1,1
+1514,open,"top block, interval",old word,5,1,-1,1
+1515,open,"top block, matching",old word,7,1,-1,1
+1516,open,"top block, matching",old word,7,1,-1,1
+1517,open,"top block, matching",old word,7,1,-1,1
+1518,open,"top block, matching",old word,7,1,-1,1
+1519,open,,old word,8,1,-1,1
+1520,open,,old word,8,1,-1,1
+1521,open,"top block, interval",old word,5,1,-1,1
+1522,open,,old word,6,1,-1,1
+1523,open,"top block, interval",old word,5,1,-1,1
+1524,open,,old word,6,1,-1,1
+1525,open,"top block, interval",old word,5,1,-1,1
+1526,open,,old word,8,1,-1,1
+1527,open,,old word,8,1,-1,1
+1528,open,,old word,8,1,-1,1
+1529,open,,old word,9,1,-1,1
+1530,open,"top block, matching",old word,7,1,-1,1
+1531,open,"top block, matching",old word,7,1,-1,1
+1532,open,"top block, matching",old word,7,1,-1,1
+1533,open,"top block, matching",old word,7,1,-1,1
+1534,open,,old word,7,1,-1,1
+1535,open,,old word,7,1,-1,1
+1536,open,,old word,8,1,-1,1
+1537,open,,old word,8,1,-1,1
+1538,open,,old word,8,1,-1,1
+1539,open,,old word,8,1,-1,1
+1540,verified,,old word,8,1,-1,1
+1541,open,"top block, matching",old word,7,1,-1,1
+1542,open,,old word,8,1,-1,1
+1543,open,"top block, matching",old word,7,1,-1,1
+1544,open,"top block, matching",old word,7,1,-1,1
+1545,open,"top block, matching",old word,7,1,-1,1
+1546,open,,old word,7,1,-1,1
+1547,open,"top block, matching",old word,7,1,-1,1
+1548,open,"top block, matching",old word,7,1,-1,1
+1549,open,,old word,8,1,-1,1
+1550,open,"top block, matching",old word,7,1,-1,1
+1551,open,"top block, matching",old word,7,1,-1,1
+1552,open,,old word,8,1,-1,1
+1553,open,"top block, matching",old word,7,1,-1,1
+1554,open,"top block, matching",old word,7,1,-1,1
+1555,open,,old word,8,1,-1,1
+1556,verified,,old word,7,1,-1,1
+1557,open,,old word,7,1,-1,1
+1558,open,,old word,8,1,-1,1
+1559,open,,old word,8,1,-1,1
+1560,open,,old word,8,1,-1,1
+1561,open,"top block, matching",old word,7,1,-1,1
+1562,open,,old word,8,1,-1,1
+1563,open,"top block, matching",old word,7,1,-1,1
+1564,open,,old word,8,1,-1,1
+1565,open,"top block, matching",old word,7,1,-1,1
+1566,open,,old word,8,1,-1,1
+1567,open,"top block, matching",old word,7,1,-1,1
+1568,open,,old word,8,1,-1,1
+1569,open,"top block, matching",old word,7,1,-1,1
+1570,open,,old word,8,1,-1,1
+1571,open,"top block, matching",old word,7,1,-1,1
+1572,verified,,old word,8,1,-1,1
+1573,verified,,old word,8,1,-1,1
+1574,verified,,old word,8,1,-1,1
+1575,open,,old word,8,1,-1,1
+1576,open,,old word,8,1,-1,1
+1577,open,,old word,8,1,-1,1
+1578,open,,old word,8,1,-1,1
+1579,open,,old word,8,1,-1,1
+1580,open,,old word,8,1,-1,1
+1581,open,"top block, interval",old word,5,1,-1,1
+1582,open,"top block, interval",old word,5,1,-1,1
+1583,open,"top block, interval",old word,5,1,-1,1
+1584,open,,old word,8,1,-1,1
+1585,open,,old word,8,1,-1,1
+1586,verified,,old word,8,1,-1,1
+1587,open,,old word,8,1,-1,1
+1588,open,,old word,8,1,-1,1
+1589,open,,old word,8,1,-1,1
+1590,open,,old word,8,1,-1,1
+1591,open,,old word,8,1,-1,1
+1592,open,,old word,8,1,-1,1
+1593,open,,old word,8,1,-1,1
+1594,open,,old word,8,1,-1,1
+1595,open,,old word,8,1,-1,1
+1596,open,,old word,9,1,-1,1
+1597,verified,,old word,7,1,-1,1
+1598,open,"top block, interval",old word,5,1,-1,1
+1599,open,"top block, interval",old word,5,1,-1,1
+1600,open,,old word,7,1,-1,1
+1601,open,,old word,7,1,-1,1
+1602,verified,,old word,7,1,-1,1
+1603,open,"top block, interval",old word,5,1,-1,1
+1604,open,,old word,6,1,-1,1
+1605,open,,old word,7,1,-1,1
+1606,open,,old word,6,1,-1,1
+1607,open,"top block, interval",old word,5,1,-1,1
+1608,open,"top block, interval",old word,5,1,-1,1
+1609,open,"top block, interval",old word,5,1,-1,1
+1610,open,,old word,8,1,-1,1
+1611,open,"top block, matching",old word,7,1,-1,1
+1612,open,,old word,8,1,-1,1
+1613,open,"top block, matching",old word,7,1,-1,1
+1614,open,,old word,8,1,-1,1
+1615,open,"top block, matching",old word,7,1,-1,1
+1616,open,,old word,8,1,-1,1
+1617,open,"top block, matching",old word,7,1,-1,1
+1618,verified,,old word,8,1,-1,1
+1619,open,,replacement,9,1,-1,0
+1620,open,,replacement,9,1,-1,0
+1621,open,"top block, interval",old word,5,1,-1,1
+1622,open,,old word,8,1,-1,1
+1623,open,,old word,8,1,-1,1
+1624,open,,old word,8,1,-1,1
+1625,open,,old word,6,1,-1,1
+1626,open,"top block, interval",old word,5,1,-1,1
+1627,open,"top block, interval",old word,5,1,-1,1
+1628,verified,,old word,9,1,-1,1
+1629,verified,,old word,9,1,-1,1
+1630,verified,,old word,9,1,-1,1
+1631,open,,old word,8,1,-1,1
+1632,open,,old word,8,1,-1,1
+1633,verified,,old word,8,1,-1,1
+1634,verified,,old word,9,1,-1,1
+1635,verified,,old word,9,1,-1,1
+1636,open,,old word,8,1,-1,1
+1637,open,,old word,8,1,-1,1
+1638,open,,old word,8,1,-1,1
+1639,open,,open,9,1,-1,0
+1640,verified,,replacement,9,1,-1,0
+1641,verified,,old word,8,1,-1,1
+1642,open,"top block, matching",old word,5,1,-1,1
+1643,open,"top block, matching",old word,5,1,-1,1
+1644,open,,old word,8,1,-1,1
+1645,open,,old word,8,1,-1,1
+1646,open,,old word,7,1,-1,1
+1647,open,,old word,7,1,-1,1
+1648,open,,old word,8,1,-1,1
+1649,open,"top block, matching",old word,6,1,-1,1
+1650,open,"top block, matching",old word,6,1,-1,1
+1651,open,,old word,8,1,-1,1
+1652,verified,,old word,9,1,-1,1
+1653,open,,old word,6,1,-1,1
+1654,open,,old word,6,1,-1,1
+1655,verified,,old word,9,1,-1,1
+1656,verified,,old word,9,1,-1,1
+1657,open,,old word,9,1,-1,1
+1658,verified,,old word,8,1,-1,1
+1659,open,,old word,8,1,-1,1
+1660,open,,old word,8,1,-1,1
+1661,verified,,old word,9,1,-1,1
+1662,verified,,old word,9,1,-1,1
+1663,open,,old word,9,1,-1,1
+1664,open,,old word,8,1,-1,1
+1665,open,,old word,8,1,-1,1
+1666,open,,replacement,9,1,-1,0
+1667,open,,replacement,9,1,-1,0
+1668,open,"top block, matching",old word,7,1,-1,1
+1669,open,"top block, matching",old word,7,1,-1,1
+1670,open,"top block, matching",old word,7,1,-1,1
+1671,open,"top block, matching",old word,7,1,-1,1
+1672,open,,old word,9,1,-1,1
+1673,open,"top block, matching",old word,7,1,-1,1
+1674,open,"top block, matching",old word,7,1,-1,1
+1675,open,"top block, matching",old word,7,1,-1,1
+1676,open,"top block, matching",old word,7,1,-1,1
+1677,open,,old word,8,1,-1,1
+1678,open,"top block, interval",old word,5,1,-1,1
+1679,open,"top block, matching",old word,5,1,-1,1
+1680,open,"top block, interval",old word,5,1,-1,1
+1681,open,"top block, interval",old word,5,1,-1,1
+1682,open,,old word,8,1,-1,1
+1683,open,,old word,8,1,-1,1
+1684,open,,open,9,1,-1,0
+1685,open,,open,9,1,-1,0
+1686,open,,open,9,1,-1,0
+1687,open,,open,9,1,-1,0
+1688,open,,open,9,1,-1,0
+1689,open,,open,9,1,-1,0
+1690,open,,open,10,1,-1,0
+1691,open,,open,10,1,-1,0
+1692,open,,open,10,1,-1,0
+1693,open,,open,10,1,-1,0
+1694,open,,open,10,1,-1,0
+1695,open,,open,10,1,-1,0
+1696,open,,open,10,1,-1,0
+1697,open,,open,10,1,-1,0
+1698,open,,open,9,1,-1,0
+1699,open,,open,9,1,-1,0
+1700,open,,open,10,1,-1,0
+1701,open,,open,10,1,-1,0
+1702,open,,open,9,1,-1,0
+1703,open,,open,9,1,-1,0
+1704,open,"top block, matching",old word,7,1,-1,1
+1705,open,"top block, matching",old word,7,1,-1,1
+1706,open,"top block, matching",old word,7,1,-1,1
+1707,open,"top block, matching",old word,7,1,-1,1
+1708,open,"top block, matching",old word,7,1,-1,1
+1709,open,,old word,8,1,-1,1
+1710,open,,old word,8,1,-1,1
+1711,open,,old word,8,1,-1,1
+1712,open,"top block, interval",old word,6,1,-1,1
+1713,open,"top block, matching",old word,6,1,-1,1
+1714,open,"top block, interval",old word,6,1,-1,1
+1715,open,"top block, interval",old word,6,1,-1,1
+1716,open,,old word,8,1,-1,1
+1717,open,"top block, interval",old word,5,1,-1,1
+1718,open,"top block, interval",old word,5,1,-1,1
+1719,open,,old word,8,1,-1,1
+1720,open,,old word,8,1,-1,1
+1721,open,,old word,8,1,-1,1
+1722,open,,open,9,1,-1,0
+1723,open,,old word,8,1,-1,1
+1724,open,,old word,8,1,-1,1
+1725,open,,old word,8,1,-1,1
+1726,open,,old word,8,1,-1,1
+1727,open,,old word,9,2,-1,1
+1728,verified,,replacement,9,1,-1,0
+1729,open,,old word,9,1,-1,1
+1730,open,,old word,9,1,-1,1
+1731,open,,open,9,1,-1,0
+1732,open,,open,9,1,-1,0
+1733,open,,old word,8,1,-1,1
+1734,open,"top block, matching",old word,7,1,-1,1
+1735,open,"top block, matching",old word,7,1,-1,1
+1736,open,"top block, matching",old word,7,1,-1,1
+1737,open,"top block, matching",old word,7,1,-1,1
+1738,open,,old word,8,1,-1,1
+1739,open,,old word,8,1,-1,1
+1740,open,"top block, interval",old word,6,1,-1,1
+1741,open,"top block, interval",old word,6,1,-1,1
+1742,open,,old word,8,1,-1,1
+1743,open,,old word,8,1,-1,1
+1744,open,,old word,8,1,-1,1
+1745,verified,,open,9,1,-1,0
+1746,verified,,open,9,1,-1,0
+1747,open,"top block, interval",old word,5,1,-1,1
+1748,open,,open,10,1,-1,0
+1749,open,,open,10,1,-1,0
+1750,open,,open,10,1,-1,0
+1751,open,,open,10,1,-1,0
+1752,verified,,replacement,9,1,-1,0
+1753,open,,open,9,1,-1,0
+1754,open,,open,9,1,-1,0
+1755,open,,open,9,1,-1,0
+1756,open,,open,9,1,-1,0
+1757,open,,open,9,1,-1,0
+1758,open,,old word,9,1,-1,1
+1759,open,,open,9,1,-1,0
+1760,verified,,replacement,10,1,-1,0
+1761,open,,open,9,1,-1,0
+1762,open,,open,9,1,-1,0
+1763,verified,,open,9,1,-1,0
+1764,open,,open,9,1,-1,0
+1765,open,,open,9,1,-1,0
+1766,open,,open,9,1,-1,0
+1767,open,,open,9,1,-1,0
+1768,open,,open,9,1,-1,0
+1769,open,,open,9,1,-1,0
+1770,open,,open,9,1,-1,0
+1771,open,,open,9,1,-1,0
+1772,open,,old word,10,1,-1,1
+1773,open,,open,10,1,-1,0
+1774,open,,old word,7,1,-1,1
+1775,open,,old word,7,1,-1,1
+1776,open,,open,9,2,-1,0
+1777,verified,,replacement,9,1,-1,0
+1778,open,,old word,6,1,-1,1
+1779,open,,old word,6,1,-1,1
+1780,open,,old word,6,1,-1,1
+1781,verified,,replacement,9,1,-1,0
+1782,open,,old word,8,1,-1,1
+1783,open,"top block, interval",old word,7,1,-1,1
+1784,open,"top block, interval",old word,7,1,-1,1
+1785,open,"top block, interval",old word,7,1,-1,1
+1786,open,"top block, interval",old word,7,1,-1,1
+1787,open,"top block, interval",old word,7,1,-1,1
+1788,open,"top block, interval",old word,7,1,-1,1
+1789,open,"top block, interval",old word,7,1,-1,1
+1790,open,"top block, interval",old word,7,1,-1,1
+1791,open,,old word,7,1,-1,1
+1792,open,,old word,7,1,-1,1
+1793,verified,,old word,7,1,-1,1
+1794,open,,old word,8,1,-1,1
+1795,open,,old word,8,1,-1,1
+1796,open,,old word,8,1,-1,1
+1797,open,,old word,8,1,-1,1
+1798,open,,old word,8,1,-1,1
+1799,open,,old word,8,1,-1,1
+1800,open,,old word,8,1,-1,1
+1801,open,,old word,8,1,-1,1
+1802,open,,old word,8,1,-1,1
+1803,open,,old word,8,1,-1,1
+1804,open,,old word,8,1,-1,1
+1805,open,,old word,8,1,-1,1
+1806,open,,open,9,1,-1,0
+1807,open,,open,9,1,-1,0
+1808,open,,open,9,1,-1,0
+1809,verified,,open,9,1,-1,0
+1810,open,,open,9,1,-1,0
+1811,verified,,open,9,1,-1,0
+1812,verified,,open,9,1,-1,0
+1813,open,,open,9,1,-1,0
+1814,verified,,replacement,9,1,-1,0
+1815,open,"top block, interval",old word,7,1,-1,1
+1816,open,"top block, interval",old word,7,1,-1,1
+1817,open,"top block, interval",old word,7,1,-1,1
+1818,open,,old word,8,1,-1,1
+1819,open,"top block, interval",old word,7,1,-1,1
+1820,open,"top block, interval",old word,7,1,-1,1
+1821,open,"top block, interval",old word,7,1,-1,1
+1822,open,"top block, interval",old word,7,1,-1,1
+1823,open,"top block, interval",old word,7,1,-1,1
+1824,open,,old word,8,1,-1,1
+1825,open,,old word,8,1,-1,1
+1826,open,,old word,7,1,-1,1
+1827,open,,old word,7,1,-1,1
+1828,open,,old word,8,1,-1,1
+1829,open,,old word,8,1,-1,1
+1830,open,,old word,8,1,-1,1
+1831,open,,open,9,1,-1,0
+1832,open,,old word,8,1,-1,1
+1833,open,,old word,8,1,-1,1
+1834,open,,old word,8,1,-1,1
+1835,open,,old word,8,1,-1,1
+1836,open,,open,9,1,-1,0
+1837,open,,open,9,1,-1,0
+1838,open,,open,9,1,-1,0
+1839,open,,open,9,1,-1,0
+1840,open,,open,9,1,-1,0
+1841,open,"top block, interval",old word,7,1,-1,1
+1842,open,"top block, interval",old word,7,1,-1,1
+1843,open,"top block, interval",old word,7,1,-1,1
+1844,open,"top block, interval",old word,7,1,-1,1
+1845,open,"top block, interval",old word,7,1,-1,1
+1846,open,"top block, interval",old word,7,1,-1,1
+1847,open,"top block, interval",old word,7,1,-1,1
+1848,open,"top block, interval",old word,7,1,-1,1
+1849,open,"top block, interval",old word,7,1,-1,1
+1850,open,"top block, interval",old word,7,1,-1,1
+1851,open,,old word,8,1,-1,1
+1852,open,,old word,8,1,-1,1
+1853,open,,old word,8,1,-1,1
+1854,open,,old word,7,1,-1,1
+1855,open,,old word,7,1,-1,1
+1856,open,,old word,8,1,-1,1
+1857,open,,old word,8,1,-1,1
+1858,open,,old word,8,1,-1,1
+1859,open,,old word,8,1,-1,1
+1860,open,,open,9,1,-1,0
+1861,open,,open,9,1,-1,0
+1862,open,,open,9,1,-1,0
+1863,open,,open,9,1,-1,0
+1864,open,,open,9,1,-1,0
+1865,open,,open,9,1,-1,0
+1866,open,"top block, interval",old word,7,1,-1,1
+1867,open,"top block, interval",old word,7,1,-1,1
+1868,open,"top block, interval",old word,7,1,-1,1
+1869,open,"top block, interval",old word,7,1,-1,1
+1870,open,"top block, interval",old word,7,1,-1,1
+1871,open,"top block, interval",old word,7,1,-1,1
+1872,open,"top block, interval",old word,7,1,-1,1
+1873,open,"top block, interval",old word,7,1,-1,1
+1874,open,"top block, interval",old word,7,1,-1,1
+1875,open,"top block, interval",old word,7,1,-1,1
+1876,open,,old word,8,1,-1,1
+1877,open,,old word,8,1,-1,1
+1878,open,,old word,8,1,-1,1
+1879,open,"top block, interval",old word,7,1,-1,1
+1880,open,"top block, interval",old word,7,1,-1,1
+1881,open,"top block, interval",old word,7,1,-1,1
+1882,open,"top block, interval",old word,7,1,-1,1
+1883,verified,,old word,8,1,-1,1
+1884,verified,,old word,8,1,-1,1
+1885,verified,,old word,8,1,-1,1
+1886,verified,,old word,8,1,-1,1
+1887,verified,,old word,8,1,-1,1
+1888,verified,,old word,8,1,-1,1
+1889,open,"top block, interval",old word,5,1,-1,1
+1890,open,"top block, interval",old word,5,1,-1,1
+1891,open,"top block, interval",old word,5,1,-1,1
+1892,open,,old word,6,1,-1,1
+1893,open,"top block, interval",old word,5,1,-1,1
+1894,open,"top block, interval",old word,5,1,-1,1
+1895,open,"top block, interval",old word,5,1,-1,1
+1896,open,,old word,8,1,-1,1
+1897,open,,old word,8,1,-1,1
+1898,open,,old word,8,1,-1,1
+1899,open,,old word,8,1,-1,1
+1900,open,,old word,8,1,-1,1
+1901,open,,old word,8,1,-1,1
+1902,open,,old word,8,1,-1,1
+1903,open,,old word,8,1,-1,1
+1904,open,,old word,8,1,-1,1
+1905,open,,old word,8,1,-1,1
+1906,open,,old word,8,1,-1,1
+1907,open,,old word,8,1,-1,1
+1908,open,,old word,8,1,-1,1
+1909,open,,old word,8,1,-1,1
+1910,open,,old word,8,1,-1,1
+1911,open,,old word,8,1,-1,1
+1912,open,,old word,8,1,-1,1
+1913,open,,old word,8,1,-1,1
+1914,open,,old word,8,1,-1,1
+1915,open,,old word,8,1,-1,1
+1916,open,,old word,8,1,-1,1
+1917,open,,old word,8,1,-1,1
+1918,open,,old word,8,1,-1,1
+1919,open,,old word,8,1,-1,1
+1920,open,,old word,8,1,-1,1
+1921,open,,old word,8,1,-1,1
+1922,open,,old word,8,1,-1,1
+1923,open,,old word,8,1,-1,1
+1924,open,,old word,8,1,-1,1
+1925,open,,old word,8,1,-1,1
+1926,open,,open,9,1,-1,0
+1927,open,,open,9,1,-1,0
+1928,open,,open,9,1,-1,0
+1929,open,,open,9,1,-1,0
+1930,open,,open,9,1,-1,0
+1931,open,,open,9,1,-1,0
+1932,open,,open,9,1,-1,0
+1933,open,,old word,9,1,-1,1
+1934,open,,open,9,1,-1,0
+1935,open,,open,9,1,-1,0
+1936,open,,open,9,1,-1,0
+1937,open,,open,9,1,-1,0
+1938,open,,old word,8,1,-1,1
+1939,open,,old word,8,1,-1,1
+1940,open,,old word,8,1,-1,1
+1941,open,,old word,8,1,-1,1
+1942,open,,old word,8,1,-1,1
+1943,open,,old word,8,1,-1,1
+1944,open,,old word,8,1,-1,1
+1945,open,,old word,8,1,-1,1
+1946,open,,old word,8,1,-1,1
+1947,open,,old word,8,1,-1,1
+1948,open,,old word,8,1,-1,1
+1949,open,,old word,8,1,-1,1
+1950,open,,old word,8,1,-1,1
+1951,open,,old word,8,1,-1,1
+1952,open,,old word,8,1,-1,1
+1953,open,,old word,8,1,-1,1
+1954,open,,old word,8,1,-1,1
+1955,open,,old word,8,1,-1,1
+1956,open,,open,9,1,-1,0
+1957,open,,open,9,1,-1,0
+1958,open,,open,9,1,-1,0
+1959,open,,open,9,1,-1,0
+1960,open,,open,9,1,-1,0
+1961,open,,open,9,2,-1,0
+1962,open,,open,9,2,-1,0
+1963,open,"top block, interval",old word,7,1,-1,1
+1964,open,"top block, interval",old word,7,1,-1,1
+1965,open,,old word,8,1,-1,1
+1966,open,"top block, interval",old word,7,1,-1,1
+1967,open,"top block, interval",old word,7,1,-1,1
+1968,open,"top block, interval",old word,7,1,-1,1
+1969,open,"top block, interval",old word,7,1,-1,1
+1970,open,"top block, interval",old word,7,1,-1,1
+1971,open,"top block, interval",old word,7,1,-1,1
+1972,verified,,old word,7,1,-1,1
+1973,open,,old word,7,1,-1,1
+1974,open,,old word,8,1,-1,1
+1975,open,"top block, interval",old word,7,1,-1,1
+1976,open,"top block, interval",old word,7,1,-1,1
+1977,open,"top block, interval",old word,7,1,-1,1
+1978,open,"top block, interval",old word,7,1,-1,1
+1979,open,"top block, interval",old word,7,1,-1,1
+1980,open,,old word,8,1,-1,1
+1981,open,"top block, interval",old word,7,1,-1,1
+1982,open,"top block, interval",old word,7,1,-1,1
+1983,open,"top block, interval",old word,7,1,-1,1
+1984,open,"top block, interval",old word,7,1,-1,1
+1985,open,"top block, interval",old word,7,1,-1,1
+1986,open,,old word,8,1,-1,1
+1987,open,,old word,7,1,-1,1
+1988,open,,old word,8,1,-1,1
+1989,open,,open,9,1,-1,0
+1990,open,,open,9,1,-1,0
+1991,open,"top block, interval",old word,7,1,-1,1
+1992,open,"top block, interval",old word,7,1,-1,1
+1993,open,"top block, interval",old word,7,1,-1,1
+1994,open,"top block, interval",old word,7,1,-1,1
+1995,open,"top block, interval",old word,7,1,-1,1
+1996,open,"top block, interval",old word,7,1,-1,1
+1997,open,"top block, interval",old word,7,1,-1,1
+1998,open,"top block, interval",old word,7,1,-1,1
+1999,open,"top block, interval",old word,7,1,-1,1
+2000,open,,old word,8,1,-1,1
+2001,open,"top block, interval",old word,7,1,-1,1
+2002,verified,,old word,8,1,-1,1
+2003,open,"top block, interval",old word,6,1,-1,1
+2004,open,"top block, interval",old word,6,1,-1,1
+2005,open,"top block, interval",old word,6,1,-1,1
+2006,open,"top block, interval",old word,6,1,-1,1
+2007,open,"top block, interval",old word,6,1,-1,1
+2008,open,,old word,7,1,-1,1
+2009,open,"top block, interval",old word,6,1,-1,1
+2010,open,"top block, interval",old word,6,1,-1,1
+2011,open,,old word,8,1,-1,1
+2012,open,"top block, interval",old word,5,1,-1,1
+2013,open,"top block, interval",old word,5,1,-1,1
+2014,open,"top block, interval",old word,5,1,-1,1
+2015,open,,old word,6,1,-1,1
+2016,open,"top block, interval",old word,5,1,-1,1
+2017,open,,old word,8,1,-1,1
+2018,open,,old word,8,1,-1,1
+2019,open,,old word,8,1,-1,1
+2020,open,,old word,8,1,-1,1
+2021,open,,old word,8,1,-1,1
+2022,open,,old word,8,1,-1,1
+2023,open,,old word,8,1,-1,1
+2024,open,,open,9,1,-1,0
+2025,open,,open,9,1,-1,0
+2026,open,,open,9,2,-1,0
+2027,open,,open,9,2,-1,0
+2028,open,,open,9,1,-1,0
+2029,open,,open,9,1,-1,0
+2030,open,,open,9,1,-1,0
+2031,open,,open,9,1,-1,0
+2032,open,,open,9,1,-1,0
+2033,verified,,open,9,1,-1,0
+2034,open,,open,9,1,-1,0
+2035,open,,open,9,1,-1,0
+2036,open,,open,9,1,-1,0
+2037,open,,open,9,1,-1,0
+2038,open,,old word,8,1,-1,1
+2039,verified,,open,10,1,-1,0
+2040,open,,open,10,1,-1,0
+2041,verified,,open,9,1,-1,0
+2042,open,,open,9,1,-1,0
+2043,open,,open,9,1,-1,0
+2044,open,,open,9,1,-1,0
+2045,verified,,open,9,1,-1,0
+2046,open,,open,9,1,-1,0
+2047,open,,open,9,1,-1,0
+2048,open,,open,9,1,-1,0
+2049,open,,open,9,1,-1,0
+2050,verified,,open,10,1,-1,0
+2051,verified,,open,10,1,-1,0
+2052,open,,open,9,1,-1,0
+2053,open,,open,9,1,-1,0
+2054,open,,open,9,1,-1,0
+2055,open,,open,9,1,-1,0
+2056,open,,open,9,1,-1,0
+2057,open,,open,9,1,-1,0
+2058,open,,old word,8,1,-1,1
+2059,open,"top block, interval",old word,7,1,-1,1
+2060,open,"top block, interval",old word,7,1,-1,1
+2061,open,"top block, interval",old word,7,1,-1,1
+2062,open,"top block, interval",old word,7,1,-1,1
+2063,open,"top block, interval",old word,7,1,-1,1
+2064,open,"top block, interval",old word,7,1,-1,1
+2065,open,,old word,8,1,-1,1
+2066,open,"top block, interval",old word,7,1,-1,1
+2067,open,"top block, interval",old word,7,1,-1,1
+2068,open,"top block, interval",old word,7,1,-1,1
+2069,open,"top block, interval",old word,7,1,-1,1
+2070,open,"top block, interval",old word,7,1,-1,1
+2071,open,"top block, interval",old word,7,1,-1,1
+2072,open,,old word,8,1,-1,1
+2073,open,,old word,7,1,-1,1
+2074,open,,old word,7,1,-1,1
+2075,open,,old word,7,1,-1,1
+2076,open,,old word,8,1,-1,1
+2077,open,,old word,8,1,-1,1
+2078,open,"top block, interval",old word,7,1,-1,1
+2079,open,"top block, interval",old word,7,1,-1,1
+2080,open,"top block, interval",old word,7,1,-1,1
+2081,open,"top block, interval",old word,7,1,-1,1
+2082,open,,old word,8,1,-1,1
+2083,open,"top block, interval",old word,7,1,-1,1
+2084,open,,old word,8,1,-1,1
+2085,open,"top block, interval",old word,7,1,-1,1
+2086,open,"top block, interval",old word,7,1,-1,1
+2087,open,"top block, interval",old word,7,1,-1,1
+2088,open,"top block, interval",old word,7,1,-1,1
+2089,open,"top block, interval",old word,7,1,-1,1
+2090,open,,old word,8,1,-1,1
+2091,open,"top block, interval",old word,6,1,-1,1
+2092,open,"top block, interval",old word,6,1,-1,1
+2093,open,"top block, interval",old word,6,1,-1,1
+2094,open,"top block, interval",old word,6,1,-1,1
+2095,open,,old word,7,1,-1,1
+2096,open,"top block, interval",old word,6,1,-1,1
+2097,open,,old word,7,1,-1,1
+2098,open,"top block, interval",old word,6,1,-1,1
+2099,open,,old word,8,1,-1,1
+2100,open,,old word,8,1,-1,1
+2101,open,,old word,8,1,-1,1
+2102,open,,old word,8,1,-1,1
+2103,open,,open,9,1,-1,0
+2104,verified,,open,9,1,-1,0
+2105,open,"top block, interval",old word,5,1,-1,1
+2106,open,"top block, interval",old word,5,1,-1,1
+2107,open,"top block, interval",old word,5,1,-1,1
+2108,open,,old word,8,1,-1,1
+2109,open,,old word,8,1,-1,1
+2110,open,,old word,8,1,-1,1
+2111,open,,old word,8,1,-1,1
+2112,open,,old word,8,1,-1,1
+2113,open,,old word,8,1,-1,1
+2114,open,,old word,8,1,-1,1
+2115,open,,old word,8,1,-1,1
+2116,open,,old word,8,1,-1,1
+2117,open,,old word,8,1,-1,1
+2118,open,,old word,8,1,-1,1
+2119,open,,old word,8,1,-1,1
+2120,open,,old word,8,1,-1,1
+2121,open,,old word,8,1,-1,1
+2122,open,,old word,8,1,-1,1
+2123,open,,old word,8,1,-1,1
+2124,open,,old word,8,1,-1,1
+2125,open,,old word,8,1,-1,1
+2126,open,,open,10,1,-1,0
+2127,open,,open,9,1,-1,0
+2128,open,,open,9,1,-1,0
+2129,open,,open,9,1,-1,0
+2130,open,,open,9,1,-1,0
+2131,open,,open,9,1,-1,0
+2132,open,,open,9,1,-1,0
+2133,verified,,open,9,1,-1,0
+2134,open,,open,9,1,-1,0
+2135,open,,open,9,1,-1,0
+2136,open,,open,9,1,-1,0
+2137,open,,open,9,1,-1,0
+2138,verified,,open,9,1,-1,0
+2139,open,,old word,8,1,-1,1
+2140,open,,old word,8,1,-1,1
+2141,open,,old word,8,1,-1,1
+2142,open,,old word,8,1,-1,1
+2143,open,,old word,8,1,-1,1
+2144,open,,old word,8,1,-1,1
+2145,open,,old word,8,1,-1,1
+2146,open,,old word,8,1,-1,1
+2147,open,,old word,8,1,-1,1
+2148,open,,old word,8,1,-1,1
+2149,open,,old word,8,1,-1,1
+2150,verified,,old word,9,1,-1,1
+2151,open,,old word,8,1,-1,1
+2152,open,,old word,8,1,-1,1
+2153,open,,old word,8,1,-1,1
+2154,open,,old word,8,1,-1,1
+2155,open,,old word,8,1,-1,1
+2156,open,,old word,8,1,-1,1
+2157,open,,old word,8,1,-1,1
+2158,open,,old word,8,1,-1,1
+2159,verified,,old word,9,2,-1,1
+2160,open,,old word,8,1,-1,1
+2161,open,,old word,8,1,-1,1
+2162,open,,old word,8,1,-1,1
+2163,open,,old word,8,1,-1,1
+2164,verified,,old word,9,2,-1,1
+2165,open,,old word,8,1,-1,1
+2166,open,,old word,9,1,-1,1
+2167,open,,old word,9,2,-1,1
+2168,open,,old word,9,2,-1,1
+2169,open,,open,9,2,-1,0
+2170,open,,open,9,2,-1,0
+2171,open,,open,10,1,-1,0
+2172,open,,open,10,1,-1,0
+2173,open,,open,10,1,-1,0
+2174,open,,open,10,1,-1,0
+2175,open,,open,10,1,-1,0
+2176,open,,open,10,1,-1,0
+2177,open,,open,10,1,-1,0
+2178,open,,open,10,1,-1,0
+2179,open,,open,9,1,-1,0
+2180,open,,open,9,1,-1,0
+2181,verified,,open,9,1,-1,0
+2182,open,,open,9,1,-1,0
+2183,open,,open,9,1,-1,0
+2184,open,,open,10,1,-1,0
+2185,open,,open,10,1,-1,0
+2186,open,,open,10,1,-1,0
+2187,open,,open,10,1,-1,0
+2188,open,,open,10,1,-1,0
+2189,open,,open,10,1,-1,0
+2190,open,,open,10,1,-1,0
+2191,verified,,replacement,10,1,-1,0
+2192,open,"top block, interval",old word,7,1,-1,1
+2193,open,"top block, interval",old word,7,1,-1,1
+2194,open,"top block, interval",old word,7,1,-1,1
+2195,open,"top block, interval",old word,7,1,-1,1
+2196,open,"top block, interval",old word,7,1,-1,1
+2197,verified,,old word,8,1,-1,1
+2198,open,"top block, interval",old word,7,1,-1,1
+2199,open,"top block, interval",old word,7,1,-1,1
+2200,open,"top block, interval",old word,7,1,-1,1
+2201,open,"top block, interval",old word,7,1,-1,1
+2202,open,"top block, interval",old word,7,1,-1,1
+2203,open,"top block, interval",old word,7,1,-1,1
+2204,open,"top block, interval",old word,7,1,-1,1
+2205,open,,old word,8,1,-1,1
+2206,open,,open,9,1,-1,0
+2207,open,,old word,8,1,-1,1
+2208,open,,old word,8,1,-1,1
+2209,open,,old word,8,1,-1,1
+2210,open,,old word,8,1,-1,1
+2211,open,,old word,8,1,-1,1
+2212,open,,old word,8,1,-1,1
+2213,open,,old word,8,1,-1,1
+2214,open,,old word,8,1,-1,1
+2215,open,,old word,8,1,-1,1
+2216,open,,old word,8,1,-1,1
+2217,open,,old word,8,1,-1,1
+2218,open,,old word,8,1,-1,1
+2219,verified,,replacement,10,1,-1,0
+2220,verified,,replacement,10,1,-1,0
+2221,open,,open,10,1,-1,0
+2222,open,,open,9,1,-1,0
+2223,open,,open,9,1,-1,0
+2224,open,,open,9,1,-1,0
+2225,open,,open,9,1,-1,0
+2226,open,,open,9,1,-1,0
+2227,open,,open,9,1,-1,0
+2228,open,,open,9,1,-1,0
+2229,verified,,replacement,9,1,-1,0
+2230,verified,,open,9,1,-1,0
+2231,verified,,open,9,1,-1,0
+2232,open,"top block, interval",old word,5,1,-1,1
+2233,open,"top block, interval",old word,5,1,-1,1
+2234,open,"top block, interval",old word,5,1,-1,1
+2235,verified,,open,9,1,-1,0
+2236,verified,,open,9,1,-1,0
+2237,verified,,open,9,1,-1,0
+2238,open,,open,9,1,-1,0
+2239,open,,old word,9,1,-1,1
+2240,open,,old word,9,1,-1,1
+2241,open,,open,9,1,-1,0
+2242,open,,open,9,1,-1,0
+2243,open,,open,9,1,-1,0
+2244,open,,open,9,1,-1,0
+2245,open,,open,9,1,-1,0
+2246,open,,open,9,1,-1,0
+2247,open,,open,9,1,-1,0
+2248,open,,open,9,1,-1,0
+2249,open,,open,9,1,-1,0
+2250,open,,open,9,1,-1,0
+2251,open,,open,10,1,-1,0
+2252,open,,open,10,1,-1,0
+2253,open,,open,10,1,-1,0
+2254,open,,open,9,1,-1,0
+2255,open,,open,9,1,-1,0
+2256,open,,open,9,1,-1,0
+2257,open,,open,9,1,-1,0
+2258,open,,open,9,1,-1,0
+2259,open,,open,9,1,-1,0
+2260,open,,open,9,1,-1,0
+2261,open,,open,9,1,-1,0
+2262,open,,open,9,1,-1,0
+2263,open,,open,9,1,-1,0
+2264,open,,open,9,1,-1,0
+2265,open,,open,10,1,-1,0
+2266,open,,open,10,1,-1,0
+2267,open,,open,10,1,-1,0
+2268,open,,open,10,1,-1,0
+2269,verified,,replacement,10,1,-1,0
+2270,open,,open,9,1,-1,0
+2271,open,,open,9,1,-1,0
+2272,open,,open,9,1,-1,0
+2273,open,,open,9,1,-1,0
+2274,open,,open,9,1,-1,0
+2275,open,,open,9,1,-1,0
+2276,open,,open,9,1,-1,0
+2277,open,,open,9,1,-1,0
+2278,open,,open,9,1,-1,0
+2279,open,,open,9,1,-1,0
+2280,open,,open,9,1,-1,0
+2281,open,,open,9,1,-1,0
+2282,open,,open,9,1,-1,0
+2283,open,,open,9,1,-1,0
+2284,open,,open,9,1,-1,0
+2285,open,,open,9,1,-1,0
+2286,open,,open,9,1,-1,0
+2287,open,,open,9,1,-1,0
+2288,open,,open,9,1,-1,0
+2289,open,,open,9,1,-1,0
+2290,open,,open,9,1,-1,0
+2291,open,,open,9,1,-1,0
+2292,open,,open,9,1,-1,0
+2293,open,,open,9,1,-1,0
+2294,open,,open,9,1,-1,0
+2295,open,,open,9,1,-1,0
+2296,open,,open,9,1,-1,0
+2297,open,,open,9,1,-1,0
+2298,open,,open,9,1,-1,0
+2299,open,,open,9,1,-1,0
+2300,open,,open,9,1,-1,0
+2301,open,,open,9,1,-1,0
+2302,open,,open,9,1,-1,0
+2303,open,,open,9,1,-1,0
+2304,open,,open,9,1,-1,0
+2305,open,,open,10,1,-1,0
+2306,open,,open,10,1,-1,0
+2307,verified,,replacement,10,1,-1,0
+2308,open,,open,10,1,-1,0
+2309,open,,open,10,1,-1,0
+2310,open,,open,10,1,-1,0
+2311,open,,open,10,1,-1,0
+2312,open,,open,10,1,-1,0
+2313,open,,open,10,1,-1,0
+2314,open,,open,10,1,-1,0
+2315,open,,old word,9,1,-1,1
+2316,open,,old word,8,1,-1,1
+2317,open,,old word,9,2,-1,1
+2318,open,,old word,8,1,-1,1
+2319,open,,old word,8,1,-1,1
+2320,open,,old word,9,1,-1,1
+2321,open,,old word,8,1,-1,1
+2322,open,,old word,8,1,-1,1
+2323,open,,old word,9,2,-1,1
+2324,open,,old word,8,1,-1,1
+2325,open,,old word,9,1,-1,1
+2326,open,,old word,9,2,-1,1
+2327,open,,old word,8,1,-1,1
+2328,open,,old word,8,1,-1,1
+2329,open,,old word,8,1,-1,1
+2330,open,,old word,9,1,-1,1
+2331,open,,old word,9,2,-1,1
+2332,open,,old word,9,1,-1,1
+2333,open,,old word,9,2,-1,1
+2334,open,,old word,8,1,-1,1
+2335,open,,old word,8,1,-1,1
+2336,open,,old word,8,1,-1,1
+2337,open,,old word,9,1,-1,1
+2338,open,,old word,8,1,-1,1
+2339,open,,old word,8,1,-1,1
+2340,open,,old word,8,1,-1,1
+2341,open,,old word,8,1,-1,1
+2342,open,,old word,9,2,-1,1
+2343,open,,old word,8,1,-1,1
+2344,open,,old word,9,1,-1,1
+2345,open,,old word,9,2,-1,1
+2346,open,,old word,7,1,-1,1
+2347,open,,old word,7,1,-1,1
+2348,open,,old word,9,2,-1,1
+2349,open,,open,9,2,-1,0
+2350,open,,old word,9,1,-1,1
+2351,open,,old word,9,1,-1,1
+2352,open,,old word,8,1,-1,1
+2353,open,,old word,8,1,-1,1
+2354,open,,old word,8,1,-1,1
+2355,open,,old word,8,1,-1,1
+2356,open,,old word,8,1,-1,1
+2357,open,,old word,8,1,-1,1
+2358,open,,old word,8,1,-1,1
+2359,open,,old word,8,1,-1,1
+2360,open,,open,9,2,-1,0
+2361,verified,,open,10,1,-1,0
+2362,open,,open,10,1,-1,0
+2363,open,,open,9,1,-1,0
+2364,open,,open,9,1,-1,0
+2365,open,,open,9,1,-1,0
+2366,verified,,open,9,1,-1,0
+2367,open,,open,9,1,-1,0
+2368,open,,open,9,1,-1,0
+2369,open,,open,10,1,-1,0
+2370,open,,open,9,1,-1,0
+2371,open,,open,9,1,-1,0
+2372,open,,open,10,1,-1,0
+2373,open,,open,9,1,-1,0
+2374,open,,old word,8,1,-1,1
+2375,open,,old word,8,1,-1,1
+2376,open,,old word,8,1,-1,1
+2377,open,,old word,7,1,-1,1
+2378,open,,old word,6,1,-1,1
+2379,open,,old word,8,1,-1,1
+2380,open,,old word,8,1,-1,1
+2381,open,,old word,8,1,-1,1
+2382,open,,old word,8,1,-1,1
+2383,open,,old word,8,1,-1,1
+2384,open,,old word,7,1,-1,1
+2385,open,,old word,7,1,-1,1
+2386,open,,old word,8,1,-1,1
+2387,open,,old word,8,1,-1,1
+2388,open,,old word,8,1,-1,1
+2389,open,,old word,8,1,-1,1
+2390,open,,old word,8,1,-1,1
+2391,open,,old word,8,1,-1,1
+2392,open,,open,9,1,-1,0
+2393,open,,open,10,2,-1,0
+2394,open,,open,9,2,-1,0
+2395,verified,,open,9,1,-1,0
+2396,verified,,replacement,10,2,-1,0
+2397,open,,old word,8,1,-1,1
+2398,open,,old word,8,1,-1,1
+2399,open,,old word,8,1,-1,1
+2400,open,,old word,6,1,-1,1
+2401,open,,old word,8,1,-1,1
+2402,open,,old word,8,1,-1,1
+2403,open,,old word,8,1,-1,1
+2404,open,,old word,7,1,-1,1
+2405,open,,old word,6,1,-1,1
+2406,open,,old word,8,1,-1,1
+2407,open,,old word,8,1,-1,1
+2408,open,,old word,8,1,-1,1
+2409,open,,old word,8,1,-1,1
+2410,open,,old word,8,1,-1,1
+2411,open,,old word,8,1,-1,1
+2412,open,,old word,7,1,-1,1
+2413,open,,old word,7,1,-1,1
+2414,open,,old word,8,1,-1,1
+2415,open,,old word,8,1,-1,1
+2416,open,,old word,8,1,-1,1
+2417,open,,old word,8,1,-1,1
+2418,open,,old word,8,1,-1,1
+2419,open,,old word,8,1,-1,1
+2420,open,,old word,8,1,-1,1
+2421,open,,open,9,1,-1,0
+2422,open,,old word,6,1,-1,1
+2423,verified,,replacement,9,1,-1,0
+2424,open,,old word,6,1,-1,1
+2425,open,,old word,8,1,-1,1
+2426,open,,old word,8,1,-1,1
+2427,open,,old word,6,1,-1,1
+2428,open,,old word,8,1,-1,1
+2429,open,,old word,8,1,-1,1
+2430,open,,old word,8,1,-1,1
+2431,open,,old word,8,1,-1,1
+2432,open,,old word,8,1,-1,1
+2433,verified,,open,14,1,-1,0
+2434,open,,old word,7,1,-1,1
+2435,open,,old word,6,1,-1,1
+2436,open,,old word,7,1,-1,1
+2437,open,,old word,6,1,-1,1
+2438,open,,old word,6,1,-1,1
+2439,open,,old word,6,1,-1,1
+2440,open,,old word,6,1,-1,1
+2441,open,"top block, interval",old word,5,1,-1,1
+2442,open,,old word,6,1,-1,1
+2443,open,"top block, interval",old word,5,1,-1,1
+2444,open,,old word,6,1,-1,1
+2445,open,"top block, interval",old word,5,1,-1,1
+2446,open,,old word,6,1,-1,1
+2447,verified,,open,14,1,-1,0
+2448,verified,,open,14,1,-1,0
+2449,open,,old word,6,1,-1,1
+2450,open,,old word,6,1,-1,1
+2451,open,,old word,6,1,-1,1
+2452,open,,old word,6,1,-1,1
+2453,open,"top block, interval",old word,5,1,-1,1
+2454,open,,old word,6,1,-1,1
+2455,verified,,old word,6,1,-1,1
+2456,open,"top block, interval",old word,5,1,-1,1
+2457,open,,old word,6,1,-1,1
+2458,open,"top block, interval",old word,5,1,-1,1
+2459,open,,old word,6,1,-1,1
+2460,open,,old word,7,1,-1,1
+2461,open,,old word,6,1,-1,1
+2462,open,,old word,6,1,-1,1
+2463,open,,old word,6,1,-1,1
+2464,open,,old word,6,1,-1,1
+2465,open,,old word,6,1,-1,1
+2466,verified,,open,13,1,-1,0
+2467,verified,,open,13,1,-1,0
+2468,verified,,open,13,1,-1,0
+2469,verified,,open,13,1,-1,0
+2470,verified,,open,14,1,-1,0
+2471,verified,,open,14,1,-1,0
+2472,verified,,open,15,1,-1,0
+2473,verified,,open,13,1,-1,0
+2474,verified,,open,14,1,-1,0
+2475,verified,,open,14,1,-1,0
+2476,verified,,open,14,1,-1,0
+2477,verified,,open,14,1,-1,0
+2478,verified,,open,14,1,-1,0
+2479,verified,,open,14,1,-1,0
+2480,verified,,open,14,1,-1,0
+2481,verified,,open,14,1,-1,0
+2482,verified,,open,14,1,-1,0
+2483,verified,,open,14,1,-1,0
+2484,verified,,open,16,1,-1,0
+2485,open,,old word,7,1,-1,1
+2486,verified,,open,14,1,-1,0
+2487,verified,,open,15,1,-1,0
+2488,verified,,open,15,1,-1,0
+2489,verified,,open,14,1,-1,0
+2490,verified,,open,15,1,-1,0
+2491,verified,,open,14,1,-1,0
+2492,verified,,open,14,1,-1,0
+2493,open,,old word,6,1,-1,1
+2494,open,,old word,6,1,-1,1
+2495,open,,old word,6,1,-1,1
+2496,open,,old word,6,1,-1,1
+2497,open,,old word,6,1,-1,1
+2498,open,"top block, interval",old word,5,1,-1,1
+2499,open,,old word,6,1,-1,1
+2500,verified,,old word,6,1,-1,1
+2501,open,"top block, interval",old word,5,1,-1,1
+2502,open,,old word,6,1,-1,1
+2503,open,"top block, interval",old word,5,1,-1,1
+2504,open,,old word,7,1,-1,1
+2505,open,,old word,7,1,-1,1
+2506,open,,old word,7,1,-1,1
+2507,open,,old word,6,1,-1,1
+2508,open,,old word,6,1,-1,1
+2509,verified,,old word,7,1,-1,1
+2510,open,,old word,6,1,-1,1
+2511,open,,old word,6,1,-1,1
+2512,verified,,open,14,1,-1,0
+2513,verified,,open,14,1,-1,0
+2514,verified,,open,14,1,-1,0
+2515,open,,old word,7,1,-1,1
+2516,open,,old word,7,1,-1,1
+2517,verified,,old word,7,1,-1,1
+2518,open,,old word,7,1,-1,1
+2519,verified,,open,14,1,-1,0
+2520,verified,,open,14,1,-1,0
+2521,verified,,open,14,1,-1,0
+2522,verified,,open,14,1,-1,0
+2523,verified,,open,15,1,-1,0
+2524,verified,,open,17,1,-1,0
+2525,open,,old word,6,1,-1,1
+2526,open,,old word,6,1,-1,1
+2527,open,,old word,6,1,-1,1
+2528,open,,old word,6,1,-1,1
+2529,open,"top block, interval",old word,5,1,-1,1
+2530,open,"top block, interval",old word,5,1,-1,1
+2531,open,,old word,6,1,-1,1
+2532,open,,old word,6,1,-1,1
+2533,open,"top block, interval",old word,5,1,-1,1
+2534,open,,old word,7,1,-1,1
+2535,open,,old word,7,1,-1,1
+2536,open,,old word,7,1,-1,1
+2537,open,,old word,7,1,-1,1
+2538,open,,old word,7,1,-1,1
+2539,open,,old word,7,1,-1,1
+2540,open,,old word,7,1,-1,1
+2541,open,,old word,7,1,-1,1
+2542,open,,old word,7,1,-1,1
+2543,open,,old word,7,1,-1,1
+2544,verified,,open,14,1,-1,0
+2545,verified,,open,14,1,-1,0
+2546,verified,,open,14,1,-1,0
+2547,verified,,open,16,1,-1,0
+2548,open,,old word,7,1,-1,1
+2549,open,,old word,7,1,-1,1
+2550,open,,old word,6,1,-1,1
+2551,open,,old word,6,1,-1,1
+2552,open,,old word,7,1,-1,1
+2553,open,,old word,6,1,-1,1
+2554,open,,old word,6,1,-1,1
+2555,open,"top block, interval",old word,5,1,-1,1
+2556,open,,old word,6,1,-1,1
+2557,open,"top block, interval",old word,5,1,-1,1
+2558,open,"top block, interval",old word,5,1,-1,1
+2559,open,,old word,6,1,-1,1
+2560,open,,old word,6,1,-1,1
+2561,verified,,open,14,1,-1,0
+2562,verified,,open,15,1,-1,0
+2563,open,,old word,7,1,-1,1
+2564,open,,old word,7,1,-1,1
+2565,open,,old word,7,1,-1,1
+2566,open,,old word,6,1,-1,1
+2567,open,,old word,7,1,-1,1
+2568,open,,old word,6,1,-1,1
+2569,open,,old word,6,1,-1,1
+2570,verified,,open,13,1,-1,0
+2571,verified,,open,13,1,-1,0
+2572,verified,,open,13,1,-1,0
+2573,verified,,open,14,1,-1,0
+2574,verified,,open,14,1,-1,0
+2575,verified,,open,14,1,-1,0
+2576,verified,,open,13,1,-1,0
+2577,verified,,open,13,1,-1,0
+2578,verified,,open,13,1,-1,0
+2579,verified,,open,14,1,-1,0
+2580,verified,,open,14,1,-1,0
+2581,verified,,open,14,1,-1,0
+2582,verified,,open,13,1,-1,0
+2583,verified,,open,14,1,-1,0
+2584,verified,,open,14,1,-1,0
+2585,verified,,open,14,1,-1,0
+2586,verified,,open,14,1,-1,0
+2587,verified,,open,14,1,-1,0
+2588,verified,,open,14,1,-1,0
+2589,verified,,open,13,1,-1,0
+2590,verified,,open,14,1,-1,0
+2591,verified,,open,14,1,-1,0
+2592,verified,,open,14,1,-1,0
+2593,verified,,open,14,1,-1,0
+2594,verified,,open,14,1,-1,0
+2595,verified,,open,14,1,-1,0
+2596,verified,,open,13,1,-1,0
+2597,verified,,open,14,1,-1,0
+2598,verified,,open,14,1,-1,0
+2599,verified,,open,13,1,-1,0
+2600,verified,,open,14,1,-1,0
+2601,open,,old word,7,1,-1,1
+2602,open,,old word,7,1,-1,1
+2603,verified,,open,16,1,-1,0
+2604,verified,,open,14,1,-1,0
+2605,verified,,replacement,15,1,-1,0
+2606,verified,,replacement,15,1,-1,0
+2607,verified,,open,16,1,-1,0
+2608,verified,,replacement,16,1,-1,0
+2609,verified,,replacement,16,1,-1,0
+2610,verified,,replacement,15,1,-1,0
+2611,verified,,open,14,1,-1,0
+2612,verified,,replacement,15,1,-1,0
+2613,verified,,open,14,1,-1,0
+2614,verified,,replacement,17,1,-1,0
+2615,verified,,open,17,1,-1,0
+2616,open,,old word,7,1,-1,1
+2617,open,,old word,7,1,-1,1
+2618,open,,old word,7,1,-1,1
+2619,open,,old word,6,1,-1,1
+2620,open,,old word,6,1,-1,1
+2621,verified,,open,14,1,-1,0
+2622,verified,,open,14,1,-1,0
+2623,verified,,open,14,1,-1,0
+2624,open,,old word,7,1,-1,1
+2625,open,,old word,7,1,-1,1
+2626,verified,,open,16,1,-1,0
+2627,verified,,open,16,1,-1,0
+2628,open,,old word,7,1,-1,1
+2629,verified,,open,16,1,-1,0
+2630,verified,,open,16,1,-1,0
+2631,verified,,open,14,1,-1,0
+2632,verified,,open,14,1,-1,0
+2633,verified,,open,14,1,-1,0
+2634,verified,,open,14,1,-1,0
+2635,verified,,open,16,1,-1,0
+2636,verified,,open,16,1,-1,0
+2637,verified,,open,16,1,-1,0
+2638,verified,,open,17,1,-1,0
+2639,open,,old word,7,1,-1,1
+2640,open,,old word,7,1,-1,1
+2641,open,,old word,7,1,-1,1
+2642,open,,old word,6,1,-1,1
+2643,open,,old word,7,1,-1,1
+2644,open,,old word,6,1,-1,1
+2645,open,,old word,6,1,-1,1
+2646,open,,old word,6,1,-1,1
+2647,open,,old word,6,1,-1,1
+2648,open,"top block, interval",old word,5,1,-1,1
+2649,open,"top block, interval",old word,5,1,-1,1
+2650,open,,old word,6,1,-1,1
+2651,open,,old word,6,1,-1,1
+2652,open,,old word,6,1,-1,1
+2653,open,"top block, interval",old word,5,1,-1,1
+2654,verified,,open,16,1,-1,0
+2655,verified,,open,16,1,-1,0
+2656,verified,,replacement,16,1,-1,0
+2657,open,,old word,7,1,-1,1
+2658,open,,old word,6,1,-1,1
+2659,open,,old word,6,1,-1,1
+2660,open,,old word,6,1,-1,1
+2661,open,,old word,7,1,-1,1
+2662,open,,old word,7,1,-1,1
+2663,open,,old word,7,1,-1,1
+2664,open,,old word,6,1,-1,1
+2665,open,,old word,6,1,-1,1
+2666,open,,old word,6,1,-1,1
+2667,open,,old word,7,1,-1,1
+2668,open,,old word,7,1,-1,1
+2669,verified,,open,14,1,-1,0
+2670,verified,,open,14,1,-1,0
+2671,verified,,open,13,1,-1,0
+2672,verified,,open,14,1,-1,0
+2673,verified,,open,14,1,-1,0
+2674,verified,,open,14,1,-1,0
+2675,verified,,open,14,1,-1,0
+2676,verified,,open,14,1,-1,0
+2677,verified,,open,14,1,-1,0
+2678,verified,,open,14,1,-1,0
+2679,verified,,open,14,1,-1,0
+2680,verified,,open,14,1,-1,0
+2681,verified,,open,14,1,-1,0
+2682,verified,,open,13,1,-1,0
+2683,verified,,open,14,1,-1,0
+2684,verified,,open,14,1,-1,0
+2685,verified,,open,14,1,-1,0
+2686,verified,,open,14,1,-1,0
+2687,verified,,open,14,1,-1,0
+2688,verified,,open,14,1,-1,0
+2689,verified,,open,14,1,-1,0
+2690,verified,,open,14,1,-1,0
+2691,verified,,open,14,1,-1,0
+2692,verified,,open,14,1,-1,0
+2693,open,,old word,7,1,-1,1
+2694,open,,old word,7,1,-1,1
+2695,verified,,open,14,1,-1,0
+2696,verified,,open,14,1,-1,0
+2697,verified,,open,14,1,-1,0
+2698,verified,,open,14,1,-1,0
+2699,verified,,open,14,1,-1,0
+2700,open,,old word,6,1,-1,1
+2701,open,,old word,6,1,-1,1
+2702,open,,old word,6,1,-1,1
+2703,open,,old word,6,1,-1,1
+2704,open,,old word,6,1,-1,1
+2705,open,"top block, interval",old word,5,1,-1,1
+2706,open,"top block, interval",old word,5,1,-1,1
+2707,open,,old word,6,1,-1,1
+2708,open,,old word,6,1,-1,1
+2709,open,"top block, interval",old word,5,1,-1,1
+2710,open,,old word,7,1,-1,1
+2711,open,,old word,7,1,-1,1
+2712,open,,old word,7,1,-1,1
+2713,open,,old word,6,1,-1,1
+2714,open,,old word,6,1,-1,1
+2715,verified,,open,14,1,-1,0
+2716,verified,,open,14,1,-1,0
+2717,verified,,open,14,1,-1,0
+2718,verified,,open,14,1,-1,0
+2719,open,,old word,7,1,-1,1
+2720,verified,,open,14,1,-1,0
+2721,verified,,open,14,1,-1,0
+2722,verified,,open,14,1,-1,0
+2723,verified,,open,16,1,-1,0
+2724,verified,,open,17,1,-1,0
+2725,open,,old word,7,1,-1,1
+2726,open,,old word,7,1,-1,1
+2727,open,,old word,7,1,-1,1
+2728,open,,old word,6,1,-1,1
+2729,open,,old word,7,1,-1,1
+2730,open,,old word,6,1,-1,1
+2731,open,,old word,6,1,-1,1
+2732,open,,old word,6,1,-1,1
+2733,verified,,old word,6,1,-1,1
+2734,open,,old word,6,1,-1,1
+2735,open,"top block, interval",old word,5,1,-1,1
+2736,open,,old word,6,1,-1,1
+2737,open,,old word,6,1,-1,1
+2738,open,"top block, interval",old word,5,1,-1,1
+2739,open,"top block, interval",old word,5,1,-1,1
+2740,open,,old word,7,1,-1,1
+2741,open,,old word,7,1,-1,1
+2742,open,,old word,7,1,-1,1
+2743,open,,old word,7,1,-1,1
+2744,open,,old word,7,1,-1,1
+2745,open,,open,9,1,-1,0
+2746,open,,old word,7,1,-1,1
+2747,open,,open,9,1,-1,0
+2748,open,,open,9,1,-1,0
+2749,open,,open,9,1,-1,0
+2750,open,,open,9,1,-1,0
+2751,open,,open,9,1,-1,0
+2752,open,,old word,9,2,-1,1
+2753,verified,,old word,8,2,-1,1
+2754,open,,old word,7,1,-1,1
+2755,open,,old word,6,1,-1,1
+2756,open,,old word,6,1,-1,1
+2757,open,,old word,6,1,-1,1
+2758,open,,old word,7,1,-1,1
+2759,open,,old word,6,1,-1,1
+2760,verified,,open,14,1,-1,0
+2761,open,,old word,7,1,-1,1
+2762,verified,,open,14,1,-1,0
+2763,verified,,open,15,1,-1,0
+2764,verified,,open,16,1,-1,0
+2765,verified,,open,16,1,-1,0
+2766,verified,,open,16,1,-1,0
+2767,open,,old word,7,1,-1,1
+2768,verified,,open,15,1,-1,0
+2769,verified,,replacement,13,1,-1,0
+2770,verified,,replacement,14,1,-1,0
+2771,verified,,replacement,14,1,-1,0
+2772,verified,,open,14,1,-1,0
+2773,verified,,open,14,1,-1,0
+2774,verified,,open,14,1,-1,0
+2775,verified,,open,14,1,-1,0
+2776,verified,,open,14,1,-1,0
+2777,verified,,open,14,1,-1,0
+2778,verified,,open,14,1,-1,0
+2779,open,,old word,7,1,-1,1
+2780,open,,old word,7,1,-1,1
+2781,open,,old word,7,1,-1,1
+2782,open,,old word,6,1,-1,1
+2783,open,,old word,6,1,-1,1
+2784,open,,old word,6,1,-1,1
+2785,open,"top block, interval",old word,5,1,-1,1
+2786,open,"top block, interval",old word,5,1,-1,1
+2787,open,,old word,7,1,-1,1
+2788,open,,old word,8,1,-1,1
+2789,open,,old word,7,1,-1,1
+2790,open,,old word,7,1,-1,1
+2791,open,,old word,7,1,-1,1
+2792,open,,old word,7,1,-1,1
+2793,open,,old word,7,1,-1,1
+2794,open,,old word,7,1,-1,1
+2795,open,,old word,7,1,-1,1
+2796,open,,old word,7,1,-1,1
+2797,open,,old word,6,1,-1,1
+2798,open,,old word,6,1,-1,1
+2799,open,,old word,6,1,-1,1
+2800,open,,old word,6,1,-1,1
+2801,open,,old word,7,1,-1,1
+2802,open,,old word,7,1,-1,1
+2803,open,,old word,7,1,-1,1
+2804,open,,old word,7,1,-1,1
+2805,open,,old word,7,1,-1,1
+2806,open,,old word,7,1,-1,1
+2807,open,,old word,7,1,-1,1
+2808,open,,old word,7,1,-1,1
+2809,open,,old word,7,1,-1,1
+2810,open,,old word,7,1,-1,1
+2811,open,,old word,7,1,-1,1
+2812,open,,old word,7,1,-1,1
+2813,open,,open,9,1,-1,0
+2814,open,,open,9,1,-1,0
+2815,open,,old word,7,1,-1,1
+2816,open,,open,9,1,-1,0
+2817,open,,open,9,1,-1,0
+2818,open,,open,9,1,-1,0
+2819,open,,old word,8,1,-1,1
+2820,open,,old word,8,1,-1,1
+2821,open,,open,9,1,-1,0
+2822,open,,open,9,1,-1,0
+2823,verified,,open,14,1,-1,0
+2824,verified,,open,14,1,-1,0
+2825,verified,,open,14,1,-1,0
+2826,verified,,open,14,1,-1,0
+2827,verified,,open,14,1,-1,0
+2828,open,,old word,6,1,-1,1
+2829,open,,old word,6,1,-1,1
+2830,open,,old word,6,1,-1,1
+2831,open,"top block, interval",old word,5,1,-1,1
+2832,open,,old word,6,1,-1,1
+2833,open,,old word,6,1,-1,1
+2834,open,"top block, interval",old word,5,1,-1,1
+2835,verified,,open,15,1,-1,0
+2836,open,,old word,6,1,-1,1
+2837,open,,old word,7,1,-1,1
+2838,open,,old word,6,1,-1,1
+2839,verified,,replacement,14,1,-1,0
+2840,verified,,open,13,1,-1,0
+2841,verified,,open,13,1,-1,0
+2842,verified,,open,14,1,-1,0
+2843,verified,,open,14,1,-1,0
+2844,verified,,open,14,1,-1,0
+2845,verified,,open,14,1,-1,0
+2846,verified,,open,14,1,-1,0
+2847,verified,,open,13,1,-1,0
+2848,verified,,open,13,1,-1,0
+2849,verified,,open,13,1,-1,0
+2850,verified,,open,14,1,-1,0
+2851,verified,,open,14,1,-1,0
+2852,verified,,open,14,1,-1,0
+2853,verified,,open,14,1,-1,0
+2854,verified,,open,14,1,-1,0
+2855,verified,,open,13,1,-1,0
+2856,verified,,open,13,1,-1,0
+2857,verified,,open,14,1,-1,0
+2858,verified,,open,14,1,-1,0
+2859,verified,,open,14,1,-1,0
+2860,verified,,open,14,1,-1,0
+2861,verified,,open,14,1,-1,0
+2862,verified,,open,14,1,-1,0
+2863,verified,,open,14,1,-1,0
+2864,verified,,open,13,1,-1,0
+2865,verified,,open,13,1,-1,0
+2866,verified,,open,14,1,-1,0
+2867,verified,,open,14,1,-1,0
+2868,verified,,open,14,1,-1,0
+2869,verified,,open,14,1,-1,0
+2870,verified,,open,14,1,-1,0
+2871,verified,,open,14,1,-1,0
+2872,verified,,open,14,1,-1,0
+2873,verified,,open,14,1,-1,0
+2874,verified,,open,14,1,-1,0
+2875,verified,,open,15,1,-1,0
+2876,verified,,open,14,1,-1,0
+2877,verified,,open,15,1,-1,0
+2878,verified,,replacement,14,1,-1,0
+2879,open,,old word,7,1,-1,1
+2880,verified,,open,15,1,-1,0
+2881,verified,,open,14,1,-1,0
+2882,verified,,open,14,1,-1,0
+2883,open,,old word,7,1,-1,1
+2884,open,,old word,7,1,-1,1
+2885,open,,old word,6,1,-1,1
+2886,open,,old word,6,1,-1,1
+2887,open,,old word,7,1,-1,1
+2888,open,,old word,6,1,-1,1
+2889,open,,old word,6,1,-1,1
+2890,open,,old word,7,1,-1,1
+2891,open,,old word,7,1,-1,1
+2892,open,,old word,6,1,-1,1
+2893,open,,old word,6,1,-1,1
+2894,verified,,open,14,1,-1,0
+2895,open,,old word,7,1,-1,1
+2896,open,,old word,7,1,-1,1
+2897,open,,old word,7,1,-1,1
+2898,open,,old word,7,1,-1,1
+2899,open,,old word,7,1,-1,1
+2900,verified,,open,14,1,-1,0
+2901,verified,,open,15,1,-1,0
+2902,verified,,open,16,1,-1,0
+2903,verified,,open,16,1,-1,0
+2904,verified,,open,16,1,-1,0
+2905,open,,old word,7,1,-1,1
+2906,verified,,open,14,1,-1,0
+2907,verified,,open,14,1,-1,0
+2908,verified,,open,14,1,-1,0
+2909,open,,old word,6,1,-1,1
+2910,open,,old word,6,1,-1,1
+2911,open,,old word,7,1,-1,1
+2912,open,,old word,6,1,-1,1
+2913,open,,old word,6,1,-1,1
+2914,open,,old word,6,1,-1,1
+2915,open,"top block, interval",old word,5,1,-1,1
+2916,open,,old word,6,1,-1,1
+2917,open,"top block, interval",old word,5,1,-1,1
+2918,open,,old word,9,2,-1,1
+2919,open,,replacement,9,2,-1,0
+2920,open,,old word,9,2,-1,1
+2921,open,,old word,8,2,-1,1
+2922,open,,old word,7,1,-1,1
+2923,open,,old word,7,1,-1,1
+2924,open,,old word,6,1,-1,1
+2925,open,,old word,6,1,-1,1
+2926,open,,old word,7,1,-1,1
+2927,open,,old word,6,1,-1,1
+2928,open,,old word,7,1,-1,1
+2929,open,,old word,8,2,-1,1
+2930,open,,old word,7,1,-1,1
+2931,open,,old word,7,1,-1,1
+2932,open,,old word,6,1,-1,1
+2933,open,,old word,6,1,-1,1
+2934,open,,old word,7,1,-1,1
+2935,open,,old word,6,1,-1,1
+2936,open,,old word,6,1,-1,1
+2937,open,,old word,7,1,-1,1
+2938,open,,old word,7,1,-1,1
+2939,verified,,open,14,1,-1,0
+2940,verified,,open,14,1,-1,0
+2941,verified,,open,14,1,-1,0
+2942,verified,,open,14,1,-1,0
+2943,verified,,open,14,1,-1,0
+2944,verified,,open,14,1,-1,0
+2945,verified,,replacement,15,1,-1,0
+2946,verified,,open,14,1,-1,0
+2947,open,,old word,7,1,-1,1
+2948,open,,old word,7,1,-1,1
+2949,open,,old word,7,1,-1,1
+2950,open,,old word,7,1,-1,1
+2951,open,,old word,7,1,-1,1
+2952,verified,,open,15,1,-1,0
+2953,verified,,open,16,1,-1,0
+2954,verified,,open,16,1,-1,0
+2955,verified,,open,14,1,-1,0
+2956,verified,,open,14,1,-1,0
+2957,verified,,open,15,1,-1,0
+2958,verified,,open,16,1,-1,0
+2959,verified,,open,16,1,-1,0
+2960,verified,,open,15,1,-1,0
+2961,verified,,open,15,1,-1,0
+2962,verified,,open,14,1,-1,0
+2963,verified,,open,14,1,-1,0
+2964,verified,,open,16,1,-1,0
+2965,verified,,open,16,1,-1,0
+2966,verified,,open,15,1,-1,0
+2967,verified,,open,15,1,-1,0
+2968,verified,,open,16,1,-1,0
+2969,verified,,open,16,1,-1,0
+2970,verified,,open,16,1,-1,0
+2971,verified,,open,16,1,-1,0
+2972,verified,,open,16,1,-1,0
+2973,verified,,open,16,1,-1,0
+2974,verified,,replacement,15,1,-1,0
+2975,verified,,open,14,1,-1,0
+2976,verified,,open,15,1,-1,0
+2977,verified,,open,16,1,-1,0
+2978,verified,,open,16,1,-1,0
+2979,verified,,open,16,1,-1,0
+2980,verified,,open,16,1,-1,0
+2981,verified,,open,16,1,-1,0
+2982,verified,,open,16,1,-1,0
+2983,verified,,open,16,1,-1,0
+2984,open,,replacement,9,2,-1,0
+2985,open,,old word,7,1,-1,1
+2986,open,,old word,6,1,-1,1
+2987,open,,old word,6,1,-1,1
+2988,open,,old word,6,1,-1,1
+2989,open,,old word,6,1,-1,1
+2990,verified,,open,14,1,-1,0
+2991,open,,old word,7,1,-1,1
+2992,verified,,open,14,1,-1,0
+2993,verified,,open,14,1,-1,0
+2994,verified,,open,15,1,-1,0
+2995,verified,,open,15,1,-1,0
+2996,verified,,open,16,1,-1,0
+2997,verified,,open,16,1,-1,0
+2998,verified,,open,16,1,-1,0
+2999,open,,old word,7,1,-1,1
+3000,verified,,open,13,1,-1,0
+3001,verified,,open,14,1,-1,0
+3002,verified,,open,14,1,-1,0
+3003,verified,,open,14,1,-1,0
+3004,open,,old word,6,1,-1,1
+3005,open,,old word,6,1,-1,1
+3006,open,,old word,6,1,-1,1
+3007,open,,old word,6,1,-1,1
+3008,open,,old word,6,1,-1,1
+3009,open,"top block, interval",old word,5,1,-1,1
+3010,open,"top block, interval",old word,5,1,-1,1
+3011,open,,old word,7,1,-1,1
+3012,open,,old word,8,1,-1,1
+3013,open,,old word,7,1,-1,1
+3014,open,,old word,7,1,-1,1
+3015,open,,old word,7,1,-1,1
+3016,open,,old word,7,1,-1,1
+3017,open,,old word,7,1,-1,1
+3018,open,,old word,7,1,-1,1
+3019,open,,old word,7,1,-1,1
+3020,open,,old word,6,1,-1,1
+3021,open,,old word,6,1,-1,1
+3022,open,,old word,7,1,-1,1
+3023,open,,old word,7,1,-1,1
+3024,open,,old word,7,1,-1,1
+3025,open,,old word,7,1,-1,1
+3026,open,,old word,6,1,-1,1
+3027,open,,old word,6,1,-1,1
+3028,open,,old word,6,1,-1,1
+3029,open,,old word,6,1,-1,1
+3030,verified,,open,15,1,-1,0
+3031,verified,,open,15,1,-1,0
+3032,verified,,open,15,1,-1,0
+3033,verified,,replacement,14,1,-1,0
+3034,open,,old word,7,1,-1,1
+3035,open,,old word,7,1,-1,1
+3036,open,,old word,7,1,-1,1
+3037,open,,old word,6,1,-1,1
+3038,open,,old word,6,1,-1,1
+3039,open,,old word,6,1,-1,1
+3040,open,,old word,6,1,-1,1
+3041,open,,old word,7,1,-1,1
+3042,open,,old word,7,1,-1,1
+3043,open,,old word,7,1,-1,1
+3044,open,,old word,7,1,-1,1
+3045,verified,,old word,7,1,-1,1
+3046,open,,old word,7,1,-1,1
+3047,open,,old word,7,1,-1,1
+3048,open,,old word,7,1,-1,1
+3049,open,,old word,7,1,-1,1
+3050,open,,old word,7,1,-1,1
+3051,open,,old word,7,1,-1,1
+3052,open,,old word,7,1,-1,1
+3053,open,,old word,6,1,-1,1
+3054,open,,old word,6,1,-1,1
+3055,open,,old word,7,1,-1,1
+3056,open,,old word,7,1,-1,1
+3057,open,,old word,7,1,-1,1
+3058,open,,old word,7,1,-1,1
+3059,open,,old word,7,1,-1,1
+3060,open,,old word,7,1,-1,1
+3061,open,,old word,7,1,-1,1
+3062,verified,,open,14,1,-1,0
+3063,verified,,open,14,1,-1,0
+3064,open,,old word,7,1,-1,1
+3065,open,,old word,6,1,-1,1
+3066,open,,old word,7,1,-1,1
+3067,open,,old word,6,1,-1,1
+3068,open,,old word,6,1,-1,1
+3069,open,,old word,6,1,-1,1
+3070,open,,old word,6,1,-1,1
+3071,open,,old word,6,1,-1,1
+3072,open,"top block, interval",old word,5,1,-1,1
+3073,open,,old word,6,1,-1,1
+3074,verified,,old word,6,1,-1,1
+3075,open,"top block, interval",old word,5,1,-1,1
+3076,open,,old word,6,1,-1,1
+3077,open,,old word,6,1,-1,1
+3078,open,"top block, interval",old word,5,1,-1,1
+3079,open,,old word,7,1,-1,1
+3080,open,,old word,7,1,-1,1
+3081,open,,old word,6,1,-1,1
+3082,open,,old word,6,1,-1,1
+3083,open,,old word,7,1,-1,1
+3084,open,,old word,6,1,-1,1
+3085,open,,old word,6,1,-1,1
+3086,verified,,open,14,1,-1,0
+3087,verified,,open,14,1,-1,0
+3088,verified,,open,14,1,-1,0
+3089,open,,old word,7,1,-1,1
+3090,open,,old word,7,1,-1,1
+3091,open,,old word,7,1,-1,1
+3092,verified,,open,14,1,-1,0
+3093,verified,,open,14,1,-1,0
+3094,verified,,open,14,1,-1,0
+3095,verified,,open,14,1,-1,0
+3096,verified,,open,15,1,-1,0
+3097,verified,,open,16,1,-1,0
+3098,open,,old word,7,1,-1,1
+3099,open,,old word,7,1,-1,1
+3100,open,,old word,7,1,-1,1
+3101,open,,old word,6,1,-1,1
+3102,open,,old word,7,1,-1,1
+3103,open,,old word,6,1,-1,1
+3104,open,"top block, interval",old word,5,1,-1,1
+3105,open,,old word,6,1,-1,1
+3106,open,,old word,6,1,-1,1
+3107,open,,old word,6,1,-1,1
+3108,open,"top block, interval",old word,5,1,-1,1
+3109,open,"top block, interval",old word,5,1,-1,1
+3110,verified,,open,16,1,-1,0
+3111,verified,,open,16,1,-1,0
+3112,open,,old word,7,1,-1,1
+3113,open,,old word,7,1,-1,1
+3114,open,,old word,7,1,-1,1
+3115,open,,old word,7,1,-1,1
+3116,open,,old word,7,1,-1,1
+3117,open,,old word,7,1,-1,1
+3118,open,,open,9,1,-1,0
+3119,open,,open,9,1,-1,0
+3120,open,,old word,7,1,-1,1
+3121,open,,open,9,1,-1,0
+3122,open,,open,9,1,-1,0
+3123,open,,open,9,1,-1,0
+3124,open,,open,9,1,-1,0
+3125,open,,open,9,1,-1,0
+3126,open,,open,9,1,-1,0
+3127,open,,old word,7,1,-1,1
+3128,open,,old word,6,1,-1,1
+3129,open,,old word,6,1,-1,1
+3130,open,,old word,6,1,-1,1
+3131,open,,old word,6,1,-1,1
+3132,open,,old word,7,1,-1,1
+3133,open,,old word,6,1,-1,1
+3134,verified,,open,14,1,-1,0
+3135,open,,old word,7,1,-1,1
+3136,open,,old word,7,1,-1,1
+3137,open,,old word,7,1,-1,1
+3138,verified,,open,14,1,-1,0
+3139,verified,,open,14,1,-1,0
+3140,verified,,open,15,1,-1,0
+3141,verified,,open,16,1,-1,0
+3142,verified,,open,16,1,-1,0
+3143,verified,,open,16,1,-1,0
+3144,open,,old word,7,1,-1,1
+3145,verified,,open,15,1,-1,0
+3146,verified,,replacement,13,1,-1,0
+3147,verified,,open,13,1,-1,0
+3148,verified,,open,13,1,-1,0
+3149,verified,,replacement,14,1,-1,0
+3150,verified,,open,14,1,-1,0
+3151,verified,,open,14,1,-1,0
+3152,verified,,open,14,1,-1,0
+3153,verified,,open,14,1,-1,0
+3154,verified,,open,14,1,-1,0
+3155,open,,old word,6,1,-1,1
+3156,open,,old word,6,1,-1,1
+3157,open,,old word,6,1,-1,1
+3158,open,"top block, interval",old word,5,1,-1,1
+3159,verified,,old word,6,1,-1,1
+3160,open,"top block, interval",old word,5,1,-1,1
+3161,open,,old word,7,1,-1,1
+3162,open,,old word,8,1,-1,1
+3163,verified,,replacement,14,1,-1,0
+3164,open,,old word,7,1,-1,1
+3165,open,,old word,7,1,-1,1
+3166,open,,old word,7,1,-1,1
+3167,open,,old word,7,1,-1,1
+3168,open,,old word,7,1,-1,1
+3169,open,,old word,7,1,-1,1
+3170,open,,old word,7,1,-1,1
+3171,open,,old word,6,1,-1,1
+3172,open,,old word,6,1,-1,1
+3173,open,,old word,6,1,-1,1
+3174,open,,old word,7,1,-1,1
+3175,open,,old word,7,1,-1,1
+3176,open,,old word,7,1,-1,1
+3177,open,,old word,7,1,-1,1
+3178,open,,old word,7,1,-1,1
+3179,open,,old word,7,1,-1,1
+3180,open,,old word,7,1,-1,1
+3181,open,,old word,6,1,-1,1
+3182,open,,old word,6,1,-1,1
+3183,verified,,old word,6,1,-1,1
+3184,open,,old word,7,1,-1,1
+3185,open,,old word,6,1,-1,1
+3186,open,,old word,7,1,-1,1
+3187,verified,,old word,6,1,-1,1
+3188,verified,,old word,6,1,-1,1
+3189,open,,old word,6,1,-1,1
+3190,verified,,old word,7,1,-1,1
+3191,verified,,old word,6,1,-1,1
+3192,verified,,old word,7,1,-1,1
+3193,verified,,old word,6,1,-1,1
+3194,open,,old word,7,1,-1,1
+3195,verified,,old word,7,1,-1,1
+3196,open,,old word,6,1,-1,1
+3197,verified,,old word,7,1,-1,1
+3198,open,,old word,6,1,-1,1
+3199,verified,,old word,7,1,-1,1
+3200,verified,,old word,7,1,-1,1
+3201,open,,old word,6,1,-1,1
+3202,open,,old word,6,1,-1,1
+3203,verified,,old word,6,1,-1,1
+3204,open,,old word,7,1,-1,1
+3205,verified,,old word,7,1,-1,1
+3206,open,,old word,6,1,-1,1
+3207,open,,old word,7,1,-1,1
+3208,open,,old word,7,1,-1,1
+3209,verified,,old word,8,1,-1,1
+3210,open,,old word,7,1,-1,1
+3211,verified,,old word,8,2,-1,1
+3212,open,,old word,6,1,-1,1
+3213,verified,,old word,7,1,-1,1
+3214,verified,,old word,6,1,-1,1
+3215,verified,,old word,7,1,-1,1
+3216,verified,,old word,6,1,-1,1
+3217,open,,old word,7,1,-1,1

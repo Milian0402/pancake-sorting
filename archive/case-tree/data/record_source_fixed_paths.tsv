@@ -1,0 +1,309 @@
+id	status	depth	path	generated	stage	seconds
+3-1a-p	pass	3	8,7,2	265	deepen	1.2834e-05
+3-1a-q	pass	7	2,11,9,2,9,3,4	22317	deepen	0.000805083
+3-1a-t	pass	6	4,8,4,9,5,6	7620	deepen	0.000264542
+3-1a-w	pass	3	6,5,7	246	deepen	9.083e-06
+3-1a-y	pass	3	6,5,7	186	deepen	8.417e-06
+3-1a-aa	pass	3	6,5,9	248	deepen	6e-06
+3-1b-p	pass	3	6,5,2	230	deepen	9.75e-06
+3-1b-q	pass	7	2,11,9,2,9,5,2	21887	deepen	0.000730042
+3-1b-t	pass	3	4,3,5	209	deepen	8.291e-06
+3-1b-u	pass	7	8,2,11,3,6,3,7	37637	deepen	0.00123925
+3-1b-w	pass	3	4,3,7	211	deepen	8.167e-06
+3-1b-y	pass	3	4,3,7	157	deepen	5.75e-06
+3-1b-aa	pass	3	4,3,9	213	deepen	5.542e-06
+3-1b-ac-c	pass	7	6,2,9,3,4,1,5	16900	deepen	0.000561167
+3-1c-j-i-c-b	pass	7	2,10,8,2,7,3,8	120097	astar	0.00550504
+3-1c-j-i-c-e	pass	8	4,8,16,9,5,14,3,4	119462	astar	0.00549575
+3-1c-j-i-c-g	pass	7	2,8,6,2,5,3,6	70357	deepen	0.00262371
+3-1c-j-i-c-h	unresolved	0		19565021	none	0.919362
+3-1c-j-i-c-j	unresolved	0		28780444	none	2.65379
+3-1c-j-i-c-n	unresolved	0		28758121	none	2.65712
+3-1c-j-i-c-q	pass	12	5,4,9,4,10,3,3,12,5,7,11,7	2646934	beam	0.34067
+3-1c-j-i-c-r	unresolved	0		15321070	none	0.675465
+3-1c-j-i-c-t	pass	7	13,11,13,10,14,5,11	110929	astar	0.00464988
+3-1c-j-i-c-u	unresolved	0		28800970	none	2.64349
+3-1c-j-i-c-x	pass	8	10,4,16,9,9,3,10,3	124674	astar	0.00654042
+3-1c-j-i-h-a	unresolved	0		15193673	none	0.67644
+3-1c-j-i-h-b	pass	7	2,8,6,2,5,3,6	69219	deepen	0.00268863
+3-1c-j-i-h-d	unresolved	0		14785071	none	0.664306
+3-1c-j-i-h-f	unresolved	0		24648108	none	2.04227
+3-1c-j-i-h-g	unresolved	0		14975210	none	0.662843
+3-1c-j-i-h-h	pass	7	3,2,5,3,7,2,4	74879	deepen	0.00290888
+3-1c-j-i-h-i	pass	10	10,6,7,3,5,11,4,8,10,4	254080	astar	0.0211598
+3-1c-j-i-h-j	unresolved	0		14983031	none	0.665376
+3-1c-j-i-h-k	pass	7	3,2,5,3,12,5,9	74774	deepen	0.00291938
+3-1c-j-i-h-l	unresolved	0		24692966	none	2.07377
+3-1c-j-i-h-m	unresolved	0		10501705	none	0.421565
+3-1c-j-i-h-o	pass	7	3,2,5,3,12,3,9	75165	deepen	0.00289617
+3-1c-j-i-h-p	unresolved	0		24807738	none	2.08818
+3-1c-j-i-h-s	pass	8	8,4,14,9,12,6,3,8	113714	astar	0.00510637
+3-1c-x-i-b	pass	7	5,4,7,3,12,1,7	89194	deepen	0.00340054
+3-1c-x-i-d	pass	7	3,2,5,3,10,1,7	45801	deepen	0.00171112
+3-1c-x-i-g	pass	2	6,13	109	deepen	4.958e-06
+3-1c-x-i-k	pass	2	8,13	141	deepen	4.208e-06
+3-1c-x-q-b	pass	7	5,4,7,3,10,1,5	89373	deepen	0.00345746
+3-1c-x-q-d	pass	7	3,2,5,3,8,1,5	45821	deepen	0.00172492
+3-1c-x-q-g	pass	2	6,11	107	deepen	4.625e-06
+3-1c-x-q-k	pass	2	8,11	139	deepen	3.917e-06
+3-1c-x-q-l	pass	2	8,9	121	deepen	4.084e-06
+3-1c-x-q-o	pass	2	10,11	171	deepen	4.959e-06
+3-1c-ab	pass	2	11,3	135	deepen	5.834e-06
+3-1c-ac-n	pass	7	2,9,7,2,7,3,6	16212	deepen	0.000576833
+3-1c-ac-q	pass	3	4,3,5	181	deepen	6.541e-06
+3-1c-ac-s	pass	3	4,3,5	131	deepen	5.333e-06
+3-1c-ac-u	pass	3	4,3,8	184	deepen	7.167e-06
+3-1c-ac-v	pass	7	4,3,6,3,8,3,6	20253	deepen	0.000671166
+3-1c-ac-w-g	pass	7	2,1,4,3,6,3,4	7327	deepen	0.000285833
+3-3a-o	pass	2	10,11	141	deepen	6.333e-06
+3-3a-r-b	pass	5	8,2,9,1,2	5622	deepen	0.000197583
+3-3a-r-n	unresolved	0		20752987	none	1.45214
+3-3a-r-q	pass	8	7,6,9,3,10,7,11,4	172675	astar	0.0125358
+3-3a-r-u	pass	8	7,6,9,3,12,9,9,2	172783	astar	0.0137485
+3-3h-j	pass	2	8,9	97	deepen	4.917e-06
+3-3h-m-b	pass	7	4,2,11,5,1,6,5	35843	deepen	0.001509
+3-3h-m-j	pass	2	8,11	115	deepen	4.458e-06
+3-3h-m-m	pass	2	10,11	141	deepen	3.667e-06
+3-3h-m-p	unresolved	0		15109554	none	0.828247
+3-8a	pass	7	8,5,9,2,7,3,4	25944	deepen	0.000842542
+3-8b	pass	5	10,4,7,3,7	3219	deepen	0.000102083
+3-8c	unresolved	0		236213	none	0.00609429
+3-8d	unresolved	0		257113	none	0.00667138
+3-8e	unresolved	0		251812	none	0.00649042
+3-8h	pass	5	4,2,5,1,5	1116	deepen	4.0042e-05
+3-8i	unresolved	0		101311	none	0.00243104
+3-8j	pass	7	6,3,7,2,5,1,2	10600	deepen	0.000325
+3-9a	unresolved	0		267344	none	0.0069835
+3-9c	pass	5	8,2,5,3,5	2801	deepen	9.6875e-05
+3-9d	pass	5	6,2,7,5,2	2382	deepen	7.6083e-05
+3-9e	pass	5	6,2,9,7,2	2431	deepen	5.8083e-05
+3-9g	pass	5	4,2,7,3,2	1136	deepen	3.9416e-05
+3-9h	unresolved	0		104351	none	0.00252771
+3-9i	unresolved	0		103249	none	0.00240696
+3-9j	pass	5	6,2,3,1,3	1495	deepen	5.3333e-05
+8-1b-c-c	pass	5	4,2,5,3,10	4263	deepen	0.00017
+8-1b-c-f	pass	3	13,12,4	489	deepen	1.4375e-05
+8-1b-c-g	pass	5	4,2,5,3,10	4263	deepen	0.000125708
+8-1b-c-h	pass	3	11,10,4	371	deepen	1.45e-05
+8-1b-c-k	pass	5	4,2,8,6,10	4288	deepen	0.000158584
+8-1b-c-n	pass	5	4,2,10,8,10	4327	deepen	0.000144667
+8-1b-c-q	pass	5	4,2,12,10,7	4349	deepen	0.000141083
+8-1b-e-f-b	pass	6	10,9,10,5,11,4	55078	deepen	0.00234329
+8-1b-e-f-d	pass	6	8,7,8,5,9,4	31416	deepen	0.00131037
+8-1b-g-b	pass	3	13,12,2	487	deepen	1.8167e-05
+8-1b-g-c	pass	5	4,2,8,6,10	4288	deepen	0.000138916
+8-1b-g-d	pass	3	11,10,2	369	deepen	1.4625e-05
+8-1b-g-g	pass	5	7,5,8,3,10	5192	deepen	0.0001895
+8-1b-g-j	pass	3	13,12,7	492	deepen	1.3458e-05
+8-1b-g-k	pass	5	7,5,8,3,10	5192	deepen	0.00015175
+8-1b-g-m	pass	3	13,12,9	494	deepen	1.9584e-05
+8-1b-g-n	pass	5	7,5,10,5,10	5231	deepen	0.000188458
+8-1b-g-p	pass	3	11,10,11	468	deepen	1.3625e-05
+8-1b-g-q	pass	5	7,5,12,7,4	5250	deepen	0.0001705
+8-1b-h-b-j	pass	9	10,14,5,14,3,12,7,11,8	114059	astar	0.00529771
+8-1b-h-b-t	pass	9	14,13,10,8,5,13,8,10,4	113437	astar	0.00587104
+8-1b-h-d-e	pass	7	6,2,9,6,6,3,2	90710	deepen	0.003671
+8-1b-h-d-o	pass	7	3,4,1,5,12,7,9	72003	deepen	0.00324621
+8-1b-h-f-b	pass	9	10,14,5,14,3,12,7,11,8	114059	astar	0.0049435
+8-1b-h-f-d	pass	7	6,2,9,6,6,3,2	90710	deepen	0.00422296
+8-1b-h-f-n-e-b	pass	4	3,6,3,2	2173	deepen	9.6417e-05
+8-1b-h-f-n-e-y	pass	4	3,4,1,18	2147	deepen	9.0875e-05
+8-1b-h-j-f-e-b	pass	4	3,6,3,2	2173	deepen	7.425e-05
+8-1b-h-j-f-e-y	pass	4	3,4,1,18	2147	deepen	7.3083e-05
+8-1b-h-j-j-e-b	pass	4	3,6,3,2	2193	deepen	8.675e-05
+8-1b-h-j-j-e-y	pass	4	3,4,1,18	2167	deepen	8.7167e-05
+8-1b-h-j-j-s-b	pass	4	3,6,3,2	2193	deepen	9.5833e-05
+8-1b-h-j-j-s-y	pass	4	3,4,1,18	2167	deepen	8.775e-05
+8-1b-h-p-b	pass	9	14,13,10,8,5,13,8,10,4	113437	astar	0.00564104
+8-1b-h-p-d	pass	7	3,4,1,5,12,7,9	72003	deepen	0.00276533
+8-1b-j-b	pass	3	13,12,2	487	deepen	2.0209e-05
+8-1b-j-c	pass	5	4,2,10,8,10	4327	deepen	0.000159292
+8-1b-j-d	pass	3	11,10,2	369	deepen	1.4208e-05
+8-1b-j-g	pass	5	7,5,10,5,10	5231	deepen	0.000189625
+8-1b-j-j	pass	5	9,7,10,3,10	5849	deepen	0.000191125
+8-1b-j-m	pass	3	13,12,9	494	deepen	1.2583e-05
+8-1b-j-n	pass	5	9,7,10,3,10	5849	deepen	0.000158958
+8-1b-j-p	pass	3	11,10,11	468	deepen	1.375e-05
+8-1b-j-q	pass	5	9,7,12,5,2	5879	deepen	0.000191417
+8-1b-m-b	pass	3	11,10,2	446	deepen	1.5292e-05
+8-1b-m-c	pass	5	4,2,12,10,7	4349	deepen	0.000145875
+8-1b-m-d	pass	3	9,8,2	334	deepen	1.2208e-05
+8-1b-m-g	pass	5	7,5,12,7,4	5250	deepen	0.000168417
+8-1b-m-j	pass	5	9,7,12,5,2	5879	deepen	0.000158917
+8-1b-m-m	pass	5	11,9,12,3,4	6561	deepen	0.000202541
+8-1b-m-p	pass	3	9,8,11	427	deepen	1.0458e-05
+8-1b-m-q	pass	5	11,9,12,3,4	6561	deepen	0.00017875
+8-1b-o	pass	3	11,10,2	347	deepen	1.4292e-05
+8-1b-p	unresolved	0		402789	none	0.013014
+8-1b-q	pass	3	9,8,2	249	deepen	1.0167e-05
+8-1b-t	unresolved	0		431768	none	0.0134113
+8-1b-z	pass	7	1,8,5,10,3,8,2	23438	deepen	0.00086025
+8-1b-aa-c	unresolved	0		201192	none	0.00502587
+8-1c-c-c	pass	5	4,2,5,3,8	4274	deepen	0.000165667
+8-1c-c-g	pass	5	4,2,5,3,8	4274	deepen	0.000128083
+8-1c-c-k	pass	5	4,2,8,6,8	4299	deepen	0.000160708
+8-1c-c-n	pass	5	4,2,10,8,5	4334	deepen	0.000143875
+8-1c-c-q	pass	5	4,2,12,10,5	4360	deepen	0.000138667
+8-1c-g-b	pass	3	11,10,2	446	deepen	1.0958e-05
+8-1c-g-c	pass	5	4,2,8,6,8	4299	deepen	0.000114667
+8-1c-g-d	pass	3	9,8,2	334	deepen	1.4083e-05
+8-1c-g-g	pass	5	7,5,8,3,8	5190	deepen	0.00018825
+8-1c-g-j	pass	3	11,10,7	451	deepen	1.2792e-05
+8-1c-g-k	pass	5	7,5,8,3,8	5190	deepen	0.000146583
+8-1c-g-m	pass	3	9,8,9	425	deepen	1.1625e-05
+8-1c-g-n	pass	5	7,5,10,5,2	5235	deepen	0.0001625
+8-1c-g-p	pass	3	9,8,11	427	deepen	1.1583e-05
+8-1c-g-q	pass	5	7,5,12,7,2	5248	deepen	0.0001625
+8-1c-j-c	pass	5	4,2,10,8,5	4334	deepen	0.000130916
+8-1c-j-g	pass	5	7,5,10,5,2	5235	deepen	0.000146625
+8-1c-j-j	pass	5	9,7,10,3,4	5943	deepen	0.000183375
+8-1c-j-n	pass	5	9,7,10,3,4	5943	deepen	0.0001575
+8-1c-j-q	pass	5	9,7,12,5,6	5971	deepen	0.000184542
+8-1c-m-c	pass	5	4,2,12,10,5	4360	deepen	0.000129792
+8-1c-m-g	pass	5	7,5,12,7,2	5248	deepen	0.00014725
+8-1c-m-j	pass	5	9,7,12,5,6	5971	deepen	0.00015975
+8-1c-m-m	pass	5	11,9,12,3,6	6615	deepen	0.000203875
+8-1c-m-q	pass	5	11,9,12,3,6	6615	deepen	0.000175666
+8-1c-o	pass	3	9,8,2	312	deepen	1.2959e-05
+8-1c-q	pass	3	7,6,2	220	deepen	8.292e-06
+8-1c-w	pass	7	1,6,3,8,3,6,7	22980	deepen	0.000852958
+8-1c-z	pass	7	1,6,3,10,5,8,5	23292	deepen	0.000824084
+8-1c-aa-f	pass	7	5,7,3,5,7,5,2	18752	deepen	0.000576083
+8-3c	pass	5	1,9,7,3,7	1706	deepen	5.6958e-05
+8-3d	unresolved	0		268644	none	0.00716479
+8-3e	pass	5	1,7,9,5,2	1710	deepen	6.2209e-05
+8-3g	pass	5	1,7,5,1,5	973	deepen	3.3209e-05
+8-8c-a	unresolved	0		4739923	none	0.161235
+8-8c-b	pass	4	2,7,5,4	701	deepen	2.6208e-05
+8-8c-d	unresolved	0		4675093	none	0.159723
+8-8c-e	pass	4	4,7,3,2	1022	deepen	3.8084e-05
+8-8c-k	unresolved	0		4353182	none	0.144392
+8-8c-n	unresolved	0		4450443	none	0.146284
+8-8c-p	pass	8	6,3,5,3,10,7,9,6	133440	astar	0.00652675
+8-8d	unresolved	0		259050	none	0.00677538
+8-8e	unresolved	0		258597	none	0.00658825
+8-9c	pass	4	2,5,3,4	515	deepen	1.775e-05
+8-9d	unresolved	0		259599	none	0.00685
+8-9e	pass	5	1,7,9,5,2	1758	deepen	6.2542e-05
+8-9j	pass	4	2,3,1,2	347	deepen	1.1916e-05
+9-1a-b-b	pass	7	4,8,6,12,10,3,6	59551	deepen	0.00221379
+9-1a-b-f	pass	7	4,8,6,12,10,3,6	59551	deepen	0.00194888
+9-1a-b-i	pass	6	10,9,12,3,7,2	30224	deepen	0.00110667
+9-1a-b-j	unresolved	0		926440	none	0.0296965
+9-1a-b-l	pass	7	2,6,10,12,6,3,8	50645	deepen	0.00192487
+9-1a-b-m	pass	6	8,7,12,5,7,4	25127	deepen	0.00085
+9-1a-b-n	pass	7	2,6,10,10,4,3,6	28780	deepen	0.00110088
+9-1a-b-p	pass	6	8,7,10,3,5,9	25163	deepen	0.00094525
+9-1a-b-q	pass	7	2,13,7,5,10,3,6	52137	deepen	0.00185567
+9-1a-f-b	unresolved	0		926440	none	0.0291942
+9-1a-f-c	pass	4	3,5,9,6	989	deepen	3.7834e-05
+9-1a-f-f	pass	7	6,2,12,7,2,9,4	68137	deepen	0.00250371
+9-1a-f-j	pass	7	6,2,12,7,2,9,4	68137	deepen	0.002255
+9-1a-f-l	unresolved	0		967089	none	0.0316579
+9-1a-f-m	pass	6	8,7,12,5,9,6	25089	deepen	0.000936333
+9-1a-f-n	unresolved	0		581393	none	0.0169941
+9-1a-f-q	unresolved	0		945480	none	0.0302831
+9-1a-h-b	pass	7	2,6,10,12,6,3,8	50645	deepen	0.00191187
+9-1a-h-e	pass	6	8,7,12,5,9,2	25501	deepen	0.000875875
+9-1a-h-f	unresolved	0		967089	none	0.0314773
+9-1a-h-h	pass	7	7,4,9,2,8,10,5	81372	deepen	0.00299308
+9-1a-h-l	pass	7	7,4,9,2,8,10,5	81372	deepen	0.00266325
+9-1a-h-n	pass	7	7,4,9,2,8,8,3	47701	deepen	0.00171013
+9-1a-h-p	pass	6	6,5,10,5,7,9	20489	deepen	0.00074275
+9-1a-h-q	pass	7	13,9,12,5,7,5,7	110246	astar	0.00385263
+9-1a-j-b	pass	7	2,6,10,10,4,3,6	28780	deepen	0.00106667
+9-1a-j-e	pass	6	8,7,10,3,7,2	16082	deepen	0.000563375
+9-1a-j-f	unresolved	0		581393	none	0.0168477
+9-1a-j-h	pass	7	7,4,9,2,8,8,3	47701	deepen	0.00150888
+9-1a-j-k	pass	6	6,5,8,3,5,7	12977	deepen	0.000480541
+9-1a-j-l	pass	7	11,7,10,5,5,3,5	59005	deepen	0.00196329
+9-1a-m-b	pass	7	2,13,7,5,10,3,6	52137	deepen	0.00196258
+9-1a-m-e	pass	6	8,7,10,3,7,2	25291	deepen	0.000905125
+9-1a-m-f	unresolved	0		945480	none	0.0303712
+9-1a-m-h	pass	7	13,9,12,5,7,5,7	110246	astar	0.00413325
+9-1a-m-j	pass	7	11,7,10,5,5,3,5	59005	deepen	0.00184579
+9-1a-m-m	pass	7	11,7,10,5,11,9,4	94462	deepen	0.0032555
+9-1a-m-p	pass	6	6,5,8,3,5,9	20227	deepen	0.000691125
+9-1a-m-q	pass	7	11,7,10,5,11,9,4	94462	deepen	0.00301867
+9-1a-s-a	unresolved	0		825700	none	0.0269056
+9-1a-s-d	pass	7	6,2,12,7,2,9,4	71032	deepen	0.00258883
+9-1a-s-h	unresolved	0		898985	none	0.02931
+9-1a-s-i	pass	2	4,7	77	deepen	4e-06
+9-1a-s-o	unresolved	0		882461	none	0.0288035
+9-1a-u	pass	3	7,4,7	304	deepen	1.2334e-05
+9-1a-w	pass	3	7,4,7	234	deepen	8.542e-06
+9-1b-f-q	pass	5	7,5,12,7,9	5627	deepen	0.000218
+9-1b-m-b	pass	3	6,5,2	350	deepen	1.3583e-05
+9-1b-m-e	pass	3	4,3,5	325	deepen	1.05e-05
+9-1b-m-f	pass	5	7,5,12,7,9	5627	deepen	0.000165667
+9-1b-m-h	pass	3	4,3,7	327	deepen	9.792e-06
+9-1b-m-j	pass	3	4,3,7	257	deepen	1.0125e-05
+9-1b-m-m	pass	5	11,9,12,3,9	6838	deepen	0.000220917
+9-1b-m-p	pass	3	4,3,11	331	deepen	8.667e-06
+9-1b-m-q	pass	5	11,9,12,3,9	6838	deepen	0.000186458
+9-1b-o	pass	3	6,5,2	265	deepen	1.0333e-05
+9-1b-p	pass	7	2,11,9,2,9,5,2	28391	deepen	0.00101125
+9-1b-r	pass	3	4,3,5	244	deepen	9.416e-06
+9-1b-u	pass	3	4,3,7	246	deepen	6.917e-06
+9-1b-v	pass	6	6,11,5,8,3,4	14480	deepen	0.000514167
+9-1b-w	pass	3	4,3,7	186	deepen	7.333e-06
+9-1b-y	pass	3	4,3,9	248	deepen	7.209e-06
+9-1c-i-a-c	pass	2	12,9	217	deepen	9.667e-06
+9-1c-i-a-e	pass	9	7,6,9,3,10,5,9,11,6	233220	astar	0.0172284
+9-1c-i-a-p	pass	2	12,2	210	deepen	9.708e-06
+9-1c-i-a-t	pass	2	15,5	261	deepen	1.075e-05
+9-1c-i-h-a	pass	7	13,11,13,7,9,12,6	108732	astar	0.00455921
+9-1c-i-h-b	pass	4	2,8,6,12	1076	deepen	3.6875e-05
+9-1c-i-h-d	pass	7	13,8,13,10,7,12,8	109056	astar	0.00440462
+9-1c-i-h-f	pass	2	6,13	125	deepen	5.791e-06
+9-1c-i-h-j	pass	2	8,13	157	deepen	4.167e-06
+9-1c-i-h-m	pass	2	10,13	189	deepen	5.791e-06
+9-1c-i-p-a	pass	7	11,9,11,5,7,10,4	109685	astar	0.00468946
+9-1c-i-p-b	pass	4	2,8,6,10	1074	deepen	4.0125e-05
+9-1c-i-p-f	pass	2	6,11	123	deepen	4.166e-06
+9-1c-i-p-j	pass	2	8,11	155	deepen	4e-06
+9-1c-i-p-k	pass	2	8,9	135	deepen	5.25e-06
+9-1c-i-p-n	pass	2	10,11	187	deepen	5.167e-06
+9-1c-n	pass	4	8,5,7,4	1018	deepen	3.6459e-05
+9-1c-s-m-b	pass	6	14,9,11,9,12,9	58897	deepen	0.00216954
+9-1c-s-m-c	pass	7	7,6,9,3,12,6,9	108090	astar	0.00432504
+9-1c-s-m-d	pass	6	12,9,9,7,10,7	34237	deepen	0.00123775
+9-1c-s-m-f	pass	7	4,10,6,2,5,3,11	97835	deepen	0.00333467
+9-1c-s-m-g	pass	6	7,2,9,3,12,7	34431	deepen	0.00125767
+9-1c-s-m-j	pass	6	1,4,7,3,12,7	11589	deepen	0.000393917
+9-1c-s-m-n	pass	6	1,4,9,5,12,5	11587	deepen	0.000339334
+9-1c-s-m-o	pass	6	1,4,9,5,10,3	8139	deepen	0.00025575
+9-1c-s-m-r	pass	6	1,4,11,7,12,3	11705	deepen	0.000345334
+9-1c-s-m-t	unresolved	0		14403692	none	0.588124
+9-1c-s-m-u	pass	4	15,10,7,10	4261	deepen	0.000155875
+9-1c-s-q	pass	8	9,13,3,8,4,9,5,6	105422	astar	0.00391729
+9-1c-u-b	pass	6	5,4,9,5,10,3	17639	deepen	0.000663167
+9-1c-u-m	pass	7	11,6,11,8,5,10,6	86905	deepen	0.00312504
+9-1c-u-q	pass	7	5,8,3,8,11,3,7	65936	deepen	0.00238146
+9-1c-w-b	pass	6	5,4,7,3,8,3	11135	deepen	0.000407125
+9-1c-w-h	pass	7	9,4,9,8,5,8,4	45969	deepen	0.00157696
+9-1c-w-l	pass	7	5,6,1,6,9,3,5	37739	deepen	0.00135217
+9-1c-y-b	pass	6	5,4,7,3,10,5	17511	deepen	0.00061475
+9-1c-y-e	pass	7	11,6,11,8,5,10,6	86905	deepen	0.00319271
+9-1c-y-g	pass	7	9,4,9,8,5,8,4	45969	deepen	0.00159496
+9-1c-ac-b	pass	6	5,4,7,3,8,3	17816	deepen	0.00066
+9-1c-ac-c	pass	8	9,13,3,8,4,9,5,6	105422	astar	0.00383712
+9-1c-ac-e	pass	7	5,8,3,8,11,3,7	65936	deepen	0.00221183
+9-1c-ac-g	pass	7	5,6,1,6,9,3,5	37739	deepen	0.00119325
+9-3a	unresolved	0		292862	none	0.00753088
+9-3b	pass	5	10,4,7,3,7	3403	deepen	0.000107083
+9-3c	pass	5	8,2,5,3,5	3074	deepen	7.4458e-05
+9-8a	pass	4	4,10,6,3	788	deepen	2.5083e-05
+9-8b	pass	4	2,8,6,3	547	deepen	1.4583e-05
+9-8c	unresolved	0		259529	none	0.00676492
+9-8d	unresolved	0		284134	none	0.00755933
+9-8e	unresolved	0		276616	none	0.00713808
+9-8h	pass	4	2,6,4,3	375	deepen	1.325e-05
+9-8i	unresolved	0		130618	none	0.00309612
+9-9a	pass	4	2,10,8,5	561	deepen	1.975e-05
+9-9b	pass	7	6,3,7,2,8,4,5	24871	deepen	0.0007685
+9-9c	pass	4	2,10,8,3	569	deepen	1.7917e-05
+9-9d	pass	5	6,2,7,5,2	2851	deepen	8.9875e-05
+9-9e	pass	5	6,2,9,7,2	2880	deepen	6.6875e-05
+9-9h	unresolved	0		125661	none	0.00299517
+9-9i	unresolved	0		136372	none	0.003116

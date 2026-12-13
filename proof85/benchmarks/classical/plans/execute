@@ -1,0 +1,26 @@
+# family n batches samples rounds methods phases
+uniform 8 15 256 4 0123 a
+uniform 12 15 192 4 0123 a
+uniform 24 15 128 4 0123 a
+uniform 100 15 24 6 012378 a
+uniform 256 15 16 4 0123 a
+uniform 512 15 8 4 0123 a
+uniform 1000 15 4 6 012378 a
+uniform 2304 15 2 4 0123 a
+uniform 4096 15 1 6 012378 a
+uniform 8192 15 1 6 012378 a
+uniform 16384 11 1 6 012378 a
+uniform 32768 11 1 4 0123 a
+uniform 65536 9 1 4 0123 a
+uniform 100000 7 1 4 0123 a
+pairs 100 15 48 4 0123 a
+pairs 2304 15 4 4 0123 a
+pairs 8192 15 1 4 0123 a
+flips 4096 15 2 4 0123 a
+prefix 4096 15 4 4 0123 a
+intervals 4096 15 1 4 0123 a
+rotated 4096 15 4 4 0123 a
+reverse 4096 15 4 4 0123 a
+half 4096 15 1 4 0123 a
+multiswap 4096 15 1 4 0123 a
+swaps 4096 15 1 4 0123 a

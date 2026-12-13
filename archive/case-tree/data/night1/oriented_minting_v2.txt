@@ -1,0 +1,9 @@
+P1 leaves: 250
+progress 50/250: {frozenset(): 46, frozenset({'L', 'R'}): 4}
+progress 100/250: {frozenset(): 91, frozenset({'L', 'R'}): 9}
+progress 150/250: {frozenset(): 137, frozenset({'L', 'R'}): 13}
+progress 200/250: {frozenset(): 181, frozenset({'L', 'R'}): 19}
+progress 250/250: {frozenset(): 227, frozenset({'L', 'R'}): 23}
+FINAL: {frozenset(): 227, frozenset({'L', 'R'}): 23}
+both-achievable: 23 of 250
+sample: ['3-1b-a', '3-1b-c-a', '3-1b-g-a', '3-1b-n-a', '3-1c-h-h', '3-1c-i', '3-1c-j-p-p', '3-1c-j-p-s', '3-1c-n-i', '8-1b-e-ag', '8-1b-h-e', '8-1b-h-k', '8-1b-h-m-e', '8-1b-h-p-e', '8-1c-c-l', '8-1c-c-o', '8-1c-h', '8-1c-j-h', '8-1c-m-h', '9-1b-a']

@@ -1,0 +1,112 @@
+name: Check the prefix reversal certificates
+
+on:
+  pull_request:
+    paths:
+      - "proof85/**"
+      - "archive/baseline/**"
+      - "archive/case-tree/data/**"
+      - "archive/case-tree/src/**"
+      - "scripts/cases_2009.py"
+      - "scripts/2009.sha256"
+      - "tests/test_cases_2009.py"
+      - "Makefile"
+      - ".gitignore"
+      - "src/pancake_13_8_sorter.py"
+      - ".github/workflows/prefix-bound.yml"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: proof85
+
+jobs:
+  replay:
+    name: Independent certificates and solver comparison
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: make smoke
+
+  comparisons:
+    name: Saved measurements, input checks and Python extension
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: proof85/benchmarks/classical
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute summaries from the recorded batches
+        run: python3 results/verify.py
+      - name: Check the importer and keep external inputs out of Git
+        working-directory: .
+        run: |
+          make test-2009
+          test -z "$(git ls-files -ci --exclude-standard -- archive/case-tree/data)"
+      - name: Exercise the optional CPython extension
+        working-directory: proof85
+        run: |
+          make python-native
+          python3 -c "from solver import pancakes as p; assert p._direct is not None"
+          python3 solver/test_solver.py --through 7
+
+  historical:
+    name: Rebuild classical comparisons from the archived 2009 file
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch and verify the external table
+        working-directory: .
+        run: make fetch-2009 verify-2009
+      - name: Build, compare policies and check supplementary cases
+        working-directory: proof85/benchmarks/classical
+        run: |
+          sh run.sh build
+          sh run.sh smoke
+          sh run.sh equivalence
+          sh run.sh audit 9 2500
+          sh run.sh refinements 25000
+
+  kernel-subset:
+    # The complete proof takes several hours. Run make verify-lean locally.
+    name: Lean history and lower bounds (subset)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned Lean
+        run: |
+          curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install "$(cat lean/lean-toolchain)"
+      - run: make prepare
+      - run: cd lean && LEAN_NUM_THREADS=2 lake build Direct.History Direct.Barriers

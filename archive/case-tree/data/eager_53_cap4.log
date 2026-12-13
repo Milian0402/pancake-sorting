@@ -1,0 +1,2 @@
+EAGER cap4 5/3 B=6: states=543641 gen=31s solve=4169s infeasible=541115 roots={'s0': None, 's1': None}
+EAGER cap4 5/3 B=7: states=543641 gen=31s solve=4494s infeasible=541115 roots={'s0': None, 's1': None}

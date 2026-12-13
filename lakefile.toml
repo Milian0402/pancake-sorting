@@ -1,0 +1,45 @@
+name = "pancake_proof"
+version = "0.1.0"
+defaultTargets = ["PancakeProof"]
+
+[[lean_lib]]
+name = "StandaloneRecordProof13_8"
+srcDir = "proof"
+
+[[lean_lib]]
+name = "PancakeProof"
+srcDir = "proof"
+
+# Optional 21/13 certificate. Keep the kernel-only default build independent.
+[[lean_lib]]
+name = "Pancakes"
+srcDir = "proof21"
+globs = ["Pancakes", "Pancakes.+"]
+precompileModules = true
+
+[[lean_lib]]
+name = "Result"
+srcDir = "proof21"
+
+[[lean_lib]]
+name = "Solver"
+srcDir = "proof21"
+
+[[lean_lib]]
+name = "Combined"
+srcDir = "proof21"
+
+[[lean_exe]]
+name = "pancake"
+srcDir = "proof21"
+root = "Main"
+
+[[lean_exe]]
+name = "checks"
+srcDir = "proof21"
+root = "Tests"
+
+[[lean_exe]]
+name = "bench21"
+srcDir = "proof21"
+root = "Bench"

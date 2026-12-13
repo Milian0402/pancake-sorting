@@ -1,0 +1,5 @@
+progress rounds=64 explored=2682771
+progress rounds=128 explored=4257091
+progress rounds=192 explored=5707757
+progress rounds=256 explored=7021135
+{"verdict": "budget", "clean": true, "ratio": "5/3", "block": 6, "token_cap": 5, "explored_states": 8015103, "root_high": [12289, 12289], "root_low": [960, 768]}
