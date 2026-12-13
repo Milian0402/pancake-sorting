@@ -12,6 +12,19 @@ $$
 
 The leading coefficient is $17327/10830 = 8/5 - 1/10830$. This page derives the inequality from three computer-checked constructions and explains where the constants come from. The [verification notes](#what-lean-checked) identify the parts that depend on the finite certificates.
 
+## How far is this from optimal?
+
+A lower bound asks how many flips some stack must require. Heydari and Sudborough obtained $15n/14$ when $n$ is a multiple of 14. [Marcin Peczarski, *Note on pancake sorting* (2026)](https://doi.org/10.1016/j.ipl.2025.106597) extended the result to every $n\ge6$. Combining that result with the upper bound here gives
+
+$$
+\left\lfloor\frac{15n+9}{14}\right\rfloor
+\le f(n) \le
+\left\lfloor\frac{17327n-5775}{10830}\right\rfloor
+\qquad (n\ge6).
+$$
+
+The general lower bound comes from the cited paper. The Lean project proves the upper bound and separately establishes [exact values through 12](proof85/lean/Direct/Diameter.lean#L93-L96).
+
 ## Why a new set of moves mattered
 
 In the [earlier 13/8 argument](HISTORY.md#december), assign a cost of $a$ flips to a single pancake and $b$ to a longer group. Two of the prescribed sequences impose

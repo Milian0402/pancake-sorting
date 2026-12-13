@@ -13,12 +13,12 @@ This is the ordinary unsigned problem studied by [Gates and Papadimitriou](https
 - [Proof and counting argument](PROOF.md)
 - [Exact definitions, general bound and small diameters in Lean](lean/Direct/Diameter.lean)
 - [Constructive theorem with actual prefix lengths](lean/Direct/Bound.lean)
-- [The stricter bound using #79’s original flip evaluator](Check79.lean)
+- [The stricter bound using the original 13/8 flip evaluator](Check79.lean)
 - [The same bound from any initial order to any specified target](lean/Direct/Between.lean)
 - [How the previous 3,218 cases are covered](history/README.md)
 - [Choosing between Quick, Array and the search policies](solver/QUICK.md)
 - [Timings against Gates–Papadimitriou and Chitturi et al.](benchmarks/classical/results/README.md)
-- [Earlier comparisons with #79 and #80](benchmarks/README.md)
+- [Comparisons with the 13/8 and 21/13 solvers](benchmarks/README.md)
 - [Certificate formats and review guide](CERTIFICATES.md)
 
 ## The integer bound
@@ -32,7 +32,7 @@ $$
 
 The [base bound](lean/Direct/Seeds.lean) $B(n)$ for $n=0,\ldots,12$ is $0,0,1,3,4,5,7,8,9,10,11,13,14$. For $n>12$ use $2n-10$. The [complete algorithm](lean/Direct.lean) chooses the cheaper of placement and the repeated local strategy.
 
-| Pancakes | [#79](../docs/13-8.md) | [#80](../proof21/README.md) | $\lfloor 8n/5\rfloor$ | Linear estimate | $K(n)$ |
+| Pancakes | [13/8](../docs/13-8.md) | [21/13](../proof21/README.md) | $\lfloor 8n/5\rfloor$ | Linear estimate | $K(n)$ |
 |---:|---:|---:|---:|---:|---:|
 | 12 | 20 | 21 | 19 | 18 | **14** |
 | 86 | 140 | 140 | 137 | 137 | **136** |
@@ -97,11 +97,11 @@ This directory contains a separate, pinned Lean 4 project with only Lean core an
 | `make prepare` | Deterministically expand the checked-in data into Lean source, including the standalone historical replay |
 | `make small-lean` | Historical cases and exact small-size upper and lower bounds |
 | `make verify-lean` | **Complete kernel proof**, transitive axiom check, extracted executable and its tests |
-| `make compare-model` | Full Lean check plus a proof that #79’s recursive evaluator agrees with the new left fold on every word |
+| `make compare-model` | Full Lean check plus a proof that the 13/8 recursive evaluator agrees with the new left fold on every word |
 | `make verify` | Full Lean check, evaluator comparison, independent expanded tree counts, native tests and comparisons through the Lean selector |
 | `make sanitize` | Native tests with AddressSanitizer and UndefinedBehaviorSanitizer |
 | `make all-distances` | Every permutation through twelve, including every undirected prefix edge |
-| `make test-full` | Full verification, all distances, independent breadth-first search through ten and all 3,724 #79 comparisons with the Lean selector |
+| `make test-full` | Full verification, all distances, independent breadth-first search through ten and all 3,724 comparisons against the 13/8 solver using the Lean selector |
 
 Install the version named in [lean/lean-toolchain](lean/lean-toolchain) with elan. The full proof is a multi-hour build. Use a 64-bit machine with ample memory and disk space. The Makefile defaults to two Lean threads and builds the three largest certificates in sequence. Repeating the same command reuses completed Lake modules. On a machine with sufficient memory, `make verify-lean LEAN_NUM_THREADS=8` can check up to eight independent chains of opening cases in parallel. The ordinary CI jobs run a subset and are named accordingly.
 

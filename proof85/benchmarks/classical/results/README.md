@@ -6,7 +6,7 @@ On 1,000 shuffled pancakes, **Quick found and checked a solution in 63.0 µs**, 
 
 Those numbers answer different questions. Quick aims to spend less time choosing flips. Array can trade more flips for shorter reversals. The default, Balanced, spends longer looking for a short sequence. The [Lean theorem](../../../lean/Direct/Diameter.lean) bounds the number of flips independently of these measurements.
 
-The historical controls are new C++ implementations of [Algorithm A from 1979](https://www.cs.uni.edu/~wallingf/teaching/cs3530/sessions/session20/bounds-for-sorting-by-prefix-reversal.pdf#page=4) and [the 2009 method](https://doi.org/10.1016/j.tcs.2008.04.045). The latter uses a [reconstructed case table](#how-much-do-the-supplementary-rules-matter). All timings below come from one Apple M5 Max.
+The historical controls are new C++ implementations of [Algorithm A from 1979](https://doi.org/10.1016/0012-365X%2879%2990068-2) and [the 2009 method](https://doi.org/10.1016/j.tcs.2008.04.045). The latter uses a [reconstructed case table](#how-much-do-the-supplementary-rules-matter). All timings below come from one Apple M5 Max.
 
 ## Time to a checked flip sequence
 
@@ -30,6 +30,8 @@ Each time is a median per stack. The last two columns use paired ratios within b
 | 2,000,000 | 3 | 1.616 s | 1.628 s | 2.042 s | 1.002× | 1.264× |
 
 The main [uniform plan](../plans/uniform) covers 2 through 100,000 labels. Quick beat Gates in 717 of 735 batches and Chitturi in all 735. Without validation or replay the count of sizes won remained 31 of 31 against each method. The lower endpoint of the paired 95% interval exceeded 1 at 30 sizes against Gates and 31 against Chitturi. At 257 labels Quick won 17 of 25 batches against Gates, with an interval of 0.999–1.106.
+
+The [sensitivity analysis](../../../../docs/BENCHMARKS.md#how-much-do-the-smallest-stacks-matter) repeats the calculation with and without the eight smallest sizes. It also checks the effect of omitting the first one or two rounds. The [complete table](../../../../data/sensitivity.csv) also includes GCC and the alternate Gates priority.
 
 A [second seed](../plans/repeat) gave 13 of 13 wins against both controls. A [third seed](../plans/validation) gave 31 of 31 shuffled groups. An alternate choice of priority in Gates’s algorithm also trailed at every shuffled size in these three trials.
 
@@ -165,7 +167,11 @@ The [Python benchmark](../python_cost.py) gives the adapters identical label con
 | `sort(p, "quick")` | 1.496 µs | 165.4 ns |
 | `quick(p)` | 1.433 µs | 106.4 ns |
 
-The direct CPython function led both adapters at all 14 sampled sizes. The portable call led at 12 sizes, with exceptions at 2 and 12 labels. With general dispatch the CPython and portable counts were 12 of 14 and 10 of 14.
+**Matched adapters.** In the same CPython extension, Quick led both reconstructions by paired median at all 14 sizes. With the portable adapters it led both at 13 of 14 sizes, trailing Gates at 12 pancakes.
+
+**Direct and public calls.** The direct CPython function led both historical adapters at all 14 sampled sizes. The direct portable call led at 12 sizes, with exceptions at 2 and 12 labels. With general dispatch the CPython and portable counts were 12 of 14 and 10 of 14.
+
+The [reference extension](../python_reference.cpp) and [direct extension](../../../solver/python_quick.cpp) call the same Quick routine through the [same conversion helper](../../../solver/python_word.hpp). They are compiled separately. At 100 pancakes the paired Gates-to-Quick ratio was 1.086× in the reference extension and 1.279× with the direct call. See [all ratios](../../../../data/python-calls.csv) and [calculation details](../../../../data/README.md#python-entry-points).
 
 <details>
 <summary>Peak process memory and the first checked call</summary>
@@ -203,6 +209,8 @@ The [independent checker](verify.py) verifies the archive digest, compares plans
 | `dispatch/` | [Python timings before the direct entry](measurements.zip) |
 | `prior-array/` | [Physical timings before Array](measurements.zip) |
 | `verification/` | Environment, test logs, build hashes, axiom checks and timing schedules |
+
+The commit IDs in `SOURCE.txt` and `verification/environment.txt` identify builds from the original research history. This repository starts from a clean snapshot. To reproduce the comparison, use the [archived baseline](../../../../archive/baseline/README.md) and [input checksums](../prepare_refs.py). The original ZIP is preserved byte for byte.
 
 The portability check repeated the main trial after making the bounds on the cyclic index explicit, pinning the baseline and addressing a macOS clock issue with libstdc++. Both timing runs used Apple Clang. Its median paired ratios were 1.177× against Gates and 1.443× against Chitturi. Quick led at all 31 sizes. The two trials share stacks and should not be pooled as independent data.
 

@@ -19,6 +19,12 @@ import hunter_game as hg  # noqa: E402
 P, Q = hg.P, hg.Q
 
 
+def peak_rss_mib():
+    """macOS reports bytes, Linux reports KiB."""
+    peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    return peak / (1024 * 1024 if sys.platform == "darwin" else 1024)
+
+
 class EngineGame(hg.Game):
     def __init__(self, cap_tokens, credit_flips, max_obs=2, max_states=800_000, max_rss_mb=3000):
         super().__init__(cap_tokens, credit_flips, max_obs)
@@ -69,11 +75,11 @@ class EngineGame(hg.Game):
                     yield ("obs", slot), hg.observe_outcomes(list(units), edges, slot, next_id)
 
     def guard(self, n_states):
-        rss_mb = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (1024 * 1024)
+        rss_mb = peak_rss_mib()
         if n_states % 50000 == 0:
-            print(f"  explored {n_states} states, rss {rss_mb:.0f} MB", flush=True)
+            print(f"  explored {n_states} states, rss {rss_mb:.0f} MiB", flush=True)
         if rss_mb > self.max_rss_mb:
-            raise RuntimeError(f"rss {rss_mb:.0f} MB exceeded cap {self.max_rss_mb}")
+            raise RuntimeError(f"rss {rss_mb:.0f} MiB exceeded cap {self.max_rss_mb} MiB")
 
 
 def solve_compact(self, roots, max_iter=200):
@@ -216,9 +222,9 @@ def main():
         feasible += e < INF
         print("root top", r[0][0], "engine", r[0][2], "energy", e, "(INF=%d)" % INF)
     infeasible = sum(1 for v in E.values() if v >= INF)
-    rss_mb = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / (1024 * 1024)
+    rss_mb = peak_rss_mib()
     print(f"cap {cap} credit {credit}: {len(E)} states, {infeasible} infeasible, "
-          f"{feasible}/{len(roots)} roots feasible, peak rss {rss_mb:.0f} MB")
+          f"{feasible}/{len(roots)} roots feasible, peak rss {rss_mb:.0f} MiB")
 
 
 if __name__ == "__main__":

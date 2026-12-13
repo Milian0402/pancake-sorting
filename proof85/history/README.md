@@ -37,7 +37,7 @@ lake build Direct.History
 
 ## The two examples in the 13/8 argument
 
-The [two examples](../../docs/13-8.md#6-exact-optimality-of-138-for-the-current-move-set-and-two-weight-potential) from #79 are a separate question. They restrict what the old per-episode analysis can prove. For each one, the table below compares **complete** sorting words. The old episode lengths of seven and six in the earlier calculation cover only the first part of the sort.
+The [two examples](../../docs/13-8.md#6-exact-optimality-of-138-for-the-current-move-set-and-two-weight-potential) from the 13/8 proof are a separate question. They restrict what the old per-episode analysis can prove. For each one, the table below compares **complete** sorting words. The old episode lengths of seven and six in the earlier calculation cover only the first part of the sort.
 
 | Initial stack | Old solver | New shortest word |
 |---|---:|---|

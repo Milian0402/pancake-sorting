@@ -10,9 +10,9 @@ The main theorem is `Pancakes.pancake_sort` in `Result.lean`. The hypotheses say
 
 ### Comparing guarantees
 
-The reference is [PR #79, commit eaefb8d](../archive/13-8-revised/src/pancake_13_8_sorter.py), with cap ⌊(13n + 6)/8⌋. The two formulas give the following bounds.
+The reference is [the revised 13/8 sorter](../archive/13-8-revised/src/pancake_13_8_sorter.py), with cap ⌊(13n + 6)/8⌋. The two formulas give the following bounds.
 
-| n | Lean cap | PR cap | Difference in allowed flips |
+| n | 21/13 cap | 13/8 cap | Difference in allowed flips |
 |---:|---:|---:|---:|
 | 85 | 139 | 138 | 1 more |
 | 86 | 140 | 140 | Equal |
@@ -23,7 +23,7 @@ The reference is [PR #79, commit eaefb8d](../archive/13-8-revised/src/pancake_13
 | 1,000 | 1,617 | 1,625 | 8 fewer |
 | 10,000 | 16,155 | 16,250 | 95 fewer |
 
-Lean proves three different thresholds. The cap matches or improves on the PR for every n ≥ 86. For every n ≥ 177 the flip count is strictly below 1.625n. For every n ≥ 190 the integer cap is strictly smaller than the PR cap. Rounding explains why a tie is possible at 189. The table compares guarantees. A particular stack may take fewer flips with either algorithm.
+Lean proves three different thresholds. The 21/13 cap matches or improves on the 13/8 cap for every n ≥ 86. For every n ≥ 177 the flip count is strictly below 1.625n. For every n ≥ 190 the integer cap is strictly smaller than the 13/8 cap. Rounding explains why a tie is possible at 189. The table compares guarantees. A particular stack may take fewer flips with either algorithm.
 
 ### Reproduce the result
 

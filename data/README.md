@@ -16,7 +16,7 @@ All CSV files have headers. Pancakes are numbered from 0, with the top first. Fl
 
 In the case table, `prior_repair` and `prior_obstruction` are indicators from the earlier search. Let $s$ be `singles_used`, $b$ be `bars_added` and $k$ be `steps`. The old margin was $8s-11b-5k=-1$. The new margin is $8s-10b-5k$. Use the smallest new margin per state to reproduce the second count in the [history](../HISTORY.md#the-3218-cases).
 
-The histogram checks compare row totals and maxima. To repeat the underlying searches, use `make -C proof85 all-distances` for the sorting graph, and `make verify-pairs` for the much smaller graph of matchings. A prescribed pair can be in either orientation, and the pairs can be in any order. That accounts for the different distances in the two tables.
+The histogram checks compare row totals and maxima. The matching check also compares every distance count with one and four workers. To repeat the underlying searches, use `make -C proof85 all-distances` for the sorting graph, and `make verify-pairs` for the much smaller graph of matchings. A prescribed pair can be in either orientation, and the pairs can be in any order. That accounts for the different distances in the two tables.
 
 ## Repeated patterns
 
@@ -45,12 +45,31 @@ The intervals are two-sided sign intervals for a median, with at least 95% nomin
 |:---|:---|
 | [rounds.csv](rounds.csv) | 11,760 rounds with **total** checked time per batch. `Q`, `G`, `C` and `A` mark Quick, Gates, Chitturi and the alternate Gates priority. A dot marks a separate core-only measurement. |
 | [planning.csv](planning.csv) | One row per compiler and size. Per-stack medians, paired ratios, intervals and batch wins. A ratio above 1 favors Quick. |
+| [sensitivity.csv](sensitivity.csv) | Two compilers, three baselines, two ranges of sizes and three choices of which rounds to keep. [How to read the comparisons](#sensitivity-to-size-and-rounds). |
 | [flips.csv](flips.csv) | Total flips and paired counts of fewer, equal or more flips, using the common inputs once. `supplemented` counts draws that used any extra 2009 rule. |
 | [coverage.csv](coverage.csv) | Fresh comparison after excluding inputs requiring extra rules. |
 | [other-inputs.csv](other-inputs.csv) | Repeat, validation, structured and large plans, kept separate. |
 | [execution.csv](execution.csv) | Planning plus physical reversals. Per-stack median time, mean flips and mean exchanges. Ratios compare each method to Array. |
 | [certification.csv](certification.csv) | Original and new Lean selector times with a fixed proposal, and the complete Quick pipeline with each selector. |
-| [python-calls.csv](python-calls.csv) | Portable and CPython extension measurements. The `_over_direct` denominator is the direct Quick call. |
+| [python-calls.csv](python-calls.csv) | Portable and CPython extension measurements with [matched adapters, direct calls and public dispatch](#python-entry-points). |
 | [shorter.csv](shorter.csv) | Per-input lengths on a separate set of 3,724 stacks. `early` is 13/8, `intermediate` is 21/13 in `fewer` mode, and `short` uses the later search. |
 
-[Original measurements](../proof85/benchmarks/classical/results/measurements.zip) contain the Clang trial and the supplementary plans. The [GCC repetition](gcc-times.csv.gz) provides all 47,040 corresponding raw timing rows, including the core-only phases. The common plan, flip counts and coverage matched byte for byte. The [table checker](../scripts/check_results.py) compares both schedules and reconstructs the nine timing and comparison tables. The [earlier paired corpus](../proof85/benchmarks/results.jsonl) supplies the lengths in `shorter.csv`.
+[Original measurements](../proof85/benchmarks/classical/results/measurements.zip) contain the Clang trial and the supplementary plans. The [GCC repetition](gcc-times.csv.gz) provides all 47,040 corresponding raw timing rows, including the core-only phases. The common plan, flip counts and coverage matched byte for byte. The [table checker](../scripts/check_results.py) compares both schedules and reconstructs all ten timing and comparison tables. The [earlier paired corpus](../proof85/benchmarks/results.jsonl) supplies the lengths in `shorter.csv`.
+
+### Sensitivity to size and rounds
+
+Each row of [sensitivity.csv](sensitivity.csv) repeats the paired calculation above. The full range covers 31 sizes. The range starting at 16 excludes the eight smallest sizes, where Quick has several shortcuts. These ranges describe stack size. The [solver](../proof85/solver/quick.hpp#L628-L671) actually chooses its path using the prefix left after removing a sorted suffix.
+
+`rounds_omitted` counts how many initial rounds to skip in **each batch** before taking its median. The original eight-round schedule places each checked method in each position once. The shorter schedules lose that balance. All three use the same inputs and timings. `sizes_favoring_quick` counts sizes with a paired median above 1. `time_saved_pct` is $100(1-1/r)$ using the unrounded median ratio.
+
+### Python entry points
+
+The [Python driver](../proof85/benchmarks/classical/python_cost.py) times five calls per round and rotates them through all five positions. Within a batch, take the median time per stack over the five rounds. Divide each baseline time by the matching Quick time **within that batch**, then take the median ratio across batches at that size.
+
+| Ratio suffix | Quick time column | Call used for comparison |
+|:---|:---|:---|
+| `_over_adapter` | `quick_ns` | The same adapter as the historical solvers, in the same extension or portable library |
+| `_over_direct` | `direct_quick_ns` | `quick(p)` |
+| `_over_public` | `public_quick_ns` | `sort(p, "quick")` |
+
+For each call, `gates` and `chitturi` are the baseline numerators. `adapter_over_direct` compares the two Quick entry points directly. In the archived `python_summary.csv` files, `gp` and `c09` denote Gates and Chitturi. The checker recomputes all six baseline ratios from `python_times.csv` and checks them against those summaries.

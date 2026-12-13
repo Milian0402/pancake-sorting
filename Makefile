@@ -1,6 +1,23 @@
-.PHONY: verify verify-lean verify-audit verify-sorter verify-full test
+.DEFAULT_GOAL := help
+.PHONY: help verify verify-lean verify-audit verify-sorter verify-full test
 
 PYTHON ?= python3
+
+help:
+	@printf '%s\n' \
+	    'Pancake sorting in fewer than 1.6n flips' \
+	    '' \
+	    '  make verify-results             Check the published tables and examples offline' \
+	    '  make -C proof85 smoke           Check certificates and exercise the native solver' \
+	    '  make -C proof85 verify-lean     Check the full proof below 8/5 (several hours)' \
+	    '  make -C exact test              Test the shortest-solution solver' \
+	    '  make verify-pairs               Reproduce the matching histograms' \
+	    '' \
+	    'Earlier bounds' \
+	    '  make verify-lean                Check the 13/8 proof' \
+	    '  make verify-21                  Check the 21/13 proof' \
+	    '' \
+	    'See docs/VERIFY.md for requirements and the complete verification guide.'
 
 verify-lean:
 	$(PYTHON) src/audit_13_8_certificate.py --require-lean
@@ -20,7 +37,7 @@ verify: verify-audit test
 
 verify-full: verify-lean verify-sorter test
 
-# The default 13/8 build above stays independent of the native 21/13 check.
+# The 13/8 build above stays independent of the native 21/13 check.
 .PHONY: verify-21 verify-experiments bench-21
 
 proof21/crosscheck: proof21/crosscheck.cpp

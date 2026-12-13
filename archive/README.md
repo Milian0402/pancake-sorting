@@ -6,6 +6,10 @@ These are research snapshots from August through December 2026. A claim marked â
 
 To replay the 2009 case tree or run its historical tests, start with the [external input setup](case-tree/PUBLISHED_18_11.md#setup). The archived inputs rebuilt by that step stay local.
 
+Some older notes use pull request numbers from the original research history. The [13/8 argument](../docs/13-8.md), [21/13 proof](../proof21/README.md) and [first solver below 8/5](baseline/README.md) correspond to 79, 80 and 82. The archived tables and command-line options keep their original identifiers.
+
+Two programs have small maintenance fixes. The [matching search](case-tree/research/2026-11-10/src/pairup.c) now records each newly reached matching once across workers. The [energy game](case-tree/src/hunter_engine_game.py) accounts for the different memory units reported by Linux and macOS. The original measurements are unchanged.
+
 ## Browse by question
 
 | Question | What the attempt showed | Record |

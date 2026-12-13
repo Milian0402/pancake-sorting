@@ -8,7 +8,7 @@ Call `pancakes.quick(stack)` or `pancakes.sort(stack, "quick")` in [the solver](
 
 ## What runs
 
-* **Gates–Papadimitriou (1979)** implements [Algorithm A and Figures 1 and 2](https://www.cs.uni.edu/~wallingf/teaching/cs3530/sessions/session20/bounds-for-sorting-by-prefix-reversal.pdf#page=4). Labels are cyclic while joining blocks. We prefer the singleton case, then the lower modular neighbor when either side works. `gates-direct` also tests a different allowed priority, taking the first eligible neighbor starting with the larger modular neighbor and removing an already sorted suffix first. The ordinary `gates` column is the primary comparison.
+* **Gates–Papadimitriou (1979)** implements [Algorithm A and Figures 1 and 2](https://doi.org/10.1016/0012-365X%2879%2990068-2). Labels are cyclic while joining blocks. We prefer the singleton case, then the lower modular neighbor when either side works. `gates-direct` also tests a different allowed priority, taking the first eligible neighbor starting with the larger modular neighbor and removing an already sorted suffix first. The ordinary `gates` column is the primary comparison.
 * **Chitturi et al. (2009)** follows [Table 1 and Sections 2–4](https://doi.org/10.1016/j.tcs.2008.04.045) with the archived macro sequences described below. The same cyclic finishing step completes both historical methods. Redundant length-one cuts are omitted and adjacent equal cuts cancel.
 * [**Quick**](../../solver/QUICK.md) uses ordinary consecutive labels and a fixed plate. It joins runs, tries the opposite preference or the inverse when necessary, and limits the word to the [existing cap](../../solver/limits.hpp). Small tables handle short inputs. For damaged half-strides a cycle decomposition can repair misplaced labels before the exact stride word runs. The solver independently replays the word and rejects an over-budget result. The timed wrapper includes a sprint fallback on a miss.
 * **Array** uses the same checks as Quick and favors shorter physical reversals. It can return a different word. `pancakes.sort(stack, "array")` requests this policy.
@@ -38,7 +38,7 @@ To **produce fresh timings**, use a C++17 compiler, Make and Python 3.11+ on Lin
 
 For a separate copy of either input, set `BASE_SOLVER` to its source directory or `PUBLISHED_CASES` to its gzip file. The optional `CASES_INC` accepts a byte-identical generated table. Use absolute paths.
 
-Run from `proof85/benchmarks/classical/`. The first three commands build the drivers, test a small sample and check the existing policies against #82. The remaining commands run the longer measurements.
+Run from `proof85/benchmarks/classical/`. The first three commands build the drivers, test a small sample and check the existing policies against the [archived solver from before Quick](../../../archive/baseline/README.md). The remaining commands run the longer measurements.
 
 ```sh
 sh run.sh build

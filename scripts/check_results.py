@@ -34,6 +34,8 @@ def verify_table(name, rows):
         if actual.fieldnames != list(rows[0]):
             raise ValueError(f"{path.name} has unexpected columns")
         for i, (a, b) in enumerate(zip(actual, rows, strict=True), start=2):
+            if a.keys() != b.keys():
+                raise ValueError(f"{path.name} row {i} has unexpected columns")
             for key, expected in b.items():
                 if a[key] != str(expected):
                     raise ValueError(
@@ -60,6 +62,55 @@ def ci(r):
     return sorted(r)[m - 1], sorted(r)[-m]
 
 
+def ratio(a, b):
+    return med(i / j for i, j in zip(a, b, strict=True))
+
+
+def dp(x, p=3):
+    return f"{x:.{p}f}"
+
+
+def batch_times(batches, samples, n, ids, omit=0):
+    """Keep the original batch pairing when changing the rounds included."""
+    return {
+        m: [
+            med(batches[n, b, t][m] for t in range(omit, 8)) / samples[n, b]
+            for b in sorted(ids)
+        ]
+        for m in METHODS
+    }
+
+
+def sensitivity(compiler, batches, samples, counts):
+    """Recompute ratios before rounding, with one vote per tested size."""
+    for omit in (0, 1, 2):
+        ratios = {}
+        for n, ids in counts.items():
+            times = batch_times(batches, samples, n, ids, omit)
+            for m in METHODS[1:]:
+                ratios[n, m] = ratio(times[m], times["quick"])
+        for minimum in (2, 16):
+            sizes = [n for n in counts if n >= minimum]
+            stacks = sum(samples[n, b] for n in sizes for b in counts[n])
+            for m in METHODS[1:]:
+                values = [ratios[n, m] for n in sizes]
+                r = med(values)
+                yield dict(
+                    compiler=compiler,
+                    min_n=min(sizes),
+                    max_n=max(sizes),
+                    sizes=len(sizes),
+                    stacks=stacks,
+                    batches=sum(len(counts[n]) for n in sizes),
+                    rounds_omitted=omit,
+                    rounds_used=8 - omit,
+                    baseline="alternate_gates" if m == "gates-direct" else m,
+                    baseline_over_quick=dp(r, 6),
+                    time_saved_pct=dp(100 * (1 - 1 / r), 1),
+                    sizes_favoring_quick=sum(v > 1 for v in values),
+                )
+
+
 def planning(trials):
     """Check that the two runs share a schedule, then pair within each batch."""
     source = list(read(trials, "uniform"))
@@ -75,6 +126,7 @@ def planning(trials):
         assert int(a["elapsed_ns"]) > 0 and int(b["elapsed_ns"]) > 0
     summaries = []
     measurements = []
+    comparisons = []
     for compiler, records in zip(COMPILERS, [source, second]):
         batches = defaultdict(dict)
         samples = {}
@@ -94,6 +146,12 @@ def planning(trials):
             and len(counts) == 31
             and sum(samples.values()) == 130285
         )
+        # The complete eight-round cycle puts each checked method in each
+        # timing slot once. Omitting rounds is a sensitivity check only.
+        for n, b in samples:
+            cycle = [orders[n, b, t] for t in range(8)]
+            for slot in range(8):
+                assert sorted(r[slot] for r in cycle if slot in r) == sorted(METHODS)
         for (n, b, t), r in sorted(batches.items()):
             assert len(orders[n, b, t]) == 4 and set(orders[n, b, t]).issubset(range(8))
             measurements.append(
@@ -122,13 +180,7 @@ def planning(trials):
                 stacks=sum(samples[n, b] for b in ids),
                 batches=len(ids),
             )
-            raw = {
-                m: [
-                    med(batches[n, b, t][m] for t in range(8)) / samples[n, b]
-                    for b in sorted(ids)
-                ]
-                for m in METHODS
-            }
+            raw = batch_times(batches, samples, n, ids)
             for m in METHODS:
                 a = m if m != "gates-direct" else "alternate_gates"
                 row[a + "_ns"] = f"{med(raw[m]):.3f}"
@@ -142,6 +194,7 @@ def planning(trials):
                 row["quick_wins_vs_" + a] = sum(k > 1 for k in r)
                 assert med(r) > 1
             summaries.append(row)
+        comparisons.extend(sensitivity(compiler, batches, samples, counts))
         for a in ("gates", "chitturi", "alternate_gates"):
             sel = [r for r in summaries if r["compiler"] == compiler]
             print(
@@ -156,6 +209,7 @@ def planning(trials):
             )
     verify_table("planning", summaries)
     verify_table("rounds", measurements)
+    verify_table("sensitivity", comparisons)
 
 
 def word_counts(trials):
@@ -208,14 +262,6 @@ def grouped(trials, t, phase=None):
                 for m, w in d.items()
             },
         )
-
-
-def ratio(a, b):
-    return med([i / j for i, j in zip(a, b, strict=True)])
-
-
-def dp(x, p=3):
-    return f"{x:.{p}f}"
 
 
 def coverage(trials):
@@ -361,19 +407,34 @@ def other_inputs(trials):
 
 
 def python_calls(trials):
-    """Repeat the paired calculation for each Python adapter."""
+    """Pair each baseline with three Quick entry points on identical batches."""
     adapter = []
+    paths = {"direct": "direct_quick", "adapter": "quick", "public": "public_quick"}
+    methods = {"gates", "chitturi", *paths.values()}
     for p in ("python", "cpython"):
-        d = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
+        d = defaultdict(lambda: defaultdict(lambda: defaultdict(dict)))
+        slots = defaultdict(dict)
         counts = {}
         for row in read(trials, p, "python_times"):
-            n = int(row["n"])
-            b = int(row["batch"])
-            d[n][row["method"]][b].append(int(row["elapsed_ns"]) / int(row["samples"]))
-            assert counts.setdefault((n, b), int(row["samples"])) == int(row["samples"])
+            n, b, t, pos = (int(row[k]) for k in ("n", "batch", "round", "position"))
+            m = row["method"]
+            elapsed, size = int(row["elapsed_ns"]), int(row["samples"])
+            assert m in methods and elapsed > 0 and size > 0
+            assert 0 <= t < 5 and 0 <= pos < 5
+            assert t not in d[n][m][b] and pos not in slots[n, b, t]
+            assert counts.setdefault((n, b), size) == size
+            d[n][m][b][t] = elapsed / size
+            slots[n, b, t][pos] = m
+        for n, b in counts:
+            for pos in range(5):
+                assert {slots[n, b, t][pos] for t in range(5)} == methods
+        saved = {int(r["n"]): r for r in read(trials, p, "python_summary")}
+        assert saved.keys() == d.keys()
         for n, raw in sorted(d.items()):
-            ts = {k: [med(v[i]) for i in sorted(v)] for k, v in raw.items()}
-            count = sum(counts[n, i] for i in raw["quick"])
+            ids = sorted(raw["quick"])
+            ts = {k: [med(v[i].values()) for i in ids] for k, v in raw.items()}
+            count = sum(counts[n, i] for i in ids)
+            assert count == int(saved[n]["stacks"])
             a = dict(
                 adapter="portable" if p == "python" else "extension",
                 n=n,
@@ -382,8 +443,12 @@ def python_calls(trials):
             )
             for k in ("direct_quick", "public_quick", "quick", "gates", "chitturi"):
                 a[k + "_ns"] = dp(med(ts[k]))
-            for m in ("gates", "chitturi"):
-                a[m + "_over_direct"] = dp(ratio(ts[m], ts["direct_quick"]), 6)
+            for label, method in paths.items():
+                for m, code in (("gates", "gp"), ("chitturi", "c09")):
+                    r = ratio(ts[m], ts[method])
+                    assert math.isclose(r, float(saved[n][f"{code}_over_{label}"]))
+                    a[f"{m}_over_{label}"] = dp(r, 6)
+            a["adapter_over_direct"] = dp(ratio(ts["quick"], ts["direct_quick"]), 6)
             adapter.append(a)
     verify_table("python-calls", adapter)
 

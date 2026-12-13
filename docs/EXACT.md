@@ -78,4 +78,4 @@ This returns 11 and the sequence shown above. The [bridge theorem](../exact/Exac
 There are two further ways to get an exact result.
 
 - **One hard stack.** At size 26, a [specific example](../exact/Witnesses.lean) requires 29 flips. Together with the general proof this gives $29\le f(26)\le40$. The example supplies the lower endpoint.
-- **An infinite family.** Let $n=4t+8$ for an integer $t\ge0$. For either choice of sign, put $p_i=i(n/2\pm1)\bmod n$ for $0\le i<n$. Each such stack needs exactly $n+1$ flips. Appending any number of larger pancakes in sorted order leaves that minimum unchanged. Lean proves [both cases](../proof85/lean/Direct/Shortcuts.lean#L113-L145).
+- **An infinite family.** Let $n=4t+8$ for an integer $t\ge0$. For either choice of sign, put $p_i=i(n/2\pm1)\bmod n$ for $0\le i<n$. Each such stack needs exactly $n+1$ flips. Appending any number of larger pancakes in sorted order leaves that minimum unchanged. Lean proves [both cases](../proof85/lean/Direct/Shortcuts.lean#L113-L141).

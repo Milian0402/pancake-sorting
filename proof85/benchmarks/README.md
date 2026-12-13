@@ -4,22 +4,22 @@ The theorem limits the number of prefix reversals for every input. Two practical
 
 For the current `quick` and `array` modes, see the [paired comparison with the 1979 and 2009 algorithms](classical/results/README.md). It covers checked planning, physical array execution, Python and Lean. The [reproduction guide](classical/README.md#reproduce) includes a read-only audit of the saved data.
 
-The results below describe the earlier solver revision and its comparisons with #79 and #80.
+The results below compare the first solver below 8/5 with the 13/8 and 21/13 solvers. The raw files and command-line options use `79` for 13/8 and `80` for 21/13.
 
 ## Flip counts on 3,724 paired inputs
 
 Each program received the same stack. We checked every returned prefix length, replayed the word to the identity and checked the corresponding upper bound. See the [complete lengths](results.jsonl), [input generator](../solver/corpora.py), [runner](../solver/compare.py) and [independent summary](../audit/results.py).
 
-| New method | Total flips | Fewer than #79 | Tied | More | Fewer than #80 `fewer` | Tied | More |
+| New method | Total flips | Fewer than 13/8 | Tied | More | Fewer than 21/13 `fewer` | Tied | More |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | `sprint` | 560,741 | 3,129 | 590 | 5 | 714 | 1,572 | 1,438 |
 | `balanced` | 558,141 | 3,142 | 581 | 1 | 935 | 2,037 | 752 |
 | `short` | 555,465 | 3,148 | 575 | 1 | 1,293 | 2,430 | 1 |
-| `short` with #79 | **555,462** | **3,148** | **576** | **0** | **1,293** | **2,431** | **0** |
+| `short` with 13/8 | **555,462** | **3,148** | **576** | **0** | **1,293** | **2,431** | **0** |
 
-The earlier totals were 631,402 for [#79](../../src/pancake_13_8_sorter.py) and 558,851 for [#80](../../proof21/README.md) `fewer`. The last row is the pointwise minimum of the two replayed lengths. [compare79.py](../compare79.py) implements that choice. With `--certify` it submits both proposals to Lean. The [selector theorem](../lean/Direct/Compare.lean) gives a universal comparison with any valid word supplied to it. The comparison with #80 in the last row is only a measurement on this corpus, since that program is not called by `compare79.py`.
+The earlier totals were 631,402 for [13/8](../../src/pancake_13_8_sorter.py) and 558,851 for [21/13](../../proof21/README.md) `fewer`. The last row is the pointwise minimum of the two replayed lengths. [compare79.py](../compare79.py) implements that choice. With `--certify` it submits both proposals to Lean. The [selector theorem](../lean/Direct/Compare.lean) gives a universal comparison with any valid word supplied to it. The comparison with 21/13 in the last row is only a measurement on this corpus, since that program is not called by `compare79.py`.
 
-| Family | Stacks | `short` wins against #79 | Ties | Losses |
+| Family | Stacks | `short` wins against 13/8 | Ties | Losses |
 |---|---:|---:|---:|---:|
 | Uniform, 200 labels | 200 | 200 | 0 | 0 |
 | Uniform, 1,000 labels | 48 | 48 | 0 | 0 |
@@ -36,9 +36,9 @@ The measurements below are from warmed Python calls, including the validation pe
 
 | Method | 200 labels, 200 stacks | 1,000 labels, 48 stacks |
 |---|---:|---:|
-| #79 | 246.76 / 22.363 | 1,236.33 / 636.558 |
-| #80 `fast` | 210.12 / 0.471 | 1,054.73 / 8.281 |
-| #80 `dual` | 206.66 / 3.351 | 1,040.06 / 56.679 |
+| 13/8 | 246.76 / 22.363 | 1,236.33 / 636.558 |
+| 21/13 `fast` | 210.12 / 0.471 | 1,054.73 / 8.281 |
+| 21/13 `dual` | 206.66 / 3.351 | 1,040.06 / 56.679 |
 | `sprint` | 207.86 / **0.197** | 1,040.71 / **1.455** |
 | `balanced` | 207.63 / 0.384 | 1,040.71 / 2.691 |
 | `short` | **205.34** / 2.538 | **1,032.02** / 20.221 |
@@ -58,7 +58,7 @@ The [complete histograms](distances.csv) cover 522,956,314 permutations, includi
 
 ## Reproduction
 
-Run from `proof85/`. The first command checks input hashes, totals, all paired comparisons and timing calculations using the recorded data. The second runs the exhaustive graph check. The last two commands regenerate the 3,724 paired comparisons with #79, including a pass through the Lean selector.
+Run from `proof85/`. The first command checks input hashes, totals, all paired comparisons and timing calculations using the recorded data. The second runs the exhaustive graph check. The last two commands regenerate the 3,724 paired comparisons with the 13/8 solver, including a pass through the Lean selector.
 
 ```sh
 python3 audit/results.py
@@ -67,7 +67,7 @@ make verify-lean
 python3 test_compare.py --through 0 --paired --lean
 ```
 
-The [earlier 21/13 implementation](../../proof21/README.md), its experiments and the 13/8 sorter are bundled at the repository root. To regenerate the comparisons, stay in `proof85/`. All stacks here have at least ten labels, so #80 `fewer` is exactly the shortest of `dual`, `fallback` and #79. We reuse the individual results. No other comparison needs this checkout.
+The [earlier 21/13 implementation](../../proof21/README.md), its experiments and the 13/8 sorter are bundled at the repository root. To regenerate the comparisons, stay in `proof85/`. All stacks here have at least ten labels, so 21/13 `fewer` is exactly the shortest of `dual`, `fallback` and 13/8. The replay reuses the recorded result for each of those methods.
 
 ```sh
 BASELINE="$(cd .. && pwd)"

@@ -19,7 +19,7 @@ From `proof85/` run `make audit` for an independent replay and `make verify-lean
 3. [Assemble](lean/Direct/Assemble.lean), [Subtree](lean/Direct/Subtree.lean) and [CertifyAtlas](lean/Direct/CertifyAtlas.lean) use metaprograms to build terms. In particular a list of claimed children must agree with the children in the checked relation. The kernel checks the resulting theorems, including the final composition at the root. The packer and metaprograms do not contribute axioms.
 4. [Trust.lean](lean/Trust.lean) inspects the transitive dependencies of the main statements, including the comparisons, exact small diameters and historical replay. It rejects any axiom outside `propext`, `Classical.choice` and `Quot.sound`. The executable [tests](lean/Tests.lean) also exercise malformed programs, invalid inputs and physical words.
 
-If interrupted, repeat the same Make target. To inspect just the final public statements after the build, use `cd lean && lake env lean Trust.lean`. For a clean replication start in a fresh checkout. No cached Lean object, compiled search library or previous PR is required.
+If interrupted, repeat the same Make target. To inspect just the final public statements after the build, use `cd lean && lake env lean Trust.lean`. For a clean replication start in a fresh checkout. The build needs only the files in this checkout and the listed tools.
 
 ## Ordinary traversal
 
