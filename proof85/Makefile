@@ -7,7 +7,7 @@ export LEAN_NUM_THREADS
 CFLAGS85 = -std=c++17 -O3 -Wall -Wextra -Wpedantic
 ENGINE = $(wildcard solver/*.hpp solver/*.h) solver/pancakes.cpp solver/scale.cpp
 
-.PHONY: audit prepare verify verify-lean compare-model test test-full test-lean smoke small-lean \
+.PHONY: audit prepare verify verify-lean replay-lean compare-model test test-full test-lean smoke small-lean \
         native python-native all-distances sanitize test-compare benchmarks
 
 # The default target doesn't need Lean or the previous branch.
@@ -50,8 +50,12 @@ verify-lean: small-lean
 	cd lean && lake build Direct.GainProof
 	cd lean && lake build Direct.DebutProof
 	cd lean && lake build Direct.Between tests certified
-	cd lean && lake env lean Trust.lean
+	cd lean && lake env lean -o .lake/build/lib/lean/Trust.olean Trust.lean
 	cd lean && .lake/build/bin/tests
+
+# Trust imports the theorem, the checked solvers and the historical results.
+replay-lean: verify-lean
+	cd lean && lake env leanchecker -v --fresh Trust
 
 test-compare: native
 	$(PYTHON) test_compare.py

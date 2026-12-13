@@ -1,0 +1,147 @@
+name: Verify the full Lean proof and replay the kernel
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+    working-directory: proof85/lean
+
+env:
+  LEAN_NUM_THREADS: "2"
+
+jobs:
+  common:
+    name: Generate the sources and build shared modules
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    outputs:
+      tips: ${{ steps.build.outputs.tips }}
+      roots: ${{ steps.build.outputs.roots }}
+    steps:
+      - &checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - &lean
+        name: Install the pinned Linux toolchain
+        run: |
+          version=$(sed -n 's|^leanprover/lean4:v||p' lean-toolchain)
+          file="lean-$version-linux.tar.zst"
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 5 --retry-all-errors -o "$file" \
+            "https://github.com/leanprover/lean4/releases/download/v$version/$file"
+          echo "5b51625f154f0a13b37bd892f1d95f79e9fd5b9f0d095b4126215ee2bc8dbe86  $file" | sha256sum -c -
+          tar --zstd -xf "$file"
+          echo "$RUNNER_TEMP/lean-$version-linux/bin" >> "$GITHUB_PATH"
+          "lean-$version-linux/bin/lean" --version
+      - name: Build the common proof and identify the certificate chains
+        id: build
+        run: bash ../tools/lean-ci.sh common
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lean-common
+          path: ${{ runner.temp }}/proof/common.*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2
+
+  chains:
+    name: Build ${{ matrix.module }}
+    needs: common
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.common.outputs.tips) }}
+    steps:
+      - *checkout
+      - *lean
+      - &shared
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lean-common
+          path: ${{ runner.temp }}/proof
+          digest-mismatch: error
+      - name: Check this chain in Lean
+        env:
+          MODULE: ${{ matrix.module }}
+        run: bash ../tools/lean-ci.sh chain "$MODULE"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lean-${{ matrix.module }}
+          path: ${{ runner.temp }}/proof/${{ matrix.module }}.*
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 2
+
+  verify:
+    name: Prove the bound, audit the axioms and replay the remaining modules
+    needs: [common, chains]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - *checkout
+      - *lean
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: lean-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/proof
+          digest-mismatch: error
+      - name: Run verify-lean, compare Trust.lean with the axiom table and check the joins
+        env:
+          FRESH_ROOTS: ${{ join(fromJSON(needs.common.outputs.roots), ' ') }}
+        run: bash ../tools/lean-ci.sh verify
+
+  fresh:
+    name: Fresh replay of ${{ matrix.module }}
+    needs: [common, chains]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.common.outputs.roots) }}
+    steps:
+      - *checkout
+      - *lean
+      - *shared
+      - if: startsWith(matrix.module, 'Direct.Checks.')
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: lean-${{ matrix.module }}
+          path: ${{ runner.temp }}/proof
+          digest-mismatch: error
+      - name: Replay this module and all its imports from an empty environment
+        env:
+          MODULE: ${{ matrix.module }}
+        run: bash ../tools/lean-ci.sh replay "$MODULE"
+
+  result:
+    name: Full verification and replay
+    needs: [verify, fresh]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - *checkout
+      - name: Record the verified revision and inputs
+        run: |
+          {
+            echo "## Full Lean verification passed"
+            echo
+            echo "Commit \`$GITHUB_SHA\` with \`$(cat lean-toolchain)\`."
+            echo
+            echo "- Proved \`Pancakes.Direct.pancake_number_strict\` and the arbitrary-order bound."
+            echo '- Checked all 1,110 generated certificate modules.'
+            echo '- Tested 409,114 permutations through size nine and all 44 challenge representatives.'
+            echo "- Matched all 25 axiom reports against \`data/axioms.csv\`."
+            echo '- Ran 16 fresh replays covering 1,274 proof modules. Replayed the remaining 23 and both executables from their imports.'
+            echo
+            echo "Generated source digest (SHA-256) \`$(cat ../tools/generated.sha256)\`."
+          } | tee -a "$GITHUB_STEP_SUMMARY"

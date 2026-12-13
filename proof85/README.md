@@ -97,6 +97,7 @@ This directory contains a separate, pinned Lean 4 project with only Lean core an
 | `make prepare` | Deterministically expand the checked-in data into Lean source, including the standalone historical replay |
 | `make small-lean` | Historical cases and exact small-size upper and lower bounds |
 | `make verify-lean` | **Complete kernel proof**, transitive axiom check, extracted executable and its tests |
+| `make replay-lean` | All of `verify-lean`, then [fresh kernel replay](../docs/VERIFY.md#kernel-replay) of `Trust` and all its imports |
 | `make compare-model` | Full Lean check plus a proof that the 13/8 recursive evaluator agrees with the new left fold on every word |
 | `make verify` | Full Lean check, evaluator comparison, independent expanded tree counts, native tests and comparisons through the Lean selector |
 | `make sanitize` | Native tests with AddressSanitizer and UndefinedBehaviorSanitizer |

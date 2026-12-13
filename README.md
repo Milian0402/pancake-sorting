@@ -2,7 +2,7 @@
 
 **Every stack of 100 distinct pancakes can be sorted in at most 159 flips.** For 1,000 pancakes, 1,599 flips suffice. Both guarantees follow from a bound proved in Lean 4 for every positive stack size.
 
-[Illustrated summary (PDF)](docs/pancake-sorting.pdf) · [Proof explained](PROOF.md) · [Lean theorem](proof85/lean/Direct/Diameter.lean#L76-L96) · [Research history](HISTORY.md) · [Benchmarks](docs/BENCHMARKS.md)
+[Illustrated summary (PDF)](docs/pancake-sorting.pdf) · [Proof explained](PROOF.md) · [Lean theorem](proof85/lean/Direct/Diameter.lean#L76-L96) · [Full Lean verification](https://github.com/Milian0402/pancake-sorting/actions/workflows/full-lean.yml) · [Research history](HISTORY.md) · [Benchmarks](docs/BENCHMARKS.md)
 
 A flip reverses the top part of the stack. Number the pancakes from 0, the smallest, and read each stack from top to bottom. Here two flips put all four in order.
 
@@ -39,7 +39,7 @@ make -C proof85 native
 python3 proof85/solver/pancakes.py --mode quick 2 0 1 3
 ```
 
-The answer `[3, 2]` gives the two flip lengths. For a shortest solution, try the [11-flip example](docs/EXACT.md). For the complete Lean proof, run `make -C proof85 verify-lean` with the [pinned toolchain](docs/VERIFY.md). A fresh build takes several hours.
+The answer `[3, 2]` gives the two flip lengths. For a shortest solution, try the [11-flip example](docs/EXACT.md). For the complete Lean proof, run `make -C proof85 verify-lean` with the [pinned toolchain](docs/VERIFY.md). A fresh build takes several hours. To also recheck the compiled proof in an empty Lean environment, see [Kernel replay](docs/VERIFY.md#kernel-replay).
 
 [Solver options](proof85/README.md#use-the-solver) · [Verification guide](docs/VERIFY.md) · [Certificates](proof85/CERTIFICATES.md) · [Data and calculations](data/README.md)
 
