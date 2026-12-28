@@ -6,7 +6,7 @@ Start on the target stack, pairing compatible visits. The unpaired cuts then pre
 
 ## The schedule to be constructed
 
-Let $P,Q$ be signed stacks on the same $n$ labels. A signed item $a$ shows the ends $a,-a$ from left to right. Thus the adjacency $a,b$ uses the unordered pair of ends $\{-a,b\}$. Turning a piece over reverses its order and negates its entries, preserving all these unordered pairs. For example, $[3,-2]$ and $[2,-3]$ both use $\{-3,-2\}$. All statements about left and right below refer to a specified display of the pieces.
+Let $P,Q$ be signed stacks on the same $n$ labels. A signed item $a$ shows the ends $a,-a$ from left to right. Thus the adjacency $a,b$ uses the unordered pair of ends $\lbrace -a,b \rbrace$. Turning a piece over reverses its order and negates its entries, preserving all these unordered pairs. For example, $[3,-2]$ and $[2,-3]$ both use $\lbrace -3,-2 \rbrace$. All statements about left and right below refer to a specified display of the pieces.
 
 Contract common adjacencies, leaving $N$ items. Call the remaining cuts of $P$ red and those of $Q$ blue. The construction is needed in the range $n\le 4N$, with $h\ge4$ an integer and $\log_2\log_2 N$ sufficiently large compared with $h^3(1+\log_2 h)$. In estimates we use real arithmetic. The [Lean scale](lean/rate/Scale.lean) rounds each logarithm down.
 
@@ -65,7 +65,7 @@ live blue cuts left. Any of them that becomes a target singleton can be opened e
 
 ## 2. From remaining blue cuts to input rows
 
-Contract $F$ on $P$. Split at each remaining eligible request, and also at every $h$th remaining red position. This costs at most $2N/h$ splits and leaves fewer than $h$ cuts per piece. The reference paths on $Q$ stay fixed throughout.
+Contract $F$ on $P$. Split at each remaining eligible request and at remaining red positions numbered $h,2h,3h,\ldots$. This costs at most $2N/h$ splits and leaves fewer than $h$ cuts per piece. The reference paths on $Q$ stay fixed throughout.
 
 Orient each reference path and label live cuts by position along it. Draw a live cut as an arrow from the red site at its **right** slot to the red site at its **left** slot. At a split site treat the incident live ends separately and forbid their arrows. A surviving site with two live ends is **double**. Its request was inward, so it has one head and one tail on the same reference path, with
 
@@ -73,7 +73,7 @@ $$
 \text{incoming position}>\text{outgoing position}.
 $$
 
-Hence the arrows form directed chains, with no cycle. A site with just one live end is a pure head or a pure tail. Sites with neither end are allowed. Forbid a further at most $N/h$ arrows to break long chains, by deleting every $h$th arrow along them. The total forbidden count is at most $5N/h$ since each split affects at most two arrows. See [`Phases.linked`, `decreases`, `thin`, `Prepared`](lean/Phases.lean) and [the physical partition](lean/Incidences.lean).
+Hence the arrows form directed chains, with no cycle. A site with just one live end is a pure head or a pure tail. Sites with neither end are allowed. Break long chains by deleting arrows at positions $h,2h,3h,\ldots$ along each chain. This forbids at most $N/h$ additional arrows. The total forbidden count is at most $5N/h$ since each split affects at most two arrows. See [`Phases.linked`, `decreases`, `thin`, `Prepared`](lean/Phases.lean) and [the physical partition](lean/Incidences.lean).
 
 On each input piece list **all** tails in physical order. Toss a fair coin for the odd or even positions and retain just the permitted arrows at the chosen positions. Keeping forbidden tails in the list preserves the spacing argument after subsequent deletions. The selected arrows, after the further deletions below, form $E$. Each maximal nonempty path of them gives a row
 
@@ -171,7 +171,7 @@ U=2^{16h^2(\lfloor\log_2 h\rfloor+1)},\qquad
 J=hK+2hKU^2+1.
 $$
 
-Give each early singleton, late input component and target row an independent uniform start in $\{0,\ldots,J-1\}$. Within a component use consecutive ticks in its selected order. Windows take priority over ticks. Each actual role must carry the time of its own row at both ends. The physical identifications are in [`Times.paired`](lean/rate/Times.lean), [`RedPaint.lean`](lean/rate/RedPaint.lean), [`compiled_blue_exact`](lean/rate/BluePaint.lean) and [`compile_exact`](lean/rate/ExactDraft.lean).
+Give each early singleton, late input component and target row an independent uniform start in $\lbrace 0,\ldots,J-1 \rbrace$. Within a component use consecutive ticks in its selected order. Windows take priority over ticks. Each actual role must carry the time of its own row at both ends. The physical identifications are in [`Times.paired`](lean/rate/Times.lean), [`RedPaint.lean`](lean/rate/RedPaint.lean), [`compiled_blue_exact`](lean/rate/BluePaint.lean) and [`compile_exact`](lean/rate/ExactDraft.lean).
 
 Two safeguards prevent incompatible work at the same time.
 
@@ -187,10 +187,10 @@ Withdraw a row by splitting its cuts at the start and removing its contacts, als
 Measure the cells before withdrawals and call their discrepancy $\Delta_0$. The window calculation controls the sum of absolute means. Conditional on all earlier choices, the two tick starts at any one end are independent. If the input tick has shift $d<K$, replacing it by a uniform unshifted tick changes the sum of absolute probability differences by $2d/J$. Over all ends and both coordinates this adds $O(nK/J)=O(n/h)$. Thus
 
 $$
-\sum_c\sum_{\sigma\in\{P,Q\}}\left|\mathbb{E} S_{\sigma,c}\right|=O(n/h).
+\sum_c\sum_{\sigma\in\lbrace P,Q \rbrace}\left|\mathbb{E} S_{\sigma,c}\right|=O(n/h).
 $$
 
-For fluctuations, view each signed cell sum as at most $2n$ contributions in $\{-1,0,1\}$. In the graph of physical neighbors and chain arrows each step has bounded degree. Reading the parity list, following a preliminary row and testing a dependency each need only bounded stretches of at most $h$ cuts at a time. Pruning looks ahead $h^2$ successors. The component view reads at most $K$ connected rows and their incident neighborhoods. The correcting probability at a terminal is fixed in advance. It introduces no dependence on the remote choices used to calculate its value. This bounds both the number of random coordinates read by a contribution and the number of contributions consulting a given coordinate.
+For fluctuations, view each signed cell sum as at most $2n$ contributions in $\lbrace -1,0,1 \rbrace$. In the graph of physical neighbors and chain arrows each step has bounded degree. Reading the parity list, following a preliminary row and testing a dependency each need only bounded stretches of at most $h$ cuts at a time. Pruning looks ahead $h^2$ successors. The component view reads at most $K$ connected rows and their incident neighborhoods. The correcting probability at a terminal is fixed in advance. It introduces no dependence on the remote choices used to calculate its value. This bounds both the number of random coordinates read by a contribution and the number of contributions consulting a given coordinate.
 
 More precisely [`cells_bound` and `degree_bound`](lean/rate/ClockBounds.lean) allow $M\le2^{128H}$ signed cell coordinates and an overlap bound $D\le2^{2^{128H}}$. Contributions with disjoint sets of random coordinates have zero covariance. Every other covariance has absolute value at most two because each contribution is bounded by one. Counting the overlaps, including the contribution itself, gives variance at most $4nD$ per signed cell coordinate. Thus the expected absolute deviation per coordinate is at most $2\sqrt{nD}$ by Cauchy–Schwarz. Summing over the coordinates, [`chooseRadius`](lean/Discrepancy.lean) bounds the total expected fluctuation by $\lfloor n/h\rfloor$ once
 

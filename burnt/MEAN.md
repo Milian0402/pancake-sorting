@@ -27,7 +27,7 @@ Start at the positive identity and grow a tree to depth $N$. Allow all $n$ flips
 For an integer $k\ge 1$ set $A=nk$. Give a node with $c$ contacts weight
 
 $$
-W(c)=c!\, A^{n-1-c}.
+W(c)=c! \cdot A^{n-1-c}.
 $$
 
 Decreasing $c$ by one multiplies the weight by $A/c$. This is exactly where we use the bound of $c$ choices. Together the children that decrease $c$ weigh at most $A W(c)$. Each other child weighs at most $W(c)$ since $A\ge n$. The total leaf weight is therefore at most $(A+n+1)^N(n-1)!$.
@@ -49,8 +49,7 @@ This argument allows a path to destroy contacts it already made. It also takes a
 Fix $0<\varepsilon<1$. Write $L=\lfloor\log_2 n\rfloor$, take $t=L^2$ and set $N=n+\lfloor(1-\varepsilon)n/L\rfloor$. Choose $k$ large enough that $\log_2(1+2/k)<\varepsilon/4$ and then hold it fixed. The binary logarithm of the second term above is
 
 $$
--n+(N-n+1+t)\log_2(nk)
-   + N\log_2\left(1+\frac{n+1}{nk}\right).
+-n+(N-n+1+t)\log_2(nk) + N\log_2\left(1+\frac{n+1}{nk}\right).
 $$
 
 The middle term is $(1-\varepsilon+o(1))n$ and the last is at most $(\varepsilon/4+o(1))n$. The sum is at most $-\varepsilon n/2$ for all sufficiently large $n$. Hence $\Pr(D\le N)=o(1/L)$. The estimate $\mathbb E D\ge N\Pr(D>N)$ gives the claimed lower bound by letting $\varepsilon$ decrease to zero.
@@ -96,7 +95,7 @@ For example, splitting $-1$ in $(2,-1)$ gives $(3,-2,-1)$, then flipping the fir
 Dividing the total number of one-block histories by the number of possible outputs gives the mean of $w_t$ under **uniform** $y$,
 
 $$
-\frac{2^t t!\,[t(t+1)\cdots(t+\ell-1)](t+\ell)}
+\frac{2^t t! \cdot \bigl[t(t+1)\cdots(t+\ell-1)\bigr] \cdot (t+\ell)}
 {2^{t+\ell}(t+\ell)!}=\frac{t}{2^\ell}.
 $$
 
@@ -121,7 +120,7 @@ Thus apart from at most $k$ choices (these $\ell$ cuts and the full flip), a suc
 
 ### Obtain fair orientation bits
 
-At each block boundary, collect all length-$k$ windows across all restricted histories. Keep repetitions. A **cell** consists of rows with identical ordered ranks, some orientations fixed, and each combination of the other $h$ orientations represented once. At most one of its $2^h$ rows passes. Partition the rows into cells, initially singletons. Write $C_t$ for the number of cells divided by the number of histories at size $t$, and $Q=2^k$. Our aim is to approach the count that would result if all $k$ orientations were free.
+At each block boundary, collect all windows of length $k$ across all restricted histories. Keep repetitions. A **cell** consists of rows with identical ordered ranks, some orientations fixed, and each combination of the other $h$ orientations represented once. At most one of its $2^h$ rows passes. Partition the rows into cells, initially singletons. Write $C_t$ for the number of cells divided by the number of histories at size $t$, and $Q=2^k$. Our aim is to approach the count that would result if all $k$ orientations were free.
 
 A birth at position $j$ sends a mark $(i,\sigma)$ to $(j-i,-\sigma)$ for $i<j$, and to $(i+1,\sigma)$ otherwise. It therefore carries each cell to a cell. Choose $u=\lfloor n/L^{55}\rfloor+1$, $d=20u$, $P=L^{165}$. Call a rank bad if its distance from any other marked rank or from $t$ is less than $d$. Write $b$ for the number of bad ranks in a row.
 
@@ -136,7 +135,7 @@ All positions are legal because $i+d\le t$. The two trajectories of the chosen r
 If no fixed mark qualifies, then $b\ge k-h$, so the sum of $2^b$ over this cell is at least $Q$. This pays for the missed saving. Consequently after the first three births, the transported old rows need at most
 
 $$
-(1-1/P) C_t + \frac{1}{PQ}\,\mathbb E\sum_{\text{windows}}2^b
+(1-1/P) C_t + \frac{1}{PQ} \mathbb E\sum_{\text{windows}}2^b
 $$
 
 cells per history. Here and below expectations on histories use the restricted experiment. Each remaining birth preserves the normalized count for transported rows. Every window avoiding the new cut pulls back through the birth, so at most $2k$ extra rows per birth must be added as singletons.
@@ -176,8 +175,8 @@ $$
 when $4096k^2d\le m$, as holds for large $n$. The last step uses $e^x-1\le2x$ for $0\le x\le1$. Each candidate supports at most two physical directions. Charge only the excess $2^b-1$ to the candidate lists and use $2t$ for the actual window count. With $a=L^3$, we get
 
 $$
-a\,\mathbb E \sum_{\text{windows}} 2^b
-\le 2ta+ 4atL^{36}\,\frac{4096k^2d}{t-1}
+a \mathbb E \sum_{\text{windows}} 2^b
+\le 2ta+ 4atL^{36} \frac{4096k^2d}{t-1}
 \le 2ta+t,
 $$
 
@@ -233,7 +232,7 @@ The last inequality follows by taking the ratio of successive values of $p q^p$ 
 Restricted histories are included with all their multiplicities. Indeed the seed births can be uniquely recovered from their output, and their continuations use only allowed unrestricted choices. By convexity and the bound on the mean charge, their total weight is at least $Kq^{aj+e}$. Dividing by the weight bound at a single endpoint gives at least
 
 $$
-S(K/H)q^e \ge S\,2^{-s-5(L+1)-2e/a}
+S(K/H)q^e \ge S \cdot 2^{-s-5(L+1)-2e/a}
 $$
 
 distinct outputs, using $\log_2(1+1/a)\le 2/a$. The exponent loss is $O(n/L^3)=o(n/L^2)$, since $s=O(n/L^4)$, $j\le n$, and $aPQ\le s$. The concentration estimate therefore gives

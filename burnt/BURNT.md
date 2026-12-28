@@ -50,8 +50,7 @@ Contract every bond common to the input $P$ and target $Q$. These bonds form dis
 Call the input bonds red and the target bonds blue. A **visit** cuts a specified bond. The end just above the cut, called the output, becomes the new top. At the next visit this end meets the end just below the new cut, called its input. For example,
 
 $$
-(1,2,3,4)\ \longrightarrow\ (-1,2,3,4)\
- \longrightarrow\ (-3,-2,1,4)
+(1,2,3,4)\ \longrightarrow\ (-1,2,3,4)\ \longrightarrow\ (-3,-2,1,4)
 $$
 
 uses lengths one and three. The second flip joins $1$ to $4$. The two visits removed two old bonds and created one specified contact. The bond made on the first flip depends on the original top and plays no part in this count.
@@ -92,7 +91,7 @@ $$
 R=2h,\qquad \ell=2h\bigl(1+L(8hR)\bigr)R,\qquad g=\ell+2R.
 $$
 
-Only pair ends whose items are farther than $g$ apart in **each** graph. A radius-$g$ ball contains at most $5^g$ vertices, by allowing a stay or a choice of at most four edges per step. Thus at most $4\cdot 5^g$ ends are forbidden to one end across the two graphs. Within each complementary pair of sign types greedily match until no legal pair remains. If both lists are still nonempty, each has at most that many entries. If only one remains, the excess is already counted. There are two complementary pairs of sign types per cell. Each pair can leave at most $8\cdot 5^g$ unpaired ends beyond its numerical imbalance. For $M$ cells and accepted joins $D$ this gives
+Only pair ends whose items are farther than $g$ apart in **each** graph. A ball of radius $g$ contains at most $5^g$ vertices, by allowing a stay or a choice of at most four edges per step. Thus at most $4\cdot 5^g$ ends are forbidden to one end across the two graphs. Within each complementary pair of sign types greedily match until no legal pair remains. If both lists are still nonempty, each has at most that many entries. If only one remains, the excess is already counted. There are two complementary pairs of sign types per cell. Each pair can leave at most $8\cdot 5^g$ unpaired ends beyond its numerical imbalance. For $M$ cells and accepted joins $D$ this gives
 
 $$
 2H-2|D|\le 2\lambda+2\mu+\Delta+16\cdot5^g M .
@@ -120,7 +119,7 @@ At the time of a color, outside the blocks of that color keep the contacts and j
 
 $$
 \frac{1}{2h}+4R\left(1-\frac1{2h}\right)^{\ell/R}
- \le \frac{1}{2h}+4R\,2^{-(1+L(8hR))}\le\frac1h .
+ \le \frac{1}{2h}+4R \cdot 2^{-(1+L(8hR))}\le\frac1h .
 $$
 
 Weight by the number of visits in each block and sum. There is a choice discarding at most $N/h$ visits on each walk. Split the discarded cuts initially. Account for any lost common contact at the end.
@@ -163,7 +162,7 @@ Ch^3(1+L(h))\le X=L(L(n))
 h(2B_n-3n)\le Cn .
 $$
 
-For large $n$ take the largest admissible $h$. Then $h\le X\le n$. The lower bound from Section 1 and the preceding inequality give $h\,|2B_n-3n|\le(C+3)n$. Since $h+1$ fails the test, $h+1\le 2h$ and $1+L(h+1)\le 2L(X)$ for large $X$, we have
+For large $n$ take the largest admissible $h$. Then $h\le X\le n$. The lower bound from Section 1 and the preceding inequality give $h |2B_n-3n|\le(C+3)n$. Since $h+1$ fails the test, $h+1\le 2h$ and $1+L(h+1)\le 2L(X)$ for large $X$, we have
 
 $$
 X<C(h+1)^3(1+L(h+1))\le 16Ch^3L(X).

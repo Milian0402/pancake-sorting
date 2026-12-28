@@ -80,7 +80,7 @@ Lift a prefix flip of packet names to the physical stack by ending just before t
 
 ### Counting the possible histories
 
-We need a bound on how many histories can lead to one result. In a step processing $s$ copies for $q$ charges, fix one execution per choice of starting state and ordered list of copies. Given the resulting state, each last visit can be undone. The exposed top end identifies its cut uniquely, and the other end fixes the prefix to turn back. The number of visits is known from the common pattern and $s$. This recovers the ordered copies and hence the preceding processed set. The previous piece inventory now determines the selected pieces, since each has at least one of the selected cuts. Mark both extreme items of each such piece. For each preparation flip, record how many marked positions lie in the prefix just turned. The next marked position, or the bottom, makes this reversible, even when the marked pieces had unmarked padding. There are at most $2sr$ marks and $2q$ records. Encode each count by one more than its value and pad with zeros up to $2q$ digits. The resulting base-$(2sr+2)$ record needs at most
+We need a bound on how many histories can lead to one result. In a step processing $s$ copies for $q$ charges, fix one execution per choice of starting state and ordered list of copies. Given the resulting state, each last visit can be undone. The exposed top end identifies its cut uniquely, and the other end fixes the prefix to turn back. The number of visits is known from the common pattern and $s$. This recovers the ordered copies and hence the preceding processed set. The previous piece inventory now determines the selected pieces, since each has at least one of the selected cuts. Mark both extreme items of each such piece. For each preparation flip, record how many marked positions lie in the prefix just turned. The next marked position, or the bottom, makes this reversible, even when the marked pieces had unmarked padding. There are at most $2sr$ marks and $2q$ records. Encode each count by one more than its value and pad with zeros up to $2q$ digits. In base $2sr+2$, the record needs at most
 
 $$
 b(s,q)=(2sr+2)2q
@@ -98,7 +98,7 @@ $$
 
 The [fixed graph](lean/rate/Fixed.lean) has the items as vertices and includes all initial bonds and planned contacts. It has degree at most four. Designate some physical boundaries as good, requiring that no closed walk of length at most $g+1$ traverses a nonempty list of distinct good boundaries using otherwise fixed edges. Cycles entirely in the fixed graph are allowed. The remaining boundaries are exceptional. Adding good boundaries brings the degree to at most six.
 
-**Restoring good boundaries.** Some good boundaries may already be frozen into larger pieces. Scan a uniform signed order of the $j$ pieces, adding a new boundary only if its ends are at distance greater than $g$ in the graph so far. If a forbidden walk appeared, removing its last added boundary would give a path of length at most $g$ that was already present when that boundary was added. With $l$ pieces available the conditional probability of refusal is at most $F/l$, where $F=6^{g+2}$. Indeed, a refused next piece starts in a radius-$g$ ball, and different pieces have disjoint item sets.
+**Restoring good boundaries.** Some good boundaries may already be frozen into larger pieces. Scan a uniform signed order of the $j$ pieces, adding a new boundary only if its ends are at distance greater than $g$ in the graph so far. If a forbidden walk appeared, removing its last added boundary would give a path of length at most $g$ that was already present when that boundary was added. With $l$ pieces available the conditional probability of refusal is at most $F/l$, where $F=6^{g+2}$. Indeed, a refused next piece starts in a ball of radius $g$, and different pieces have disjoint item sets.
 
 For any $t\ge1$ specified refusals the product of the denominators is at least $t!$. Taking a union bound, the fraction with at least $t$ refusals is at most
 
@@ -109,7 +109,7 @@ $$
 The last estimate uses $t!\ge(t/4)^t$. Consequently any family of at least $2^{-tH}2^j j!$ orders contains one with fewer than $t$ refusals whenever
 
 $$
-16Fn\,2^{H+1}\le t^2. \qquad (1)
+16Fn \cdot 2^{H+1}\le t^2. \qquad (1)
 $$
 
 This applies even when the family is biased, since we counted failures among **all** orders. See [Scan](lean/rate/Scan.lean), [Protected](lean/rate/Protected.lean) and [Exposure.rare](lean/rate/Refusal.lean).
@@ -186,7 +186,7 @@ $$
 If the heavy support is too small, at least $\lfloor m/2\rfloor$ blocks hit such a set. There are at most $2^k$ processed sets, $2^m$ choices of specified blocks and $2^{\kappa^r}$ tuple sets. The total number of failing states is at most
 
 $$
-N_j\,2^{k+m+\kappa^r-y\lfloor m/2\rfloor}\le N_j\,2^{-d-1},
+N_j \cdot 2^{k+m+\kappa^r-y\lfloor m/2\rfloor}\le N_j \cdot 2^{-d-1},
 $$
 
 using $\kappa^r\le m\le k$. This is at most half the retained family. See [scarcity](lean/rate/Bins.lean) and [many](lean/rate/Subrounds.lean).
@@ -248,7 +248,7 @@ In detail, put $U=2^{300X_h+400h+2l}$. Both $J$ and $4+3(g+2)+2h+l+1+H+1$ are at
 
 $$
 k\ge2aP,\qquad k\ge P2^J,\qquad
-k^2\ge16Fn\,2^{H+1}.
+k^2\ge16Fn \cdot 2^{H+1}.
 $$
 
 The last inequality uses $\log_2 F\le3(g+2)$. Before the next full step the loss bound for the steps already taken gives $y\le16P(H+1)$ by $mP>k$ and $my\le16(d+k)$. Thus $w\le J$ and $W\le m$. This proves the size checks inductively. Condition (1) now applies to the final family with $t=k$. It also applies to the initial, unrestricted order with $t=\lfloor n/h\rfloor$ and loss zero, since this $t$ satisfies $n\le th^2 L$.
