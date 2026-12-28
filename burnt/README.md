@@ -18,6 +18,8 @@ $$
 \mathbb E D_n=n+(1+o(1))\frac{n}{\log_2 n}.
 $$
 
+**Concurrent work.** [Yunpeng Li](https://hexagonmath.org/2612.10214v1) obtained the same asymptotic constants with stronger quantitative error bounds. This repository provides self-contained Lean 4 proofs of both asymptotic results.
+
 ## Verify
 
 From the repository root with Python 3.11+ and [Lean 4.30.0-rc2](lean-toolchain), run
