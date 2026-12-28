@@ -4,7 +4,7 @@
 
 Each flip reverses a prefix and turns every pancake in it over. The [worst case](burnt/BURNT.md) takes $(3/2+o(1))n$ flips. The [mean for a uniform signed stack](burnt/MEAN.md) is $n+(1+o(1))n/\log_2 n$.
 
-[Read both proofs (PDF)](burnt/proofs.pdf) · [Verify in Lean 4](burnt/README.md#verify)
+[Read both proofs (PDF)](burnt/proofs.pdf) · [Verify in Lean 4](burnt/README.md#verify) · [Full Lean verification](https://github.com/Milian0402/pancake-sorting/actions/workflows/burnt-lean.yml)
 
 ## Ordinary pancakes in fewer than 1.6n flips
 
