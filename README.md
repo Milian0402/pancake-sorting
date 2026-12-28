@@ -1,4 +1,12 @@
-# Pancake sorting in fewer than 1.6n flips
+# Pancake sorting
+
+## Burnt pancakes
+
+Each flip reverses a prefix and turns every pancake in it over. The [worst case](burnt/BURNT.md) takes $(3/2+o(1))n$ flips. The [mean for a uniform signed stack](burnt/MEAN.md) is $n+(1+o(1))n/\log_2 n$.
+
+[Read both proofs (PDF)](burnt/proofs.pdf) · [Verify in Lean 4](burnt/README.md#verify)
+
+## Ordinary pancakes in fewer than 1.6n flips
 
 **Every stack of 100 distinct pancakes can be sorted in at most 159 flips.** For 1,000 pancakes, 1,599 flips suffice. Both guarantees follow from a bound proved in Lean 4 for every positive stack size.
 
